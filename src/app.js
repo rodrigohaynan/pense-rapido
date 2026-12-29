@@ -26,21 +26,21 @@ function pergunta(t,sub,sim,fn){abre(`<h2>${t}</h2><p>${sub}</p><button class="b
 document.addEventListener('click',e=>{if(e.target.closest('[data-volta]'))voltar();if(e.target.closest('button')&&!e.target.closest('.alt,.bz'))Som.fx('toque')});
 function voltar(){
  if(!folha.hidden){fecha();return true}const t=document.body.dataset.tela;
- if(Net.on){const jogando=st&&['ler','valendo','resposta'].includes(st.phase),solo=Net.on.kind==='solo';if(solo&&!jogando){sai();return true}pergunta('Sair da partida?',solo?'Os pontos desta partida serão perdidos.':jogando?'Seus pontos somem do placar da sala.':'Você sai da sala. Dá para voltar com o mesmo código.','Sair',sai);return true}
+ if(Net.on){const jogando=st&&['ler','valendo','resposta'].includes(st.phase),solo=Net.on.kind==='solo';if(solo&&!jogando){sai();return true}if(t==='final'){praSala();return true}pergunta(jogando?'Sair da partida?':'Sair da sala?',solo?'Os pontos desta partida serão perdidos.':jogando?`Seus pontos somem do placar. Dá para voltar com o código ${st.code}.`:`Dá para voltar com o código ${st.code} nas próximas 2 horas.`,'Sair',sai);return true}
  if(t==='duelo'){pergunta('Encerrar a partida?','O placar desta partida será perdido.','Encerrar',()=>{duelo?.fim();inicio()});return true}
  if(t!=='inicio'){inicio();return true}return false}
 function sai(){Net.leave();rascunho='';indo=[];lidas=0;papoAberto=true;st=null;gm=null;wifi=null;App?.hospedar?.(false);Som.cala();inicio()}
 
 // ---------- início ----------
 function inicio(){
- const hoje=dia(),feito=P.dia?.d===hoje;
+ const vg=Net.SEM?null:Net.vaga(),hoje=dia(),feito=P.dia?.d===hoje;
  tela('inicio',`<div class="pg casa"><div class="fila entre"><button class="quem" id="eu">${av(P.av)}<span>${esc(P.nome||'Seu apelido')}</span></button><button class="rd" id="cfg" aria-label="Ajustes">${ic('cfg')}</button></div>
  <h1 class="marca"><span>Pense</span><span>Rápido!</span></h1>
  <button class="cig" id="criar"><b>Criar sala</b></button>
- <button class="bt" id="entrar">${ic('porta')}Entrar com código</button>
+ <div class="op" id="ent">${vg?`<button class="bt ama" id="volta">${ic('voltar')}Voltar à sala ${esc(vg.code)}</button>`:''}<button class="bt" id="entrar">${ic('porta')}Entrar com código</button></div>
  <div><div class="trio"><button id="robos">${ic('robo')}Contra robôs</button><button id="duelo" class="t2">${ic('cel')}Mesmo celular</button><button id="diario" class="t3">${ic('dia')}Desafio do dia${feito?`<small>${P.dia.p} pts hoje</small>`:P.seq>1?`<small>${P.seq} dias seguidos</small>`:''}</button><button id="kids" class="azul">${ic('kids')}Modo kids</button></div>
  <div style="text-align:center;margin-top:6px"><button class="lk" id="como">Como jogar</button></div></div></div>`);
- $('#eu').onclick=()=>perfil();$('#cfg').onclick=ajustes;$('#como').onclick=como;$('#criar').onpointerdown=()=>{Som.fx('botao');Som.vibra(25)};
+ if(vg)$('#volta').onclick=()=>comNome(()=>entra({kind:vg.kind,base:vg.base},vg.code));$('#eu').onclick=()=>perfil();$('#cfg').onclick=ajustes;$('#como').onclick=como;$('#criar').onpointerdown=()=>{Som.fx('botao');Som.vibra(25)};
  $('#criar').onclick=()=>setTimeout(()=>{poeKids(false);comNome(ondeCriar)},90);$('#entrar').onclick=()=>comNome(entrar);$('#robos').onclick=()=>{poeKids(false);comNome(robos)};$('#duelo').onclick=()=>{poeKids(false);configDuelo()};$('#kids').onclick=kids;$('#diario').onclick=()=>comNome(diario)}
 const comKids=(c,on)=>on===!!c.kids?c:on?{...c,kids:true,modo:'todos',tempo:20}:{...c,kids:false,modo:'rapido',nivel:'misto',tempo:12,erro:'leve',poderes:true};
 function poeKids(on){P.cfg=Motor.config(comKids(P.cfg,on));P.duelo={q:2,nivel:'misto',n:10,nomes:['','','',''],...P.duelo,kids:on};salva()}
@@ -90,7 +90,7 @@ function ondeCriar(){
  if(Net.SEM)return semSala();if(!App)return cria({kind:local()?'lan':'web'});
  abre(`<h2>Onde está a turma?</h2><button class="bt ver" id="web">${ic('net')}Cada um em um lugar</button><p class="mini">Usa a internet. Convide pelo WhatsApp.</p><button class="bt" id="lan">${ic('wifi')}Todos aqui, sem internet</button><p class="mini">Este celular vira o servidor. Os outros entram pelo mesmo Wi-Fi, no app ou no navegador.</p>`);
  $('#web').onclick=()=>{fecha();cria({kind:'web',base:Net.SITE})};$('#lan').onclick=()=>{fecha();cria({kind:'lan'})}}
-async function entra(where,code){try{if(where.kind==='web')App?.internet?.();await Net.enter(where,{action:'join',code,name:P.nome,av:P.av},cb);history.replaceState(null,'',location.pathname)}catch(e){if(e.suggest){const antigo=P.nome;P.nome=e.suggest;abre(`<h2>Apelido em uso</h2><p>${esc(e.message)}</p><button class="bt ver" id="us">Entrar como ${esc(e.suggest)}</button><button class="bt claro" data-fecha>Cancelar</button>`);P.nome=antigo;$('#us').onclick=()=>{P.nome=e.suggest;fecha();entra(where,code)}}else diz(e.message)}}
+async function entra(where,code){try{if(where.kind==='web')App?.internet?.();else if(!where.base)App?.hospedar?.(true);const vg=Net.vaga();await Net.enter(where,{action:'join',code,name:P.nome,av:P.av,old:vg?.code===code?vg.token:undefined},cb);history.replaceState(null,'',location.pathname)}catch(e){if(e.status===404){if(Net.vaga()?.code===code)Net.esquece();if(document.body.dataset.tela==='inicio')inicio();abre(`<h2>Sala ${esc(code)} não encontrada</h2><p>Confira o código. As salas fecham depois de 2 horas sem ninguém.</p><button class="bt ver" id="nv">Criar uma sala nova</button><button class="bt claro" data-fecha>Tentar outro código</button>`);$('#nv').onclick=()=>{fecha();ondeCriar()}}else if(e.suggest){const antigo=P.nome;P.nome=e.suggest;abre(`<h2>Apelido em uso</h2><p>${esc(e.message)}</p><button class="bt ver" id="us">Entrar como ${esc(e.suggest)}</button><button class="bt claro" data-fecha>Cancelar</button>`);P.nome=antigo;$('#us').onclick=()=>{P.nome=e.suggest;fecha();entra(where,code)}}else diz(e.message)}}
 function entrar(cod=''){
  if(Net.SEM)return semSala();cod=typeof cod==='string'?cod:'';
  tela('entrar',`<div class="pg">${topo(cod?'Você foi desafiado':'Entrar na sala')}<form class="cx" id="f"><label class="cp">Código da sala<input type="text" id="cd" maxlength="5" autocapitalize="characters" autocomplete="off" spellcheck="false" enterkeyhint="go" value="${esc(cod)}" placeholder="ABC23" style="font-size:28px;letter-spacing:.15em;text-transform:uppercase"></label><button class="bt ver">Entrar como ${esc(P.nome)}</button></form>${App?`<div class="cx"><h3>Sala no mesmo Wi-Fi</h3><p class="mini">Conecte este celular ao Wi-Fi de quem criou a sala.</p><div id="ach" class="op"></div><button class="bt" id="proc">${ic('wifi')}Procurar salas por perto</button></div>`:''}</div>`);
@@ -205,29 +205,33 @@ function ranking(l,modo){return [...l].sort((a,b)=>(modo==='vidas'?((b.vidas>0)-
 function medalhas(l){
  const m=[],de=(e,p,t)=>p&&m.push([e,`<b>${esc(p.name)}</b>${t}`]),top=(f,v)=>[...l].filter(f).sort((a,b)=>v(b)-v(a))[0],md=p=>p.ms/p.ok;
  const r=top(p=>p.ok>=2,p=>-md(p));de('⚡',r,r&&`: dedo mais rápido, ${seg(md(r))} em média`);const c=top(p=>p.best>=3,p=>p.best);de('🔥',c,c&&`: ${c.best} pontuadas seguidas`);const a=top(p=>p.ok>=3,p=>p.ok/(p.ok+p.no)+p.ok/1000);de('🎯',a,a&&`: melhor pontaria, ${Math.round(100*a.ok/(a.ok+a.no))}% de acerto`);const x=top(p=>p.no>=2,p=>p.no);de('🙈',x,x&&`: apertou sem pensar, ${x.no} erros`);return m}
-let contado='';
+// Depois do resultado, cada um volta à sala quando quiser; parado, volta sozinho.
+let contado='',naSala='',volT=null;
+function praSala(){clearInterval(volT);volT=null;if(!Net.on||!st)return;naSala=st.code+st.mid;meuCod=st.code+st.host+!!st.cfg.kids;sala()}
+function voltaSozinho(){clearInterval(volT);let n=25;const pg=$('.pg'),para=()=>{clearInterval(volT);volT=null;const c=$('#ct');if(c)c.textContent=''};volT=setInterval(()=>{if(document.body.dataset.tela!=='final')return para();if(document.hidden)return;const c=$('#ct');if(--n<1)return praSala();if(c)c.textContent=` (${n})`},1000);for(const e of ['pointerdown','keydown'])pg.addEventListener(e,x=>{if(!x.target.closest?.('#mu'))para()},{once:true})}
+const noSaguao=s=>s.phase==='lobby'||s.phase==='final'&&naSala===s.code+s.mid;
 function final(){
- const l=ranking(st.players,st.cfg.modo),solo=Net.on.kind==='solo',d=Net.on.dia,pos=l.findIndex(p=>p.id===st.me),k=st.code+st.mid,ganhou=pos===0&&l.length>1,p=eu();gm=null;
+ const l=ranking(st.players,st.cfg.modo),solo=Net.on.kind==='solo',d=Net.on.dia,pos=l.findIndex(p=>p.id===st.me),k=st.code+st.mid,emp=l.length>1&&st.cfg.modo!=='vidas'&&l[0].pts===l[1].pts,ganhou=pos===0&&l.length>1&&!emp,p=eu();gm=null;
  if(contado!==k){contado=k;if(!d)viu(st.hist.map(h=>h.i));P.rec.jogos++;P.rec.ok+=p.ok||0;if(ganhou)P.rec.vit++;if(d&&P.dia?.d!==d){P.seq=P.dia?.d===ontem()?(P.seq||0)+1:1;P.dia={d,p:p.pts,g:st.hist.map(h=>h.m===h.a?'✅':h.m?'❌':'⬜').join('')}}salva();Som.fx('rufo');setTimeout(()=>Som.fx(ganhou||l.length<2?'vence':'outro'),1150)}
  if(d){Net.leave();st=null;return diario()}
  const pod=[l[1],l[0],l[2]],vid=st.cfg.modo==='vidas',m=medalhas(st.players).filter(x=>!st.cfg.kids||x[0]!=='🙈');
- tela('final',`<div class="pg">${solo?'':cab()}<div class="fila"><button class="rd" data-volta aria-label="Sair">${ic('voltar')}</button><h2>Fim de jogo</h2></div><h1>${ganhou?'Você venceu!':esc(l[0].name)+' venceu!'}</h1>
+ tela('final',`<div class="pg">${solo?'':cab()}<div class="fila"><button class="rd" data-volta aria-label="Sair">${ic('voltar')}</button><h2>Fim de jogo</h2></div><h1>${emp?'Empate!':ganhou?'Você venceu!':esc(l[0].name)+' venceu!'}</h1>
  <div class="podio">${pod.map((x,i)=>x?`<div>${av(x.av)}<span class="nm">${esc(x.name)}</span><div class="b">${[2,1,3][i]}</div></div>`:'<div></div>').join('')}</div>
  <section class="cx"><table class="tab"><thead><tr><th></th><th>Jogador</th><th>Certas</th><th>Erradas</th><th>Pontos</th></tr></thead><tbody>${l.map((x,i)=>`<tr class="${x.id===st.me?'eu':''}"><td>${i+1}º</td><td>${esc(x.name)}${vid&&x.vidas>0?` <span class="pt">${plural(x.vidas,'vida','vidas')}</span>`:''}</td><td>${x.ok}</td><td>${x.no}</td><td>${x.pts}</td></tr>`).join('')}</tbody></table>${m.length?`<ul class="mdl">${m.map(([e,t])=>`<li><span aria-hidden="true">${e}</span><p>${t}</p></li>`).join('')}</ul>`:''}</section><div id="aus"></div>
  <button class="bt claro" id="env">${ic('parte')}Mandar o resultado</button>${solo?'':papo()}
  <details class="mais cx"><summary>Ver as respostas da partida</summary><ol class="rev">${st.hist.map(h=>`<li class="${h.m===h.a?'s':h.m?'n':''}"><span>${esc(h.p)}</span><b>${esc(h.a)}</b>${h.m&&h.m!==h.a?`<span class="mini">Você marcou ${esc(h.m)}</span>`:''}</li>`).join('')}</ol></details>
  <div class="pe" id="rod"></div></div>`);
- $('#env').onclick=()=>manda(`Pense Rápido! Resultado:\n${l.slice(0,5).map((x,i)=>`${i+1}º ${x.name}: ${x.pts} pontos`).join('\n')}\nJogue também: ${Net.SITE}`);if(!solo)ligaPapo();rodape()}
-function rodape(){const r=$('#rod'),h=st.host?'h':'g'+st.hostId;if(!r||r.dataset.h===h)return;r.dataset.h=h;r.innerHTML=st.host?`<div class="fila"><button class="bt ver" id="rv">Revanche</button><button class="bt" id="mu" style="width:auto">Ajustes</button></div>`:`<p style="text-align:center;font-weight:800">${esc(outro(st.hostId))} pode começar a revanche</p>`;
- if(st.host){$('#rv').onclick=async()=>{$('#rv').disabled=true;await faz('start',{avoid:P.vistos});if($('#rv'))$('#rv').disabled=false};$('#mu').onclick=()=>{if(Net.on.kind==='solo'){Net.leave();st=null;return robos()}faz('lobby')}}}
+ $('#env').onclick=()=>manda(`Pense Rápido! Resultado:\n${l.slice(0,5).map((x,i)=>`${i+1}º ${x.name}: ${x.pts} pontos`).join('\n')}\nJogue também: ${Net.SITE}`);rodape();if(!solo){ligaPapo();voltaSozinho()}}
+function rodape(){const r=$('#rod'),h=st.host?'h':'g'+st.hostId;if(!r||r.dataset.h===h)return;r.dataset.h=h;const mu=Net.on.kind==='solo'?'Ajustes':'Voltar à sala<span id="ct"></span>';r.innerHTML=st.host?`<div class="dois"><button class="bt ver" id="rv">Revanche</button><button class="bt" id="mu">${mu}</button></div>`:`<button class="bt ver" id="mu">${mu}</button>`;
+ if(st.host){$('#rv').onclick=async()=>{$('#rv').disabled=true;await faz('start',{avoid:P.vistos});if($('#rv'))$('#rv').disabled=false}}$('#mu').onclick=()=>{if(Net.on.kind==='solo'){Net.leave();st=null;return robos()}praSala()}}
 
 // ---------- chegada do estado ----------
 const cb={
  state(s){
   const antes=st;st=s;const t=document.body.dataset.tela;
   if(antes&&antes.hostId!==s.hostId&&s.host&&antes.code===s.code)diz('Agora você organiza a sala.');
-  if(s.phase==='lobby'){if(Net.on?.kind==='solo'||!Net.on&&s.players.length===1&&t==='robos')return;const k=s.code+s.host+!!s.cfg.kids;if(t!=='sala'||meuCod!==k){meuCod=k;setTimeout(()=>{if(st===s||st?.code===s.code&&st.phase==='lobby'){if(Net.on)sala()}},0)}else if($('#gt'))atualizaSala();return}
-  if(s.phase==='final'){if(t!=='final'||contado!==s.code+s.mid)setTimeout(()=>{if(Net.on&&st?.phase==='final')final()},0);else{rodape();ausente();if($('#fl'))atualizaPapo()}return}
+  if(noSaguao(s)){if(Net.on?.kind==='solo'||!Net.on&&s.players.length===1&&t==='robos')return;const k=s.code+s.host+!!s.cfg.kids;if(t!=='sala'||meuCod!==k){meuCod=k;setTimeout(()=>{if(st===s||st?.code===s.code&&noSaguao(st)){if(Net.on)sala()}},0)}else if($('#gt'))atualizaSala();return}
+  if(s.phase==='final'){if(t!=='final'||contado!==s.code+s.mid)setTimeout(()=>{if(Net.on&&st?.phase==='final'&&!noSaguao(st))final()},0);else{rodape();ausente();if($('#fl'))atualizaPapo()}return}
   if(!folha.hidden&&!$('#sim'))fecha();if(!gm||gm.k!==s.mid+':'+s.qi||t!=='jogo')monta();pinta()},
  link(ok){const e=$('#sinal');if(!e)return;if(e.classList.contains('pil')){e.classList.toggle('ok',ok);$('span',e).textContent=ok?e.dataset.on:'Reconectando'}else e.hidden=ok},
  gone(m){Net.forget();st=null;gm=null;fecha();inicio();diz(m,5000)}};

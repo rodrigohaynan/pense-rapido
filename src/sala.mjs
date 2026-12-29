@@ -104,7 +104,8 @@ function advance(r,now,grace){
  }
 }
 function drop(r,p,rooms){
- r.players=r.players.filter(x=>x!==p);const h=humans(r);if(!h.length){rooms.delete(r.code);return}
+ r.players=r.players.filter(x=>x!==p);const h=humans(r);
+ if(!h.length){r.players=[];r.host=null;toLobby(r);return} // sala vazia continua valendo: quem voltar com o código assume
  if(r.host===p.id)r.host=h.slice().sort((a,b)=>b.seen-a.seen)[0].id;
 }
 function toLobby(r){Object.assign(r,{phase:'lobby',qi:0,qs:[],hist:[],openAt:null,endsAt:null,nextAt:null,closeAt:null,first:null});for(const p of r.players)Object.assign(p,zero())}
@@ -126,7 +127,7 @@ const ints=l=>Array.isArray(l)?l.filter(x=>Number.isInteger(x)&&x>=0&&x<BANCO.le
 export function handle(b,rooms,{grace=250,lan=false,seed=null,solo=false}={},now=Date.now()){
  if(!b||typeof b!=='object'||Array.isArray(b))fail('Pedido inválido.');
  if(b.action==='ping')return {ok:true,jogo:'pense-rapido',lan:!!lan,total:BANCO.length};
- if(b.action==='rooms'&&lan)return {rooms:[...rooms.values()].filter(r=>now-r.touched<120000).slice(-6).map(r=>({code:r.code,name:r.players.find(p=>p.id===r.host)?.name||'',n:r.players.length,jogando:PLAY.includes(r.phase)}))};
+ if(b.action==='rooms'&&lan)return {rooms:[...rooms.values()].filter(r=>r.players.length&&now-r.touched<120000).slice(-6).map(r=>({code:r.code,name:r.players.find(p=>p.id===r.host)?.name||'',n:r.players.length,jogando:PLAY.includes(r.phase)}))};
  if(b.action==='create'){
   if(rooms.size>=1000)fail('Servidor cheio. Tente mais tarde.',503);let code;do code=Array.from({length:5},()=>ABC[randomInt(ABC.length)]).join('');while(rooms.has(code));
   const p=seat(b,now),r={code,mid:1,host:p.id,players:[p],cfg:config(b.cfg),phase:'lobby',qi:0,qs:[],hist:[],chat:[],chatSeq:0,asked:ints(b.avoid),kicked:[],touched:now};rooms.set(code,r);return {code,token:p.token,state:view(r,p,now)};
@@ -134,12 +135,13 @@ export function handle(b,rooms,{grace=250,lan=false,seed=null,solo=false}={},now
  const code=String(b.code||'').trim().toUpperCase(),r=rooms.get(code);if(!r||now-r.touched>ROOM_LIFE)fail('Sala não encontrada. Confira o código.',404);
  if(b.action==='join'){
   advance(r,now,grace);const name=clean(b.name,16);if(!name)fail('Digite seu apelido.');const same=r.players.find(x=>norm(x.name)===norm(name));
-  if(same){ // Mesmo apelido e sem contato há mais de 1 minuto: devolve a vaga com os pontos.
-   if(!same.bot&&now-same.seen>AWAY){same.token=hex(16);same.seen=r.touched=now;return {code,token:same.token,state:view(r,same,now)}}
+  if(same){ // Mesmo apelido e sem contato há mais de 1 minuto, ou o mesmo aparelho: devolve a vaga com os pontos.
+   if(!same.bot&&(now-same.seen>AWAY||b.old&&same.token===b.old)){same.token=hex(16);same.seen=r.touched=now;return {code,token:same.token,state:view(r,same,now)}}
    let n=2,s;do s=name.slice(0,16-String(n).length-1).trim()+' '+n++;while(r.players.some(x=>norm(x.name)===norm(s)));fail('Já existe '+name+' nesta sala. Que tal "'+s+'"?',409,{suggest:s});
   }
   if(r.players.length>=MAX){const bot=r.players.findLast(x=>x.bot);if(bot&&!PLAY.includes(r.phase))r.players=r.players.filter(x=>x!==bot);else fail('Sala cheia: o limite é de 20 jogadores.',409)}
-  const p=seat(b,now);if(PLAY.includes(r.phase)){p.from=r.qi+1;if(r.cfg.modo==='vidas'){p.vidas=0;p.from=999}}
+  const p=seat(b,now);if(!humans(r).length){r.host=p.id;if(r.phase!=='lobby')toLobby(r)}
+  if(PLAY.includes(r.phase)){p.from=r.qi+1;if(r.cfg.modo==='vidas'){p.vidas=0;p.from=999}}
   r.players.push(p);r.touched=now;say(r,p,'entrou na sala',now,'e');return {code,token:p.token,state:view(r,p,now)};
  }
  const p=r.players.find(x=>x.token&&x.token===b.token);if(!p)fail(r.kicked.includes(b.token)?'Você foi retirado da sala por quem organiza.':'Sua vaga nesta sala terminou. Entre de novo.',r.kicked.includes(b.token)?410:403);
@@ -167,7 +169,7 @@ export function handle(b,rooms,{grace=250,lan=false,seed=null,solo=false}={},now
   if(['ler','valendo'].includes(r.phase))fail('O chat volta entre as perguntas.',409);const t=clean(b.text,280);if(!t)fail('Digite uma mensagem.');moderate(t,r.cfg.kids);
   if(now-(p.said||0)<600)fail('Espere um instante para mandar outra mensagem.',429);p.said=now;say(r,p,t,now);break;
  }
- case 'config':boss();lobby();if(r.phase==='final')toLobby(r);r.cfg=config(b.cfg,r.cfg);break;
+ case 'config':boss();lobby();r.cfg=config(b.cfg,r.cfg);break;
  case 'bot':{
   boss();lobby();if(b.remove){r.players=r.players.filter(x=>!(x.bot&&x.id===b.remove));break}
   if(r.players.length>=MAX)fail('Sala cheia: o limite é de 20 jogadores.');const names=['Faísca','Turbo','Pixel','Bolota','Cometa','Zunido','Parafuso','Trovão','Foguete','Relâmpago','Bigode','Pipoca','Tornado','Biscoito','Vagalume','Soneca','Raposa','Xereta','Gênio'].filter(n=>!r.players.some(x=>norm(x.name)===norm(n)));
@@ -182,7 +184,7 @@ export function handle(b,rooms,{grace=250,lan=false,seed=null,solo=false}={},now
  case 'stop':boss();if(PLAY.includes(r.phase)){r.phase='final';r.endedAt=now}break;
  case 'kick':{boss();const t=r.players.find(x=>x.id===b.id);if(!t||t===p)break;if(t.token)r.kicked=[...r.kicked,t.token].slice(-60);drop(r,t,rooms);break}
  case 'claim':if(r.players.some(x=>x.id===r.host&&now-x.seen<AWAY))fail('Quem organiza já voltou.',409);r.host=p.id;break;
- case 'leave':drop(r,p,rooms);if(rooms.has(code))say(r,p,'saiu da sala',now,'e');return {ok:true};
+ case 'leave':r.touched=now;drop(r,p,rooms);if(r.players.length)say(r,p,'saiu da sala',now,'e');return {ok:true};
  default:fail('Ação desconhecida.',404);
  }
  return {state:view(r,p,now)};

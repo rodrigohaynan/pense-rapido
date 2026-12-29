@@ -55,7 +55,9 @@ test('sala: apelido repetido, vaga de volta, expulsão, saída de quem organiza,
  assert.throws(()=>L.go('Bia','start'),/organiza/);assert.throws(()=>L.go('Bia','chat',{text:'vai se ferrar'}),e=>e.status===422);
  L.wait(1000);let s=L.go('Bia','chat',{text:'Bora!'});assert.equal(s.chat.at(-1).t,'Bora!');L.go('Ana','start');assert.throws(()=>L.go('Bia','chat',{text:'x'}),/chat volta/);
  L.go('Ana','kick',{id:L.room().players[2].id});assert.throws(()=>L.st('Caio'),e=>e.status===410);
- L.go('Bia','state');L.call({...L.P.Ana,action:'leave'});assert.equal(L.st('Bia').host,true);L.call({...L.P.Bia,action:'leave'});assert.equal(L.rooms.size,0);
+ L.go('Bia','state');L.call({...L.P.Ana,action:'leave'});assert.equal(L.st('Bia').host,true);L.call({...L.P.Bia,action:'leave'});
+ const v=L.call({action:'join',code:L.P.Ana.code,name:'Rodrigo'});assert.equal(v.state.host,true);assert.equal(v.state.phase,'lobby');assert.equal(v.state.players.length,1);
+ const w=L.call({action:'join',code:L.P.Ana.code,name:'Rodrigo',old:v.token});assert.equal(w.state.players.length,1);assert.throws(()=>L.call({action:'join',code:L.P.Ana.code,name:'Rodrigo',old:'x'}),e=>e.status===409);
 });
 test('quem chega no meio entra na próxima pergunta com zero',()=>{
  const L=lab({n:5,nivel:'facil'},['Ana','Bia']);L.go('Ana','start');L.open();const d=L.call({action:'join',code:L.P.Ana.code,name:'Duda'});L.P.Duda={code:d.code,token:d.token};assert.equal(L.ans('Duda',500).mine.c,null);L.ans('Ana',700);L.wait(300);L.st('Ana');L.set(L.room().nextAt+1);L.st('Ana');L.open();assert.notEqual(L.ans('Duda',500).mine.c,null);

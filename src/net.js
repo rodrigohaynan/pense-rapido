@@ -13,7 +13,9 @@ async function call(body,s=S){
  const t0=performance.now();let r;
  if(s.kind==='solo')r=JSON.parse(JSON.stringify(Motor.handle(body,local,{grace:0,solo:true,seed:s.seed??null},Date.now())));else r=await post(s.base,body);
  if(r.state)sync(r.state.now,t0,performance.now());return r}
-const keep=s=>{try{s&&s.kind!=='solo'?sessionStorage.setItem('pense-sala',JSON.stringify({code:s.code,token:s.token,base:s.base,kind:s.kind})):sessionStorage.removeItem('pense-sala')}catch{}};
+const keep=s=>{try{s&&s.kind!=='solo'?sessionStorage.setItem('pense-sala',JSON.stringify({code:s.code,token:s.token,base:s.base,kind:s.kind})):sessionStorage.removeItem('pense-sala');if(s&&s.kind!=='solo')localStorage.setItem('pense-vaga',JSON.stringify({code:s.code,token:s.token,base:s.base,kind:s.kind,at:Date.now()}))}catch{}};
+// Última sala deste aparelho, para voltar mesmo depois de sair ou de o app fechar.
+const vaga=()=>{try{const v=JSON.parse(localStorage.getItem('pense-vaga')||'null');return v&&Date.now()-v.at<2*3600000?v:null}catch{return null}},esquece=()=>{try{localStorage.removeItem('pense-vaga')}catch{}};
 const saved=()=>{try{return JSON.parse(sessionStorage.getItem('pense-sala')||'null')}catch{return null}};
 async function enter(where,body,cb){stop();off=0;rtt=Infinity;const s={base:'',...where,cb},r=await call(body,s);S=Object.assign(s,{code:r.code,token:r.token});keep(s);s.cb.state(r.state);loop(s);return r.state}
 async function resume(cb){const o=saved();if(!o)return null;off=0;rtt=Infinity;const s={...o,cb};const r=await call({action:'state',code:s.code,token:s.token},s);S=s;s.cb.state(r.state);loop(s);return r.state}
@@ -33,5 +35,5 @@ async function act(action,x={}){const s=S;if(!s)return null;const r=await call({
 function stop(){const s=S;S=null;if(s){clearTimeout(s.timer);if(s.kind==='solo')local.clear()}}
 function leave(){const s=S;stop();keep(null);if(s&&s.kind!=='solo')call({action:'leave',code:s.code,token:s.token},s).catch(()=>{})}
 document.addEventListener('visibilitychange',()=>{if(!document.hidden&&S)S.wake?.()});
-return {SITE,SEM,App,hour,enter,resume,saved,act,stop,leave,post,forget:()=>keep(null),get on(){return S}};
+return {SITE,SEM,App,hour,enter,resume,saved,act,stop,leave,post,forget:()=>keep(null),vaga,esquece,get on(){return S}};
 })();
