@@ -1,6 +1,6 @@
 {
   "name": "pense-rapido",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "private": true,
   "type": "module",
   "description": "Pense Rápido! Quiz de conhecimentos gerais em que o primeiro a acertar leva, online e offline",
