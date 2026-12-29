@@ -6,7 +6,7 @@ const AV=[...'🦁🐯🦊🐼🐸🐙🦉🐺🐨🐵🦄🐷🐔🦖🐢🐝�
 const av=n=>`<span class="av" style="--c:${COR[n]||COR[0]}" aria-hidden="true">${AV[n]||AV[0]}</span>`;
 const REAGE=['👏','😂','😱','🔥','🤯','😭','😎','🐌'],LET='ABCD',NIV=['Fácil','Médio','Difícil'];
 const MODO={rapido:['Quem acerta primeiro leva','Só o primeiro toque certo pontua. Errou, perde ponto.'],todos:['Todos pontuam','Cada um responde. Quanto mais rápido, mais pontos.'],vidas:['Sobrevivência','Três vidas. Errou ou não respondeu, perde uma.']};
-const NIVEL={facil:'Fácil',medio:'Médio',dificil:'Difícil',misto:'Misturado',crescente:'Vai ficando difícil'},ERRO={sem:'Nada',leve:'Metade',duro:'Tudo'},FORCA={facil:'Fraco',medio:'Médio',dificil:'Forte'};
+const NIVEL={facil:'Fácil',medio:'Médio',dificil:'Difícil',misto:'Misturado',crescente:'Vai ficando difícil'},ERRO={duro:'O valor da pergunta',leve:'Metade do valor',sem:'Nada'},ERRO_EX={duro:'Errou uma que vale 20, perde 20 pontos.',leve:'Errou uma que vale 20, perde 10 pontos.',sem:'Errar não tira pontos.'},FORCA={facil:'Fraco',medio:'Médio',dificil:'Forte'};
 const tema=id=>TEMAS.find(t=>t.id===id)?.nome||'',num=n=>(n>0?'+':n<0?'−':'')+Math.abs(n),seg=ms=>(ms/1000).toFixed(2).replace('.',',')+' s',plural=(n,a,b)=>n+' '+(n===1?a:b);
 
 // ---------- guardado neste aparelho ----------
@@ -61,13 +61,13 @@ function como(){abre(`<h2>Como jogar</h2><ul class="txto"><li>A pergunta aparece
 const seg3=(nome,l,v)=>`<div class="sg" role="group" data-k="${nome}">${l.map(([k,t])=>`<button data-v="${k}" aria-pressed="${k===v}">${t}</button>`).join('')}</div>`;
 function painel(c){const todos=!c.temas.length;return `${chave('sKids','<span>Modo kids<br><span class="mini">Para crianças: figuras, voz e erro sem perda</span></span>',c.kids)}<div class="md" role="group" data-k="modo">${Object.entries(MODO).map(([k,[t,d]])=>`<button data-v="${k}" aria-pressed="${k===c.modo}"><b>${t}</b><span>${c.kids&&k==='rapido'?'Só o primeiro toque certo pontua.':d}</span></button>`).join('')}</div>
  ${c.kids?'':`<div class="op"><h3>Dificuldade</h3>${seg3('nivel',Object.entries(NIVEL),c.nivel)}</div>`}<div class="op"><h3>Perguntas</h3>${seg3('n',[5,10,15,20,30,50].map(n=>[n,n]),c.n)}</div>${c.kids?`<div class="op"><h3>Tempo para responder</h3>${seg3('tempo',[15,20,30].map(n=>[n,n+' s']),c.tempo)}</div>`:`
- <details class="mais"${maisAberto?' open':''}><summary>Mais ajustes</summary><div><div class="op"><h3>Tempo para responder</h3>${seg3('tempo',[8,12,15,20,30].map(n=>[n,n+' s']),c.tempo)}</div><div class="op"><h3>Quem erra perde</h3>${seg3('erro',Object.entries(ERRO),c.erro)}</div>
+ <details class="mais"${maisAberto?' open':''}><summary>Mais ajustes</summary><div><div class="op"><h3>Tempo para responder</h3>${seg3('tempo',[8,12,15,20,30].map(n=>[n,n+' s']),c.tempo)}</div><div class="op"><h3>Quem erra perde</h3>${seg3('erro',Object.entries(ERRO),c.erro)}<p class="mini">${ERRO_EX[c.erro]}</p></div>
  <div class="op"><h3>Temas</h3><div class="sg" data-k="temas"><button data-v="" aria-pressed="${todos}">Todos</button>${TEMAS.map(t=>`<button data-v="${t.id}" aria-pressed="${c.temas.includes(t.id)}">${t.nome}</button>`).join('')}</div></div>${chave('sPod','Poderes (50:50, dobro e escudo)',c.poderes)}${chave('sOuro','Pergunta de ouro',c.ouro)}</div></details>`}`}
 let maisAberto=false;
 function ligaPainel(el,get,set){
  const dm=$('details.mais',el);if(dm)dm.ontoggle=e=>maisAberto=e.target.open;
  el.onclick=e=>{const b=e.target.closest('button');if(!b)return;let c={...get()};if(b.id==='sKids')c=comKids(c,!c.kids);else if(b.id==='sPod')c.poderes=!c.poderes;else if(b.id==='sOuro')c.ouro=!c.ouro;else{const k=b.closest('[data-k]')?.dataset.k,v=b.dataset.v;if(!k)return;if(k==='temas')c.temas=v?c.temas.includes(v)?c.temas.filter(x=>x!==v):[...c.temas,v]:[];else c[k]=['n','tempo'].includes(k)?+v:v}P.cfg=Motor.config(c,c);salva();set(P.cfg)}}
-const resumo=c=>c.kids?`Modo kids. ${MODO[c.modo][0]}. ${plural(c.n,'pergunta','perguntas')} para crianças, ${c.tempo} segundos cada. Errar não tira pontos.`:`${MODO[c.modo][0]}. ${plural(c.n,'pergunta','perguntas')}, ${NIVEL[c.nivel].toLowerCase()}, ${c.tempo} segundos cada. ${c.temas.length?'Temas: '+c.temas.map(tema).join(', ')+'.':'Todos os temas.'} ${c.erro==='sem'?'Errar não tira pontos.':c.erro==='leve'?'Errar tira metade do valor.':'Errar tira o valor inteiro.'}`;
+const resumo=c=>c.kids?`Modo kids. ${MODO[c.modo][0]}. ${plural(c.n,'pergunta','perguntas')} para crianças, ${c.tempo} segundos cada. Errar não tira pontos.`:`${MODO[c.modo][0]}. ${plural(c.n,'pergunta','perguntas')}, ${NIVEL[c.nivel].toLowerCase()}, ${c.tempo} segundos cada. ${c.temas.length?'Temas: '+c.temas.map(tema).join(', ')+'.':'Todos os temas.'} ${c.erro==='sem'?'Errar não tira pontos.':c.erro==='leve'?'Quem erra perde metade do valor da pergunta.':'Quem erra perde o valor da pergunta.'}`;
 
 // ---------- robôs e desafio do dia ----------
 function robos(){
