@@ -4,7 +4,7 @@ const r=f=>fs.readFileSync(f,'utf8'),b64=f=>fs.readFileSync(f).toString('base64'
 export const plain=f=>{const s=r(f).replace(/^import [^;]*;\s*$/gm,'').replace(/^export (?=(?:async )?function|const|let)/gm,'');if(/^\s*(import|export)\s/m.test(s))throw Error('Módulo não convertido: '+f);return s};
 export const motor=()=>[r('src/cripto.js'),plain('src/banco.mjs'),plain('src/sala.mjs')].join('\n');
 if(process.argv[1]?.endsWith('build.mjs')){
-const fonts=`@font-face{font-family:"Kanit";font-style:italic;font-weight:900;src:url(data:font/woff2;base64,${b64('fonts/kanit-latin-900-italic.woff2')}) format("woff2")}@font-face{font-family:"Figtree";font-weight:300 900;src:url(data:font/woff2;base64,${b64('fonts/figtree-latin-wght-normal.woff2')}) format("woff2")}`;
+const fonts=`@font-face{font-family:"Kanit";font-style:italic;font-weight:900;font-display:swap;src:url(data:font/woff2;base64,${b64('fonts/kanit-latin-900-italic.woff2')}) format("woff2")}@font-face{font-family:"Figtree";font-weight:300 900;font-display:swap;src:url(data:font/woff2;base64,${b64('fonts/figtree-latin-wght-normal.woff2')}) format("woff2")}`;
 const js=[r('vendor/qrcode.js'),`const Motor=(()=>{${motor()}\nreturn {handle,draw,config,seeded,moderate,BANCO,TEMAS,PADRAO,BASE}})();`,r('src/audio.js'),r('src/net.js'),r('src/app.js')].join('\n').replace(/<\/script/gi,'<\\/script');
 const make=(head,pre='')=>r('src/index.html').replace('<!--CABECA-->',()=>head).replace('/*CSS*/',()=>r('src/style.css').replace('/*FONTES*/',()=>fonts)).replace('/*JS*/',()=>pre+js);
 const og=(p,c)=>`<meta property="og:${p}" content="${c}">`,desc='O primeiro a acertar leva o ponto. Entre na sala e mostre que é o mais rápido!';
