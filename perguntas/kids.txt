@@ -45,7 +45,7 @@ Qual fruta tem coroa e casca que espeta?|🍍 Abacaxi|🍌 Banana|🍇 Uva|🍓 
 De que fruta é feito o suco de laranja?|🍊 Laranja|🍓 Morango|🍇 Uva|🍌 Banana
 O que usamos para escovar os dentes?|Escova|Colher|Lápis|Meia
 O que usamos para tomar sopa?|Colher|Tesoura|Chave|Escova
-O que usamos quando está chovendo?|☂️ Guarda-chuva|🕶️ Óculos de sol|🩱 Maiô|🎈 Balão
+O que usamos quando está chovendo?|☂️ Guarda-chuva|🕶️ Óculos de sol|🧦 Meia|🎈 Balão
 O que usamos para cortar papel?|✂️ Tesoura|🥄 Colher|🧽 Esponja|🧦 Meia
 O que usamos para desenhar?|🖍️ Giz de cera|🧦 Meia|🔑 Chave|🥄 Colher
 O que usamos nos pés?|👟 Tênis|🧢 Boné|🧤 Luva|👓 Óculos

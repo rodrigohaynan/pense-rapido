@@ -2195,17 +2195,17 @@ export const BANCO="0|1||Qual é o maior oceano do planeta?|Pacífico|Atlântico
 -1|1||Quem faz teia?|🕷️ Aranha|🐝 Abelha|🐜 Formiga|🐌 Caracol|\n\
 -1|1||Quantas patas tem um cachorro?|4|2|6|8|\n\
 -1|1||Quantas patas tem uma galinha?|2|4|3|6|\n\
--1|1||Qual é a cor do céu em um dia de sol?|🟦 Azul|🟩 Verde|🟥 Vermelho|🟫 Marrom|\n\
--1|1||Qual é a cor da grama?|🟩 Verde|🟦 Azul|🟪 Roxo|🟥 Vermelho|\n\
--1|1||Qual é a cor da banana madura?|🟨 Amarelo|🟦 Azul|🟪 Roxo|⬛ Preto|\n\
--1|1||Qual é a cor do morango?|🟥 Vermelho|🟦 Azul|⬛ Preto|🟫 Marrom|\n\
--1|1||Qual é a cor do leite?|⬜ Branco|🟩 Verde|🟥 Vermelho|🟦 Azul|\n\
--1|1||Qual é a cor do carro dos bombeiros?|🟥 Vermelho|🟩 Verde|🟪 Roxo|🟫 Marrom|\n\
--1|1||Azul com amarelo vira qual cor?|🟩 Verde|🟥 Vermelho|⬛ Preto|⬜ Branco|\n\
--1|1||Vermelho com amarelo vira qual cor?|🟧 Laranja|🟦 Azul|🟩 Verde|⬛ Preto|\n\
--1|1||Vermelho com branco vira qual cor?|🌸 Rosa|🟩 Verde|🟦 Azul|🟨 Amarelo|\n\
--1|1||No semáforo, qual cor manda parar?|🔴 Vermelho|🟢 Verde|🟡 Amarelo|🔵 Azul|\n\
--1|1||No semáforo, qual cor deixa o carro passar?|🟢 Verde|🔴 Vermelho|🟣 Roxo|🔵 Azul|\n\
+-1|1||Qual é a cor do céu em um dia de sol?|Azul|Verde|Vermelho|Marrom|\n\
+-1|1||Qual é a cor da grama?|💚 Verde|💙 Azul|💜 Roxo|❤️ Vermelho|\n\
+-1|1||Qual é a cor da banana madura?|💛 Amarelo|💙 Azul|💜 Roxo|🖤 Preto|\n\
+-1|1||Qual é a cor do morango?|Vermelho|Azul|Preto|Marrom|\n\
+-1|1||Qual é a cor do leite?|Branco|Verde|Vermelho|Azul|\n\
+-1|1||Qual é a cor do carro dos bombeiros?|Vermelho|Verde|Roxo|Marrom|\n\
+-1|1||Azul com amarelo vira qual cor?|Verde|Vermelho|Preto|Branco|\n\
+-1|1||Vermelho com amarelo vira qual cor?|🧡 Laranja|💙 Azul|💚 Verde|🖤 Preto|\n\
+-1|1||Vermelho com branco vira qual cor?|Rosa|Verde|Azul|Amarelo|\n\
+-1|1||No semáforo, qual cor manda parar?|Vermelho|Verde|Amarelo|Azul|\n\
+-1|1||No semáforo, qual cor deixa o carro passar?|Verde|Vermelho|Roxo|Azul|\n\
 -1|1||Qual destas é uma fruta?|🍎 Maçã|🥕 Cenoura|🍞 Pão|🧀 Queijo|\n\
 -1|1||Qual destes é um doce?|🍫 Chocolate|🥦 Brócolis|🍚 Arroz|🥚 Ovo|\n\
 -1|1||O que a vaca nos dá para beber?|🥛 Leite|🧃 Suco|☕ Café|💧 Água|\n\
@@ -2213,16 +2213,16 @@ export const BANCO="0|1||Qual é o maior oceano do planeta?|Pacífico|Atlântico
 -1|1||Onde guardamos o sorvete para não derreter?|🧊 No congelador|🔥 No fogão|🛏️ Na cama|🎒 Na mochila|\n\
 -1|1||Qual fruta tem coroa e casca que espeta?|🍍 Abacaxi|🍌 Banana|🍇 Uva|🍓 Morango|\n\
 -1|1||De que fruta é feito o suco de laranja?|🍊 Laranja|🍓 Morango|🍇 Uva|🍌 Banana|\n\
--1|1||O que usamos para escovar os dentes?|🪥 Escova|🥄 Colher|✏️ Lápis|🧦 Meia|\n\
--1|1||O que usamos para tomar sopa?|🥄 Colher|✂️ Tesoura|🔑 Chave|🪥 Escova|\n\
--1|1||O que usamos quando está chovendo?|☂️ Guarda-chuva|🕶️ Óculos de sol|🩱 Maiô|🪁 Pipa|\n\
+-1|1||O que usamos para escovar os dentes?|Escova|Colher|Lápis|Meia|\n\
+-1|1||O que usamos para tomar sopa?|Colher|Tesoura|Chave|Escova|\n\
+-1|1||O que usamos quando está chovendo?|☂️ Guarda-chuva|🕶️ Óculos de sol|🧦 Meia|🎈 Balão|\n\
 -1|1||O que usamos para cortar papel?|✂️ Tesoura|🥄 Colher|🧽 Esponja|🧦 Meia|\n\
 -1|1||O que usamos para desenhar?|🖍️ Giz de cera|🧦 Meia|🔑 Chave|🥄 Colher|\n\
 -1|1||O que usamos nos pés?|👟 Tênis|🧢 Boné|🧤 Luva|👓 Óculos|\n\
 -1|1||O que usamos na cabeça?|🧢 Boné|👟 Tênis|🧦 Meia|👖 Calça|\n\
 -1|1||O que usamos nas mãos quando está frio?|🧤 Luvas|👟 Tênis|🧢 Boné|👖 Calça|\n\
 -1|1||O que abre a porta de casa?|🔑 Chave|🥄 Colher|⚽ Bola|📖 Livro|\n\
--1|1||O que mostra as horas?|⏰ Relógio|📖 Livro|🪑 Cadeira|🧸 Ursinho|\n\
+-1|1||O que mostra as horas?|⏰ Relógio|📖 Livro|🛋️ Sofá|🧸 Ursinho|\n\
 -1|1||Com o que vemos as coisas?|👀 Olhos|👂 Orelhas|👃 Nariz|🦶 Pés|\n\
 -1|1||Com o que ouvimos música?|👂 Orelhas|👀 Olhos|👃 Nariz|✋ Mãos|\n\
 -1|1||Com o que sentimos o cheiro das flores?|👃 Nariz|👂 Orelhas|👀 Olhos|🦶 Pés|\n\
@@ -2246,7 +2246,7 @@ export const BANCO="0|1||Qual é o maior oceano do planeta?|Pacífico|Atlântico
 -1|1||Onde a gente faz castelo de areia?|🏖️ Praia|🏫 Escola|🛏️ Cama|🚗 Carro|\n\
 -1|1||Quem traz presentes no Natal?|🎅 Papai Noel|🐰 Coelhinho|🧚 Fada|🤡 Palhaço|\n\
 -1|1||Qual bicho traz ovos de chocolate na Páscoa?|🐰 Coelho|🐱 Gato|🦁 Leão|🐟 Peixe|\n\
--1|1||O que a gente assopra no aniversário?|🕯️ As velinhas|🎁 O presente|🪑 A cadeira|🥤 O suco|\n\
+-1|1||O que a gente assopra no aniversário?|🕯️ As velinhas|🎁 O presente|🎂 O bolo|🥤 O suco|\n\
 -1|1||Quem perdeu o sapatinho de cristal?|👠 Cinderela|🍎 Branca de Neve|🧜‍♀️ Sereia|🐺 Lobo|\n\
 -1|1||Quem comeu a maçã envenenada?|🍎 Branca de Neve|👠 Cinderela|🐷 Porquinho|🧜‍♀️ Sereia|\n\
 -1|1||De quem o nariz cresce quando mente?|🤥 Pinóquio|🐺 Lobo Mau|🐷 Porquinho|🎅 Papai Noel|\n\
@@ -2256,7 +2256,7 @@ export const BANCO="0|1||Qual é o maior oceano do planeta?|Pacífico|Atlântico
 -1|1||Qual personagem da Turma da Mônica tem um coelhinho azul?|Mônica|Magali|Cascão|Cebolinha|\n\
 -1|1||Qual destes é redondo?|⚽ Bola|📖 Livro|🚪 Porta|📺 Televisão|\n\
 -1|1||Quantos lados tem o triângulo? 🔺|3|4|5|2|\n\
--1|1||Quantos lados tem o quadrado? 🟦|4|3|5|6|\n\
+-1|1||Quantos lados tem o quadrado? 🔲|4|3|5|6|\n\
 -1|1||Qual destes é o maior?|🐘 Elefante|🐭 Rato|🐱 Gato|🐜 Formiga|\n\
 -1|1||Qual destes é o menor?|🐜 Formiga|🐘 Elefante|🐴 Cavalo|🐶 Cachorro|\n\
 -1|1||Qual destes é quente?|🔥 Fogo|🧊 Gelo|🍦 Sorvete|⛄ Boneco de neve|\n\
@@ -2421,37 +2421,36 @@ export const BANCO="0|1||Qual é o maior oceano do planeta?|Pacífico|Atlântico
 -1|1|k-conta|Quantos têm aqui? 🌻🌻🌻🌻🌻🌻🌻🌻🌻|9|7|8|11|\n\
 -1|1|k-conta|Quantos têm aqui? 🐟🐟|2|1|4|3|\n\
 -1|1|k-conta|Quantos têm aqui? 🐟🐟🐟🐟🐟🐟|6|4|8|7|\n\
--1|1|k-cor|Que cor é esta? 🟥|Vermelho|Marrom|Azul|Amarelo|\n\
--1|1|k-cor|Que cor é esta? 🟦|Azul|Vermelho|Laranja|Preto|\n\
--1|1|k-cor|Que cor é esta? 🟩|Verde|Preto|Vermelho|Marrom|\n\
--1|1|k-cor|Que cor é esta? 🟨|Amarelo|Azul|Preto|Verde|\n\
--1|1|k-cor|Que cor é esta? 🟧|Laranja|Vermelho|Roxo|Amarelo|\n\
--1|1|k-cor|Que cor é esta? 🟪|Roxo|Marrom|Vermelho|Verde|\n\
--1|1|k-cor|Que cor é esta? 🟫|Marrom|Verde|Vermelho|Preto|\n\
--1|1|k-cor|Que cor é esta? ⬛|Preto|Verde|Roxo|Amarelo|\n\
--1|1|k-num|Que número vem depois do 1?|2|5|1|3|\n\
--1|1|k-num|Que número vem depois do 2?|3|5|2|4|\n\
--1|1|k-num|Que número vem depois do 3?|4|5|3|7|\n\
--1|1|k-num|Que número vem depois do 4?|5|6|7|4|\n\
--1|1|k-num|Que número vem depois do 5?|6|9|8|7|\n\
--1|1|k-num|Que número vem depois do 6?|7|10|9|8|\n\
--1|1|k-num|Que número vem depois do 7?|8|10|11|9|\n\
+-1|1|k-cor|Que cor é esta? ❤️|Vermelho|Azul|Preto|Verde|\n\
+-1|1|k-cor|Que cor é esta? 💙|Azul|Preto|Amarelo|Roxo|\n\
+-1|1|k-cor|Que cor é esta? 💚|Verde|Amarelo|Preto|Vermelho|\n\
+-1|1|k-cor|Que cor é esta? 💛|Amarelo|Vermelho|Roxo|Verde|\n\
+-1|1|k-cor|Que cor é esta? 🧡|Laranja|Azul|Amarelo|Preto|\n\
+-1|1|k-cor|Que cor é esta? 💜|Roxo|Vermelho|Laranja|Amarelo|\n\
+-1|1|k-cor|Que cor é esta? 🖤|Preto|Laranja|Azul|Vermelho|\n\
+-1|1|k-num|Que número vem depois do 1?|2|1|5|4|\n\
+-1|1|k-num|Que número vem depois do 2?|3|2|4|6|\n\
+-1|1|k-num|Que número vem depois do 3?|4|3|7|6|\n\
+-1|1|k-num|Que número vem depois do 4?|5|4|7|6|\n\
+-1|1|k-num|Que número vem depois do 5?|6|5|7|8|\n\
+-1|1|k-num|Que número vem depois do 6?|7|6|8|10|\n\
+-1|1|k-num|Que número vem depois do 7?|8|9|10|7|\n\
 -1|1|k-num|Que número vem depois do 8?|9|10|8|11|\n\
--1|1|k-num|Que número vem depois do 9?|10|13|9|11|\n\
--1|1|k-num|Que número vem depois do 10?|11|10|12|13|\n\
--1|1|k-num|Que número vem depois do 11?|12|11|13|14|\n\
--1|1|k-num|Que número vem depois do 12?|13|16|14|15|\n\
--1|1|k-soma|Quanto é 1 + 1?|2|4|1|3|\n\
--1|1|k-soma|Quanto é 2 + 1?|3|5|2|1|\n\
--1|1|k-soma|Quanto é 2 + 2?|4|5|2|3|\n\
--1|1|k-soma|Quanto é 3 + 1?|4|3|6|2|\n\
--1|1|k-soma|Quanto é 3 + 2?|5|3|6|4|\n\
--1|1|k-soma|Quanto é 4 + 1?|5|6|7|3|\n\
--1|1|k-soma|Quanto é 5 + 1?|6|7|5|4|\n\
--1|1|k-soma|Quanto é 3 + 3?|6|7|4|8|\n\
--1|1|k-soma|Quanto é 4 + 2?|6|8|4|5|\n\
--1|1|k-soma|Quanto é 5 + 2?|7|9|6|5|\n\
--1|1|k-soma|Quanto é 4 + 4?|8|9|7|6|\n\
--1|1|k-soma|Quanto é 5 + 5?|10|8|9|11|\n\
--1|1|k-soma|Quanto é 6 + 1?|7|5|9|6|\n\
+-1|1|k-num|Que número vem depois do 9?|10|13|11|9|\n\
+-1|1|k-num|Que número vem depois do 10?|11|13|14|10|\n\
+-1|1|k-num|Que número vem depois do 11?|12|14|13|15|\n\
+-1|1|k-num|Que número vem depois do 12?|13|14|12|16|\n\
+-1|1|k-soma|Quanto é 1 + 1?|2|3|1|4|\n\
+-1|1|k-soma|Quanto é 2 + 1?|3|4|2|1|\n\
+-1|1|k-soma|Quanto é 2 + 2?|4|2|3|6|\n\
+-1|1|k-soma|Quanto é 3 + 1?|4|5|6|2|\n\
+-1|1|k-soma|Quanto é 3 + 2?|5|3|6|7|\n\
+-1|1|k-soma|Quanto é 4 + 1?|5|4|3|6|\n\
+-1|1|k-soma|Quanto é 5 + 1?|6|7|4|5|\n\
+-1|1|k-soma|Quanto é 3 + 3?|6|5|4|7|\n\
+-1|1|k-soma|Quanto é 4 + 2?|6|8|7|4|\n\
+-1|1|k-soma|Quanto é 5 + 2?|7|5|9|6|\n\
+-1|1|k-soma|Quanto é 4 + 4?|8|9|10|7|\n\
+-1|1|k-soma|Quanto é 5 + 5?|10|11|8|9|\n\
+-1|1|k-soma|Quanto é 6 + 1?|7|9|6|8|\n\
 -1|1|k-soma|Quanto é 2 + 5?|7|6|9|5|".split('\n').map(l=>{const c=l.split('|');return {t:TEMAS[c[0]]?.id||'kids',n:+c[1],g:c[2],p:c[3],a:c.slice(4,8),x:c[8]}});
