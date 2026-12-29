@@ -727,19 +727,80 @@ Terra do Sol e capital do Ceará|Fortaleza|1
 Cidade do Sol, no Nordeste|Natal|2`);
 for(const [a,c,n] of CAP)add('curiosidades',+n,`Qual cidade tem o apelido de ${a}?`,[c,...three(c,CAP.map(x=>x[1]))],'apelido');
 
+// ---------- modo kids (sempre no fim, para não mudar a ordem das outras) ----------
+fs.readFileSync(path.join(dir,'kids.txt'),'utf8').split('\n').forEach((l,i)=>{l=l.trim();if(!l||l[0]==='#')return;const c=l.split('|');if(c.length!==5)throw Error('kids.txt linha '+(i+1)+': '+l);add('kids',1,c[0],c.slice(1),'')});
+const BICHO=rows(`🐶|Cachorro|o
+🐱|Gato|o
+🐮|Vaca|a
+🐴|Cavalo|o
+🐷|Porco|o
+🐔|Galinha|a
+🦁|Leão|o
+🐘|Elefante|o
+🦒|Girafa|a
+🐵|Macaco|o
+🐸|Sapo|o
+🐍|Cobra|a
+🐢|Tartaruga|a
+🐰|Coelho|o
+🐟|Peixe|o
+🦈|Tubarão|o
+🐙|Polvo|o
+🦋|Borboleta|a
+🐝|Abelha|a
+🐧|Pinguim|o
+🦉|Coruja|a
+🐊|Jacaré|o
+🐜|Formiga|a
+🦓|Zebra|a
+🐼|Panda|o
+🦖|Dinossauro|o`),COISA=rows(`🍎|Maçã|a
+🍌|Banana|a
+🍇|Uva|a
+🍓|Morango|o
+🍉|Melancia|a
+🍍|Abacaxi|o
+🥕|Cenoura|a
+🌽|Milho|o
+🍕|Pizza|a
+🍦|Sorvete|o
+🍫|Chocolate|o
+🥚|Ovo|o
+⚽|Bola|a
+🚗|Carro|o
+✈️|Avião|o
+🚲|Bicicleta|a
+🏠|Casa|a
+🌳|Árvore|a
+🌻|Flor|a
+⭐|Estrela|a
+🔑|Chave|a
+📖|Livro|o
+👟|Tênis|o
+🎈|Balão|o`);
+for(const [e,n,g] of BICHO){add('kids',1,`Que bicho é este? ${e}`,[n,...three(n,BICHO.map(x=>x[1]))],'k-bicho');add('kids',1,`Cadê ${g} ${n.toLowerCase()}?`,[e,...three(e,BICHO.map(x=>x[0]))],'k-cade')}
+for(const [e,n,g] of COISA){add('kids',1,`O que é isto? ${e}`,[n,...three(n,COISA.map(x=>x[1]))],'k-coisa');add('kids',1,`Cadê ${g} ${n.toLowerCase()}?`,[e,...three(e,COISA.map(x=>x[0]))],'k-cade')}
+const letra=n=>n.normalize('NFD')[0];
+for(const [e,n] of [...BICHO,...COISA].filter((_,i)=>i%2===0)){const L=letra(n),o=mix([...BICHO,...COISA].filter(x=>letra(x[1])!==L)).slice(0,3).map(x=>x[0]+' '+x[1]);add('kids',1,`Qual começa com a letra ${L}?`,[e+' '+n,...o],'k-letra')}
+for(const [i,e] of ['🍎','⭐','🐥','⚽','🎈','🍓','🚗','🌻','🐟'].entries())for(const k of [2+i%4,6+i%4])add('kids',1,`Quantos têm aqui? ${e.repeat(k)}`,[String(k),...near(k,[1,-1,2,-2])],'k-conta');
+for(const [e,n] of [['❤️','Vermelho'],['💙','Azul'],['💚','Verde'],['💛','Amarelo'],['🧡','Laranja'],['💜','Roxo'],['🖤','Preto']])add('kids',1,`Que cor é esta? ${e}`,[n,...three(n,['Vermelho','Azul','Verde','Amarelo','Laranja','Roxo','Preto'])],'k-cor');
+for(let i=1;i<=12;i++)add('kids',1,`Que número vem depois do ${i}?`,[String(i+1),...near(i+1,[1,-1,2,3])],'k-num');
+for(const [a,b] of [[1,1],[2,1],[2,2],[3,1],[3,2],[4,1],[5,1],[3,3],[4,2],[5,2],[4,4],[5,5],[6,1],[2,5]])add('kids',1,`Quanto é ${a} + ${b}?`,[String(a+b),...near(a+b,[1,-1,2,-2])],'k-soma');
+
 // ---------- conferência ----------
-const err=[],perg=new Map(),ids=new Set(TEMAS.map(t=>t[0]));
+const err=[],perg=new Map(),ids=new Set([...TEMAS.map(t=>t[0]),'kids']);
 for(const q of out){const s=`[${q.t}] ${q.p}`;q.a=q.a.map(String);
  if(!ids.has(q.t))err.push('tema '+s);if(q.a.length!==4||q.a.some(x=>!x))err.push('alternativas '+s+' '+q.a);
  if(new Set(q.a.map(x=>x.toLowerCase())).size!==4)err.push('repetida '+s+' '+q.a);
  if(q.p.length>130)err.push('longa '+s);if(q.a.some(x=>x.length>42))err.push('alternativa longa '+s+' '+q.a);if((q.x||'').length>110)err.push('curiosidade longa '+s);
  if([q.p,...q.a,q.x||''].some(x=>/[|\t~]/.test(x)))err.push('caractere '+s);
+ if([q.p,...q.a].some(x=>/[\u{1F7E0}-\u{1F7EB}\u{1FA70}-\u{1FAFF}\u{1F90D}\u{1F90E}\u{1F9BE}\u{1F9BF}\u{1FA80}-\u{1FAFF}]/u.test(x)))err.push('figura nova demais para Android antigo '+s);
  const k=q.p+'|'+q.a[0];if(perg.has(k))err.push('duplicada '+s);perg.set(k,1);
- if(q.a[0].length>3&&q.p.toLowerCase().includes(q.a[0].toLowerCase())&&!q.p.includes('é ave, peixe'))err.push('entrega a resposta '+s+' → '+q.a[0]);}
+ if(q.a[0].length>3&&q.p.toLowerCase().includes(q.a[0].toLowerCase())&&!q.p.includes('é ave, peixe')&&q.t!=='kids')err.push('entrega a resposta '+s+' → '+q.a[0]);}
 if(err.length){console.error(err.join('\n'));process.exit(1)}
 const linha=q=>[TEMAS.findIndex(t=>t[0]===q.t),q.n,q.g,q.p,...q.a,q.x].join('|');
 fs.writeFileSync(path.join(dir,'../src/banco.mjs'),`// Gerado por perguntas/gerar.mjs. Para mudar perguntas, edite os arquivos em perguntas/.
 export const TEMAS=${JSON.stringify(TEMAS.map(([id,nome])=>({id,nome})))};
-export const BANCO=${JSON.stringify(out.map(linha).join('\n')).replace(/\\n/g,'\\n\\\n')}.split('\\n').map(l=>{const c=l.split('|');return {t:TEMAS[c[0]].id,n:+c[1],g:c[2],p:c[3],a:c.slice(4,8),x:c[8]}});
+export const BANCO=${JSON.stringify(out.map(linha).join('\n')).replace(/\\n/g,'\\n\\\n')}.split('\\n').map(l=>{const c=l.split('|');return {t:TEMAS[c[0]]?.id||'kids',n:+c[1],g:c[2],p:c[3],a:c.slice(4,8),x:c[8]}});
 `);
 const tab={};for(const q of out){(tab[q.t]??=[0,0,0])[q.n-1]++}console.table(tab);console.log('Total:',out.length);

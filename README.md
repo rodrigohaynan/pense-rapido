@@ -15,6 +15,9 @@ Quiz de conhecimentos gerais: o primeiro a tocar na alternativa certa leva o pon
 ## Perguntas
 Edite os arquivos `perguntas/*.txt`, uma por linha: `nível|pergunta|certa|errada|errada|errada|curiosidade`. Nível 1 a 3; a curiosidade é opcional. As tabelas de `perguntas/gerar.mjs` criam o resto (capitais, siglas, inglês, contas…). `npm run perguntas` confere repetições, tamanho e alternativas e gera `src/banco.mjs`.
 
+## Modo kids
+Perguntas em `perguntas/kids.txt` (`pergunta|certa|errada|errada|errada`), com figuras e leitura em voz alta. Errar não desconta. O chat é livre, com filtro de palavrões e de xingamentos leves, e bloqueia telefone, e-mail e link.
+
 ## Publicar
 Netlify lê o `netlify.toml`. As salas ficam no Netlify Blobs (`pense-salas-v1`) e expiram em 2 horas. O endereço do site está em `src/net.js` (`SITE`) e `build.mjs`.
 

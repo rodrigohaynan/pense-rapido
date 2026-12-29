@@ -26,7 +26,7 @@ function fx(k,a){if(on())try{FX[k](ac.currentTime,a)}catch{}}
 function relogio(left){parar();let i=0;const go=()=>{const s=left();if(s<=0)return;fx('tique',i++%2?760:980);tickTimer=setTimeout(go,s<3?220:s<6?400:800)};go()}
 function parar(){clearTimeout(tickTimer);tickTimer=null}
 function vibra(p){if(cfg.vib)try{navigator.vibrate?.(p)}catch{}}
-let voz=null;function fala(t){if(!cfg.voz)return;if(window.PenseApp)return PenseApp.falar(t);if(!('speechSynthesis' in window))return;try{voz=voz||speechSynthesis.getVoices().find(v=>/^pt[-_]BR/i.test(v.lang))||speechSynthesis.getVoices().find(v=>/^pt/i.test(v.lang));speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang='pt-BR';if(voz)u.voice=voz;u.rate=1.15;speechSynthesis.speak(u)}catch{}}
+let voz=null;function fala(t,sempre){if(!(cfg.voz||sempre&&cfg.som))return;t=t.replace(/[\u{1F000}-\u{1FAFF}\u2190-\u2BFF\uFE0F\u200D]/gu,' ').trim();if(!/\p{L}|\d/u.test(t))return;if(window.PenseApp)return PenseApp.falar(t);if(!('speechSynthesis' in window))return;try{voz=voz||speechSynthesis.getVoices().find(v=>/^pt[-_]BR/i.test(v.lang))||speechSynthesis.getVoices().find(v=>/^pt/i.test(v.lang));speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang='pt-BR';if(voz)u.voice=voz;u.rate=1.15;speechSynthesis.speak(u)}catch{}}
 function cala(){if(window.PenseApp)PenseApp.calar?.();try{speechSynthesis.cancel()}catch{}}
 document.addEventListener('pointerdown',init,{capture:true,passive:true});document.addEventListener('keydown',init,true);
 document.addEventListener('visibilitychange',()=>{if(!ac)return;if(document.hidden)ac.suspend().catch(()=>{});else if(cfg.som)ac.resume().catch(()=>{})});

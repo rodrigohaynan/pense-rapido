@@ -60,6 +60,13 @@ test('sala: apelido repetido, vaga de volta, expulsão, saída de quem organiza,
 test('quem chega no meio entra na próxima pergunta com zero',()=>{
  const L=lab({n:5,nivel:'facil'},['Ana','Bia']);L.go('Ana','start');L.open();const d=L.call({action:'join',code:L.P.Ana.code,name:'Duda'});L.P.Duda={code:d.code,token:d.token};assert.equal(L.ans('Duda',500).mine.c,null);L.ans('Ana',700);L.wait(300);L.st('Ana');L.set(L.room().nextAt+1);L.st('Ana');L.open();assert.notEqual(L.ans('Duda',500).mine.c,null);
 });
+test('modo kids: só perguntas infantis, erro sem perda, chat livre com filtro',()=>{
+ const L=lab({kids:true,modo:'todos',n:10,erro:'duro',tempo:8});assert.equal(L.room().cfg.erro,'sem');assert.ok(L.room().cfg.tempo>=15);L.wait(1000);L.go('Bia','chat',{text:'Eu tenho um gato chamado Pipoca, e você?'});
+ for(const t of ['vai p.u.t.a','m3rd4','caraaaalho','você é idiota','fala no 67 99999-1234','olha www.site.com']){L.wait(1000);assert.throws(()=>L.go('Bia','chat',{text:t}),e=>e.status===422,t)}
+ for(const t of ['Boston é longe','A computação é legal','Vou custar a chegar','Que cachorro fofo','Minha vó fez pamonha','Eu e o Caio ou a Ana'])assert.ok((L.wait(1000),L.go('Bia','chat',{text:t})),t);
+ L.go('Ana','start');assert.equal(L.room().qs.length,10);assert.ok(L.room().qs.every(x=>BANCO[x.i].t==='kids'));L.open();L.ans('Bia',900,false);assert.ok(L.pts().Bia===0);
+ for(let i=0;i<40;i++)assert.ok(draw(config({n:20})).every(x=>BANCO[x.i].t!=='kids'));
+});
 test('partida pausa quando ninguém está conectado',()=>{
  const L=lab({n:5},['Ana','Bia']);L.go('Ana','start');L.open();L.wait(300000);const s=L.st('Ana');assert.equal(s.qi,0);assert.equal(s.phase,'valendo');
 });

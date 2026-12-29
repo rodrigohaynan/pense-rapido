@@ -2168,4 +2168,290 @@ export const BANCO="0|1||Qual é o maior oceano do planeta?|Pacífico|Atlântico
 14|3|apelido|Qual cidade tem o apelido de Cidade das Mangueiras?|Belém|Recife|São Paulo|Paris|\n\
 14|2|apelido|Qual cidade tem o apelido de Ilha da Magia?|Florianópolis|Belém|Roma|Nova York|\n\
 14|1|apelido|Qual cidade tem o apelido de Terra do Sol e capital do Ceará?|Fortaleza|Florianópolis|Nova York|Recife|\n\
-14|2|apelido|Qual cidade tem o apelido de Cidade do Sol, no Nordeste?|Natal|Florianópolis|Paris|São Paulo|".split('\n').map(l=>{const c=l.split('|');return {t:TEMAS[c[0]].id,n:+c[1],g:c[2],p:c[3],a:c.slice(4,8),x:c[8]}});
+14|2|apelido|Qual cidade tem o apelido de Cidade do Sol, no Nordeste?|Natal|Florianópolis|Paris|São Paulo|\n\
+-1|1||Qual bicho faz \"au au\"?|🐶 Cachorro|🐱 Gato|🐮 Vaca|🐔 Galinha|\n\
+-1|1||Qual bicho faz \"miau\"?|🐱 Gato|🐶 Cachorro|🐸 Sapo|🐷 Porco|\n\
+-1|1||Qual bicho faz \"muuu\"?|🐮 Vaca|🐴 Cavalo|🐑 Ovelha|🦆 Pato|\n\
+-1|1||Qual bicho faz \"quá quá\"?|🦆 Pato|🐷 Porco|🦁 Leão|🐱 Gato|\n\
+-1|1||Qual bicho faz \"cocoricó\"?|🐓 Galo|🐸 Sapo|🐶 Cachorro|🐟 Peixe|\n\
+-1|1||Qual bicho faz \"oinc oinc\"?|🐷 Porco|🐮 Vaca|🐍 Cobra|🦉 Coruja|\n\
+-1|1||Qual bicho faz \"bééé\"?|🐑 Ovelha|🐴 Cavalo|🐘 Elefante|🐱 Gato|\n\
+-1|1||Qual bicho tem uma tromba comprida?|🐘 Elefante|🦒 Girafa|🐻 Urso|🦓 Zebra|\n\
+-1|1||Qual bicho tem o pescoço bem comprido?|🦒 Girafa|🐘 Elefante|🐰 Coelho|🐢 Tartaruga|\n\
+-1|1||Qual bicho carrega a casa nas costas?|🐌 Caracol|🐰 Coelho|🐦 Passarinho|🐭 Rato|\n\
+-1|1||Qual bicho tem listras pretas e brancas?|🦓 Zebra|🦁 Leão|🐻 Urso|🐷 Porco|\n\
+-1|1||Qual bicho pula e come cenoura?|🐰 Coelho|🐍 Cobra|🐘 Elefante|🐟 Peixe|\n\
+-1|1||Qual bicho faz mel?|🐝 Abelha|🐜 Formiga|🦋 Borboleta|🐞 Joaninha|\n\
+-1|1||Qual bicho gosta muito de banana?|🐵 Macaco|🐱 Gato|🐧 Pinguim|🦈 Tubarão|\n\
+-1|1||Qual bicho vive na água?|🐟 Peixe|🐔 Galinha|🐴 Cavalo|🦁 Leão|\n\
+-1|1||Qual destes bichos sabe voar?|🐦 Passarinho|🐢 Tartaruga|🐶 Cachorro|🐘 Elefante|\n\
+-1|1||Qual bicho não tem patas?|🐍 Cobra|🐱 Gato|🐸 Sapo|🐔 Galinha|\n\
+-1|1||Qual bicho nasce do ovo?|🐥 Pintinho|🐶 Cachorro|🐱 Gato|🐮 Bezerro|\n\
+-1|1||Qual bicho é conhecido como rei da floresta nas histórias?|🦁 Leão|🐭 Rato|🐸 Sapo|🐑 Ovelha|\n\
+-1|1||Qual bicho vive no gelo e usa \"roupa\" preta e branca?|🐧 Pinguim|🐵 Macaco|🐔 Galinha|🐫 Camelo|\n\
+-1|1||A lagarta vira qual bicho?|🦋 Borboleta|🐝 Abelha|🐸 Sapo|🐦 Passarinho|\n\
+-1|1||O girino vira qual bicho?|🐸 Sapo|🐟 Peixe|🐍 Cobra|🦆 Pato|\n\
+-1|1||Quem mora na colmeia?|🐝 Abelha|🐜 Formiga|🐦 Passarinho|🕷️ Aranha|\n\
+-1|1||Quem faz teia?|🕷️ Aranha|🐝 Abelha|🐜 Formiga|🐌 Caracol|\n\
+-1|1||Quantas patas tem um cachorro?|4|2|6|8|\n\
+-1|1||Quantas patas tem uma galinha?|2|4|3|6|\n\
+-1|1||Qual é a cor do céu em um dia de sol?|🟦 Azul|🟩 Verde|🟥 Vermelho|🟫 Marrom|\n\
+-1|1||Qual é a cor da grama?|🟩 Verde|🟦 Azul|🟪 Roxo|🟥 Vermelho|\n\
+-1|1||Qual é a cor da banana madura?|🟨 Amarelo|🟦 Azul|🟪 Roxo|⬛ Preto|\n\
+-1|1||Qual é a cor do morango?|🟥 Vermelho|🟦 Azul|⬛ Preto|🟫 Marrom|\n\
+-1|1||Qual é a cor do leite?|⬜ Branco|🟩 Verde|🟥 Vermelho|🟦 Azul|\n\
+-1|1||Qual é a cor do carro dos bombeiros?|🟥 Vermelho|🟩 Verde|🟪 Roxo|🟫 Marrom|\n\
+-1|1||Azul com amarelo vira qual cor?|🟩 Verde|🟥 Vermelho|⬛ Preto|⬜ Branco|\n\
+-1|1||Vermelho com amarelo vira qual cor?|🟧 Laranja|🟦 Azul|🟩 Verde|⬛ Preto|\n\
+-1|1||Vermelho com branco vira qual cor?|🌸 Rosa|🟩 Verde|🟦 Azul|🟨 Amarelo|\n\
+-1|1||No semáforo, qual cor manda parar?|🔴 Vermelho|🟢 Verde|🟡 Amarelo|🔵 Azul|\n\
+-1|1||No semáforo, qual cor deixa o carro passar?|🟢 Verde|🔴 Vermelho|🟣 Roxo|🔵 Azul|\n\
+-1|1||Qual destas é uma fruta?|🍎 Maçã|🥕 Cenoura|🍞 Pão|🧀 Queijo|\n\
+-1|1||Qual destes é um doce?|🍫 Chocolate|🥦 Brócolis|🍚 Arroz|🥚 Ovo|\n\
+-1|1||O que a vaca nos dá para beber?|🥛 Leite|🧃 Suco|☕ Café|💧 Água|\n\
+-1|1||O que a galinha bota?|🥚 Ovo|🍞 Pão|🍎 Maçã|🧀 Queijo|\n\
+-1|1||Onde guardamos o sorvete para não derreter?|🧊 No congelador|🔥 No fogão|🛏️ Na cama|🎒 Na mochila|\n\
+-1|1||Qual fruta tem coroa e casca que espeta?|🍍 Abacaxi|🍌 Banana|🍇 Uva|🍓 Morango|\n\
+-1|1||De que fruta é feito o suco de laranja?|🍊 Laranja|🍓 Morango|🍇 Uva|🍌 Banana|\n\
+-1|1||O que usamos para escovar os dentes?|🪥 Escova|🥄 Colher|✏️ Lápis|🧦 Meia|\n\
+-1|1||O que usamos para tomar sopa?|🥄 Colher|✂️ Tesoura|🔑 Chave|🪥 Escova|\n\
+-1|1||O que usamos quando está chovendo?|☂️ Guarda-chuva|🕶️ Óculos de sol|🩱 Maiô|🪁 Pipa|\n\
+-1|1||O que usamos para cortar papel?|✂️ Tesoura|🥄 Colher|🧽 Esponja|🧦 Meia|\n\
+-1|1||O que usamos para desenhar?|🖍️ Giz de cera|🧦 Meia|🔑 Chave|🥄 Colher|\n\
+-1|1||O que usamos nos pés?|👟 Tênis|🧢 Boné|🧤 Luva|👓 Óculos|\n\
+-1|1||O que usamos na cabeça?|🧢 Boné|👟 Tênis|🧦 Meia|👖 Calça|\n\
+-1|1||O que usamos nas mãos quando está frio?|🧤 Luvas|👟 Tênis|🧢 Boné|👖 Calça|\n\
+-1|1||O que abre a porta de casa?|🔑 Chave|🥄 Colher|⚽ Bola|📖 Livro|\n\
+-1|1||O que mostra as horas?|⏰ Relógio|📖 Livro|🪑 Cadeira|🧸 Ursinho|\n\
+-1|1||Com o que vemos as coisas?|👀 Olhos|👂 Orelhas|👃 Nariz|🦶 Pés|\n\
+-1|1||Com o que ouvimos música?|👂 Orelhas|👀 Olhos|👃 Nariz|✋ Mãos|\n\
+-1|1||Com o que sentimos o cheiro das flores?|👃 Nariz|👂 Orelhas|👀 Olhos|🦶 Pés|\n\
+-1|1||Quantos dedos você tem em uma mão?|5|4|10|3|\n\
+-1|1||Quantos olhos você tem?|2|1|3|4|\n\
+-1|1||Quem apaga o fogo?|🚒 Bombeiro|👩‍🍳 Cozinheira|🧑‍🏫 Professor|🧑‍🌾 Fazendeiro|\n\
+-1|1||Quem cuida dos dentes da gente?|🦷 Dentista|🚒 Bombeiro|✈️ Piloto|👩‍🍳 Cozinheira|\n\
+-1|1||Quem cuida dos bichos doentes?|🐾 Veterinário|🦷 Dentista|🚒 Bombeiro|🎨 Pintor|\n\
+-1|1||Quem dirige o avião?|✈️ Piloto|🧑‍🌾 Fazendeiro|🦷 Dentista|🎨 Pintor|\n\
+-1|1||Quem ensina na escola?|🧑‍🏫 Professora|✈️ Piloto|🚒 Bombeiro|🧑‍🚀 Astronauta|\n\
+-1|1||Quem viaja de foguete para o espaço?|🧑‍🚀 Astronauta|👩‍🍳 Cozinheira|🦷 Dentista|🧑‍🌾 Fazendeiro|\n\
+-1|1||Qual destes anda no trilho?|🚂 Trem|🚗 Carro|🚲 Bicicleta|✈️ Avião|\n\
+-1|1||Qual destes voa no céu?|✈️ Avião|🚗 Carro|🚂 Trem|🚲 Bicicleta|\n\
+-1|1||Qual destes navega no mar?|🚢 Navio|🚌 Ônibus|🚲 Bicicleta|🚂 Trem|\n\
+-1|1||Qual destes tem só duas rodas?|🚲 Bicicleta|🚗 Carro|🚌 Ônibus|🚚 Caminhão|\n\
+-1|1||O que aparece no céu à noite?|🌙 Lua|☀️ Sol|🌈 Arco-íris|⛱️ Guarda-sol|\n\
+-1|1||O que ilumina o nosso dia?|☀️ Sol|🌙 Lua|⭐ Estrela|☁️ Nuvem|\n\
+-1|1||O que cai do céu e molha tudo?|🌧️ Chuva|🌙 Lua|🍂 Folha|⭐ Estrela|\n\
+-1|1||O que aparece no céu quando tem chuva e sol?|🌈 Arco-íris|⛄ Neve|🌙 Lua|⭐ Estrela|\n\
+-1|1||Em que lugar as crianças vão para estudar?|🏫 Escola|🏖️ Praia|🏥 Hospital|🎪 Circo|\n\
+-1|1||Onde a gente faz castelo de areia?|🏖️ Praia|🏫 Escola|🛏️ Cama|🚗 Carro|\n\
+-1|1||Quem traz presentes no Natal?|🎅 Papai Noel|🐰 Coelhinho|🧚 Fada|🤡 Palhaço|\n\
+-1|1||Qual bicho traz ovos de chocolate na Páscoa?|🐰 Coelho|🐱 Gato|🦁 Leão|🐟 Peixe|\n\
+-1|1||O que a gente assopra no aniversário?|🕯️ As velinhas|🎁 O presente|🪑 A cadeira|🥤 O suco|\n\
+-1|1||Quem perdeu o sapatinho de cristal?|👠 Cinderela|🍎 Branca de Neve|🧜‍♀️ Sereia|🐺 Lobo|\n\
+-1|1||Quem comeu a maçã envenenada?|🍎 Branca de Neve|👠 Cinderela|🐷 Porquinho|🧜‍♀️ Sereia|\n\
+-1|1||De quem o nariz cresce quando mente?|🤥 Pinóquio|🐺 Lobo Mau|🐷 Porquinho|🎅 Papai Noel|\n\
+-1|1||Quem levou doces para a vovó na floresta?|🧺 Chapeuzinho Vermelho|👠 Cinderela|🤥 Pinóquio|🐷 Porquinho|\n\
+-1|1||Quem quis derrubar a casa dos porquinhos?|🐺 Lobo Mau|🐰 Coelho|🦁 Leão|🐸 Sapo|\n\
+-1|1||Quantos porquinhos tem na história?|3|2|5|7|\n\
+-1|1||Qual personagem da Turma da Mônica tem um coelhinho azul?|Mônica|Magali|Cascão|Cebolinha|\n\
+-1|1||Qual destes é redondo?|⚽ Bola|📖 Livro|🚪 Porta|📺 Televisão|\n\
+-1|1||Quantos lados tem o triângulo? 🔺|3|4|5|2|\n\
+-1|1||Quantos lados tem o quadrado? 🟦|4|3|5|6|\n\
+-1|1||Qual destes é o maior?|🐘 Elefante|🐭 Rato|🐱 Gato|🐜 Formiga|\n\
+-1|1||Qual destes é o menor?|🐜 Formiga|🐘 Elefante|🐴 Cavalo|🐶 Cachorro|\n\
+-1|1||Qual destes é quente?|🔥 Fogo|🧊 Gelo|🍦 Sorvete|⛄ Boneco de neve|\n\
+-1|1||Qual destes é gelado?|🍦 Sorvete|🔥 Fogo|☀️ Sol|☕ Café|\n\
+-1|1||Qual é o contrário de grande?|Pequeno|Alto|Bonito|Rápido|\n\
+-1|1||Qual é o contrário de dia?|Noite|Tarde|Sol|Manhã|\n\
+-1|1||Qual é o contrário de aberto?|Fechado|Cheio|Limpo|Novo|\n\
+-1|1||Qual é o contrário de limpo?|Sujo|Molhado|Seco|Novo|\n\
+-1|1||Qual é o contrário de feliz?|Triste|Alegre|Contente|Rápido|\n\
+-1|1||Qual é o contrário de quente?|Frio|Morno|Doce|Seco|\n\
+-1|1||O que devemos dizer quando ganhamos um presente?|Obrigado|Tchau|Boa noite|Desculpa|\n\
+-1|1||O que devemos dizer quando pedimos algo?|Por favor|Tchau|Boa noite|Parabéns|\n\
+-1|1||O que fazemos antes de comer?|🧼 Lavamos as mãos|😴 Dormimos|🏃 Corremos|🎮 Jogamos|\n\
+-1|1||Para que lado olhamos antes de atravessar a rua?|Para os dois lados|Para o céu|Para o chão|Para nenhum lado|\n\
+-1|1||Que letra vem depois do A?|B|C|D|E|\n\
+-1|1||Que letra vem depois do C?|D|B|E|F|\n\
+-1|1||Qual destas é uma vogal?|A|B|T|M|\n\
+-1|1||Qual dia vem depois do sábado?|Domingo|Sexta|Quarta|Terça|\n\
+-1|1||Quantos dias tem uma semana?|7|5|10|6|\n\
+-1|1||Qual instrumento a gente bate com baquetas?|🥁 Tambor|🎸 Violão|🎹 Piano|🎺 Trompete|\n\
+-1|1||Qual instrumento tem cordas?|🎸 Violão|🥁 Tambor|🎺 Trompete|🔔 Sino|\n\
+-1|1|k-bicho|Que bicho é este? 🐶|Cachorro|Tartaruga|Elefante|Coruja|\n\
+-1|1|k-cade|Cadê o cachorro?|🐶|🦈|🦖|🐝|\n\
+-1|1|k-bicho|Que bicho é este? 🐱|Gato|Cavalo|Jacaré|Sapo|\n\
+-1|1|k-cade|Cadê o gato?|🐱|🐸|🦓|🐼|\n\
+-1|1|k-bicho|Que bicho é este? 🐮|Vaca|Abelha|Gato|Elefante|\n\
+-1|1|k-cade|Cadê a vaca?|🐮|🐼|🦁|🦒|\n\
+-1|1|k-bicho|Que bicho é este? 🐴|Cavalo|Tartaruga|Polvo|Galinha|\n\
+-1|1|k-cade|Cadê o cavalo?|🐴|🐱|🐷|🐶|\n\
+-1|1|k-bicho|Que bicho é este? 🐷|Porco|Girafa|Pinguim|Formiga|\n\
+-1|1|k-cade|Cadê o porco?|🐷|🦖|🦋|🐊|\n\
+-1|1|k-bicho|Que bicho é este? 🐔|Galinha|Pinguim|Coruja|Cavalo|\n\
+-1|1|k-cade|Cadê a galinha?|🐔|🐰|🦁|🐼|\n\
+-1|1|k-bicho|Que bicho é este? 🦁|Leão|Macaco|Tubarão|Cavalo|\n\
+-1|1|k-cade|Cadê o leão?|🦁|🦋|🐜|🐱|\n\
+-1|1|k-bicho|Que bicho é este? 🐘|Elefante|Cachorro|Abelha|Vaca|\n\
+-1|1|k-cade|Cadê o elefante?|🐘|🐵|🐟|🐍|\n\
+-1|1|k-bicho|Que bicho é este? 🦒|Girafa|Borboleta|Macaco|Coruja|\n\
+-1|1|k-cade|Cadê a girafa?|🦒|🐍|🦋|🐙|\n\
+-1|1|k-bicho|Que bicho é este? 🐵|Macaco|Tartaruga|Tubarão|Jacaré|\n\
+-1|1|k-cade|Cadê o macaco?|🐵|🦁|🐷|🐙|\n\
+-1|1|k-bicho|Que bicho é este? 🐸|Sapo|Abelha|Leão|Polvo|\n\
+-1|1|k-cade|Cadê o sapo?|🐸|🐜|🦋|🐶|\n\
+-1|1|k-bicho|Que bicho é este? 🐍|Cobra|Gato|Leão|Panda|\n\
+-1|1|k-cade|Cadê a cobra?|🐍|🐝|🐸|🐜|\n\
+-1|1|k-bicho|Que bicho é este? 🐢|Tartaruga|Cachorro|Pinguim|Borboleta|\n\
+-1|1|k-cade|Cadê a tartaruga?|🐢|🐴|🦈|🐔|\n\
+-1|1|k-bicho|Que bicho é este? 🐰|Coelho|Macaco|Cachorro|Abelha|\n\
+-1|1|k-cade|Cadê o coelho?|🐰|🦖|🐍|🐶|\n\
+-1|1|k-bicho|Que bicho é este? 🐟|Peixe|Macaco|Tartaruga|Galinha|\n\
+-1|1|k-cade|Cadê o peixe?|🐟|🐼|🐍|🐔|\n\
+-1|1|k-bicho|Que bicho é este? 🦈|Tubarão|Vaca|Elefante|Cobra|\n\
+-1|1|k-cade|Cadê o tubarão?|🦈|🐱|🦒|🐢|\n\
+-1|1|k-bicho|Que bicho é este? 🐙|Polvo|Leão|Coruja|Zebra|\n\
+-1|1|k-cade|Cadê o polvo?|🐙|🐧|🐱|🦒|\n\
+-1|1|k-bicho|Que bicho é este? 🦋|Borboleta|Panda|Formiga|Elefante|\n\
+-1|1|k-cade|Cadê a borboleta?|🦋|🐟|🦖|🦉|\n\
+-1|1|k-bicho|Que bicho é este? 🐝|Abelha|Sapo|Leão|Pinguim|\n\
+-1|1|k-cade|Cadê a abelha?|🐝|🐱|🐙|🐵|\n\
+-1|1|k-bicho|Que bicho é este? 🐧|Pinguim|Formiga|Tartaruga|Porco|\n\
+-1|1|k-cade|Cadê o pinguim?|🐧|🐸|🦒|🦓|\n\
+-1|1|k-bicho|Que bicho é este? 🦉|Coruja|Peixe|Cobra|Gato|\n\
+-1|1|k-cade|Cadê a coruja?|🦉|🦒|🐼|🐰|\n\
+-1|1|k-bicho|Que bicho é este? 🐊|Jacaré|Coruja|Polvo|Formiga|\n\
+-1|1|k-cade|Cadê o jacaré?|🐊|🐍|🐼|🦖|\n\
+-1|1|k-bicho|Que bicho é este? 🐜|Formiga|Leão|Macaco|Pinguim|\n\
+-1|1|k-cade|Cadê a formiga?|🐜|🐼|🐔|🐧|\n\
+-1|1|k-bicho|Que bicho é este? 🦓|Zebra|Gato|Formiga|Tubarão|\n\
+-1|1|k-cade|Cadê a zebra?|🦓|🐙|🦁|🐢|\n\
+-1|1|k-bicho|Que bicho é este? 🐼|Panda|Abelha|Tubarão|Vaca|\n\
+-1|1|k-cade|Cadê o panda?|🐼|🦁|🐢|🐝|\n\
+-1|1|k-bicho|Que bicho é este? 🦖|Dinossauro|Peixe|Zebra|Porco|\n\
+-1|1|k-cade|Cadê o dinossauro?|🦖|🦁|🐢|🐵|\n\
+-1|1|k-coisa|O que é isto? 🍎|Maçã|Balão|Árvore|Abacaxi|\n\
+-1|1|k-cade|Cadê a maçã?|🍎|🍓|🍉|🍌|\n\
+-1|1|k-coisa|O que é isto? 🍌|Banana|Tênis|Estrela|Avião|\n\
+-1|1|k-cade|Cadê a banana?|🍌|⚽|🍎|🌳|\n\
+-1|1|k-coisa|O que é isto? 🍇|Uva|Balão|Abacaxi|Pizza|\n\
+-1|1|k-cade|Cadê a uva?|🍇|🍌|🔑|✈️|\n\
+-1|1|k-coisa|O que é isto? 🍓|Morango|Flor|Estrela|Ovo|\n\
+-1|1|k-cade|Cadê o morango?|🍓|⭐|🍦|📖|\n\
+-1|1|k-coisa|O que é isto? 🍉|Melancia|Bola|Casa|Sorvete|\n\
+-1|1|k-cade|Cadê a melancia?|🍉|🍇|🌳|🎈|\n\
+-1|1|k-coisa|O que é isto? 🍍|Abacaxi|Cenoura|Casa|Árvore|\n\
+-1|1|k-cade|Cadê o abacaxi?|🍍|🔑|🌻|🍇|\n\
+-1|1|k-coisa|O que é isto? 🥕|Cenoura|Casa|Flor|Tênis|\n\
+-1|1|k-cade|Cadê a cenoura?|🥕|🍉|👟|🍕|\n\
+-1|1|k-coisa|O que é isto? 🌽|Milho|Sorvete|Balão|Livro|\n\
+-1|1|k-cade|Cadê o milho?|🌽|🏠|📖|🍎|\n\
+-1|1|k-coisa|O que é isto? 🍕|Pizza|Milho|Cenoura|Estrela|\n\
+-1|1|k-cade|Cadê a pizza?|🍕|🍌|⚽|🌻|\n\
+-1|1|k-coisa|O que é isto? 🍦|Sorvete|Avião|Milho|Livro|\n\
+-1|1|k-cade|Cadê o sorvete?|🍦|✈️|👟|🍓|\n\
+-1|1|k-coisa|O que é isto? 🍫|Chocolate|Casa|Ovo|Uva|\n\
+-1|1|k-cade|Cadê o chocolate?|🍫|🍍|🌳|📖|\n\
+-1|1|k-coisa|O que é isto? 🥚|Ovo|Chave|Banana|Maçã|\n\
+-1|1|k-cade|Cadê o ovo?|🥚|🍓|🍉|📖|\n\
+-1|1|k-coisa|O que é isto? ⚽|Bola|Flor|Tênis|Pizza|\n\
+-1|1|k-cade|Cadê a bola?|⚽|🥚|🍎|🍓|\n\
+-1|1|k-coisa|O que é isto? 🚗|Carro|Árvore|Cenoura|Pizza|\n\
+-1|1|k-cade|Cadê o carro?|🚗|🍇|🍦|✈️|\n\
+-1|1|k-coisa|O que é isto? ✈️|Avião|Pizza|Carro|Árvore|\n\
+-1|1|k-cade|Cadê o avião?|✈️|🌽|🍓|👟|\n\
+-1|1|k-coisa|O que é isto? 🚲|Bicicleta|Uva|Balão|Chocolate|\n\
+-1|1|k-cade|Cadê a bicicleta?|🚲|⭐|✈️|🌻|\n\
+-1|1|k-coisa|O que é isto? 🏠|Casa|Pizza|Bicicleta|Chocolate|\n\
+-1|1|k-cade|Cadê a casa?|🏠|🥕|🍌|🌻|\n\
+-1|1|k-coisa|O que é isto? 🌳|Árvore|Casa|Pizza|Milho|\n\
+-1|1|k-cade|Cadê a árvore?|🌳|✈️|🍉|🍎|\n\
+-1|1|k-coisa|O que é isto? 🌻|Flor|Árvore|Bicicleta|Milho|\n\
+-1|1|k-cade|Cadê a flor?|🌻|🍓|🚗|🍦|\n\
+-1|1|k-coisa|O que é isto? ⭐|Estrela|Milho|Carro|Chocolate|\n\
+-1|1|k-cade|Cadê a estrela?|⭐|🍎|🌻|🍦|\n\
+-1|1|k-coisa|O que é isto? 🔑|Chave|Bola|Milho|Avião|\n\
+-1|1|k-cade|Cadê a chave?|🔑|🍍|🌻|🍦|\n\
+-1|1|k-coisa|O que é isto? 📖|Livro|Árvore|Avião|Pizza|\n\
+-1|1|k-cade|Cadê o livro?|📖|🍌|🍍|🎈|\n\
+-1|1|k-coisa|O que é isto? 👟|Tênis|Cenoura|Carro|Estrela|\n\
+-1|1|k-cade|Cadê o tênis?|👟|🍓|🍌|🍦|\n\
+-1|1|k-coisa|O que é isto? 🎈|Balão|Livro|Estrela|Tênis|\n\
+-1|1|k-cade|Cadê o balão?|🎈|✈️|🚗|⭐|\n\
+-1|1|k-letra|Qual começa com a letra C?|🐶 Cachorro|🐷 Porco|⚽ Bola|🦁 Leão|\n\
+-1|1|k-letra|Qual começa com a letra V?|🐮 Vaca|🦁 Leão|🍍 Abacaxi|🍦 Sorvete|\n\
+-1|1|k-letra|Qual começa com a letra P?|🐷 Porco|🦓 Zebra|🦁 Leão|🦋 Borboleta|\n\
+-1|1|k-letra|Qual começa com a letra L?|🦁 Leão|🐸 Sapo|🐙 Polvo|🐍 Cobra|\n\
+-1|1|k-letra|Qual começa com a letra G?|🦒 Girafa|🍉 Melancia|🍦 Sorvete|🎈 Balão|\n\
+-1|1|k-letra|Qual começa com a letra S?|🐸 Sapo|🐜 Formiga|🐟 Peixe|🐱 Gato|\n\
+-1|1|k-letra|Qual começa com a letra T?|🐢 Tartaruga|🐟 Peixe|🐱 Gato|🐜 Formiga|\n\
+-1|1|k-letra|Qual começa com a letra P?|🐟 Peixe|🍦 Sorvete|⭐ Estrela|🍍 Abacaxi|\n\
+-1|1|k-letra|Qual começa com a letra P?|🐙 Polvo|🔑 Chave|🦈 Tubarão|🦁 Leão|\n\
+-1|1|k-letra|Qual começa com a letra A?|🐝 Abelha|🐔 Galinha|🌽 Milho|🐴 Cavalo|\n\
+-1|1|k-letra|Qual começa com a letra C?|🦉 Coruja|🦒 Girafa|🐜 Formiga|🐧 Pinguim|\n\
+-1|1|k-letra|Qual começa com a letra F?|🐜 Formiga|🐧 Pinguim|🐱 Gato|🐷 Porco|\n\
+-1|1|k-letra|Qual começa com a letra P?|🐼 Panda|🥚 Ovo|🐜 Formiga|🔑 Chave|\n\
+-1|1|k-letra|Qual começa com a letra M?|🍎 Maçã|🐘 Elefante|📖 Livro|🐊 Jacaré|\n\
+-1|1|k-letra|Qual começa com a letra U?|🍇 Uva|🦓 Zebra|🌳 Árvore|🐝 Abelha|\n\
+-1|1|k-letra|Qual começa com a letra M?|🍉 Melancia|🥕 Cenoura|🐶 Cachorro|🚗 Carro|\n\
+-1|1|k-letra|Qual começa com a letra C?|🥕 Cenoura|🐱 Gato|🐙 Polvo|🦈 Tubarão|\n\
+-1|1|k-letra|Qual começa com a letra P?|🍕 Pizza|🔑 Chave|⚽ Bola|🐊 Jacaré|\n\
+-1|1|k-letra|Qual começa com a letra C?|🍫 Chocolate|🍉 Melancia|🦒 Girafa|✈️ Avião|\n\
+-1|1|k-letra|Qual começa com a letra B?|⚽ Bola|🐵 Macaco|🦉 Coruja|🐧 Pinguim|\n\
+-1|1|k-letra|Qual começa com a letra A?|✈️ Avião|🍉 Melancia|🐟 Peixe|🦁 Leão|\n\
+-1|1|k-letra|Qual começa com a letra C?|🏠 Casa|⚽ Bola|🍦 Sorvete|🍕 Pizza|\n\
+-1|1|k-letra|Qual começa com a letra F?|🌻 Flor|🐱 Gato|🐟 Peixe|🦋 Borboleta|\n\
+-1|1|k-letra|Qual começa com a letra C?|🔑 Chave|🐙 Polvo|🍦 Sorvete|🐼 Panda|\n\
+-1|1|k-letra|Qual começa com a letra T?|👟 Tênis|🐙 Polvo|🐷 Porco|🍕 Pizza|\n\
+-1|1|k-conta|Quantos têm aqui? 🍎🍎|2|3|1|4|\n\
+-1|1|k-conta|Quantos têm aqui? 🍎🍎🍎🍎🍎🍎|6|4|7|5|\n\
+-1|1|k-conta|Quantos têm aqui? ⭐⭐⭐|3|1|4|5|\n\
+-1|1|k-conta|Quantos têm aqui? ⭐⭐⭐⭐⭐⭐⭐|7|5|9|8|\n\
+-1|1|k-conta|Quantos têm aqui? 🐥🐥🐥🐥|4|5|6|3|\n\
+-1|1|k-conta|Quantos têm aqui? 🐥🐥🐥🐥🐥🐥🐥🐥|8|9|6|10|\n\
+-1|1|k-conta|Quantos têm aqui? ⚽⚽⚽⚽⚽|5|7|6|4|\n\
+-1|1|k-conta|Quantos têm aqui? ⚽⚽⚽⚽⚽⚽⚽⚽⚽|9|7|8|11|\n\
+-1|1|k-conta|Quantos têm aqui? 🎈🎈|2|4|1|3|\n\
+-1|1|k-conta|Quantos têm aqui? 🎈🎈🎈🎈🎈🎈|6|5|7|8|\n\
+-1|1|k-conta|Quantos têm aqui? 🍓🍓🍓|3|4|5|1|\n\
+-1|1|k-conta|Quantos têm aqui? 🍓🍓🍓🍓🍓🍓🍓|7|8|5|6|\n\
+-1|1|k-conta|Quantos têm aqui? 🚗🚗🚗🚗|4|5|6|3|\n\
+-1|1|k-conta|Quantos têm aqui? 🚗🚗🚗🚗🚗🚗🚗🚗|8|7|6|9|\n\
+-1|1|k-conta|Quantos têm aqui? 🌻🌻🌻🌻🌻|5|6|4|3|\n\
+-1|1|k-conta|Quantos têm aqui? 🌻🌻🌻🌻🌻🌻🌻🌻🌻|9|7|8|11|\n\
+-1|1|k-conta|Quantos têm aqui? 🐟🐟|2|1|4|3|\n\
+-1|1|k-conta|Quantos têm aqui? 🐟🐟🐟🐟🐟🐟|6|4|8|7|\n\
+-1|1|k-cor|Que cor é esta? 🟥|Vermelho|Marrom|Azul|Amarelo|\n\
+-1|1|k-cor|Que cor é esta? 🟦|Azul|Vermelho|Laranja|Preto|\n\
+-1|1|k-cor|Que cor é esta? 🟩|Verde|Preto|Vermelho|Marrom|\n\
+-1|1|k-cor|Que cor é esta? 🟨|Amarelo|Azul|Preto|Verde|\n\
+-1|1|k-cor|Que cor é esta? 🟧|Laranja|Vermelho|Roxo|Amarelo|\n\
+-1|1|k-cor|Que cor é esta? 🟪|Roxo|Marrom|Vermelho|Verde|\n\
+-1|1|k-cor|Que cor é esta? 🟫|Marrom|Verde|Vermelho|Preto|\n\
+-1|1|k-cor|Que cor é esta? ⬛|Preto|Verde|Roxo|Amarelo|\n\
+-1|1|k-num|Que número vem depois do 1?|2|5|1|3|\n\
+-1|1|k-num|Que número vem depois do 2?|3|5|2|4|\n\
+-1|1|k-num|Que número vem depois do 3?|4|5|3|7|\n\
+-1|1|k-num|Que número vem depois do 4?|5|6|7|4|\n\
+-1|1|k-num|Que número vem depois do 5?|6|9|8|7|\n\
+-1|1|k-num|Que número vem depois do 6?|7|10|9|8|\n\
+-1|1|k-num|Que número vem depois do 7?|8|10|11|9|\n\
+-1|1|k-num|Que número vem depois do 8?|9|10|8|11|\n\
+-1|1|k-num|Que número vem depois do 9?|10|13|9|11|\n\
+-1|1|k-num|Que número vem depois do 10?|11|10|12|13|\n\
+-1|1|k-num|Que número vem depois do 11?|12|11|13|14|\n\
+-1|1|k-num|Que número vem depois do 12?|13|16|14|15|\n\
+-1|1|k-soma|Quanto é 1 + 1?|2|4|1|3|\n\
+-1|1|k-soma|Quanto é 2 + 1?|3|5|2|1|\n\
+-1|1|k-soma|Quanto é 2 + 2?|4|5|2|3|\n\
+-1|1|k-soma|Quanto é 3 + 1?|4|3|6|2|\n\
+-1|1|k-soma|Quanto é 3 + 2?|5|3|6|4|\n\
+-1|1|k-soma|Quanto é 4 + 1?|5|6|7|3|\n\
+-1|1|k-soma|Quanto é 5 + 1?|6|7|5|4|\n\
+-1|1|k-soma|Quanto é 3 + 3?|6|7|4|8|\n\
+-1|1|k-soma|Quanto é 4 + 2?|6|8|4|5|\n\
+-1|1|k-soma|Quanto é 5 + 2?|7|9|6|5|\n\
+-1|1|k-soma|Quanto é 4 + 4?|8|9|7|6|\n\
+-1|1|k-soma|Quanto é 5 + 5?|10|8|9|11|\n\
+-1|1|k-soma|Quanto é 6 + 1?|7|5|9|6|\n\
+-1|1|k-soma|Quanto é 2 + 5?|7|6|9|5|".split('\n').map(l=>{const c=l.split('|');return {t:TEMAS[c[0]]?.id||'kids',n:+c[1],g:c[2],p:c[3],a:c.slice(4,8),x:c[8]}});

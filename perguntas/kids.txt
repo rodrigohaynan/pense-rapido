@@ -1,0 +1,110 @@
+# Modo kids: pergunta|certa|errada|errada|errada
+Qual bicho faz "au au"?|🐶 Cachorro|🐱 Gato|🐮 Vaca|🐔 Galinha
+Qual bicho faz "miau"?|🐱 Gato|🐶 Cachorro|🐸 Sapo|🐷 Porco
+Qual bicho faz "muuu"?|🐮 Vaca|🐴 Cavalo|🐑 Ovelha|🦆 Pato
+Qual bicho faz "quá quá"?|🦆 Pato|🐷 Porco|🦁 Leão|🐱 Gato
+Qual bicho faz "cocoricó"?|🐓 Galo|🐸 Sapo|🐶 Cachorro|🐟 Peixe
+Qual bicho faz "oinc oinc"?|🐷 Porco|🐮 Vaca|🐍 Cobra|🦉 Coruja
+Qual bicho faz "bééé"?|🐑 Ovelha|🐴 Cavalo|🐘 Elefante|🐱 Gato
+Qual bicho tem uma tromba comprida?|🐘 Elefante|🦒 Girafa|🐻 Urso|🦓 Zebra
+Qual bicho tem o pescoço bem comprido?|🦒 Girafa|🐘 Elefante|🐰 Coelho|🐢 Tartaruga
+Qual bicho carrega a casa nas costas?|🐌 Caracol|🐰 Coelho|🐦 Passarinho|🐭 Rato
+Qual bicho tem listras pretas e brancas?|🦓 Zebra|🦁 Leão|🐻 Urso|🐷 Porco
+Qual bicho pula e come cenoura?|🐰 Coelho|🐍 Cobra|🐘 Elefante|🐟 Peixe
+Qual bicho faz mel?|🐝 Abelha|🐜 Formiga|🦋 Borboleta|🐞 Joaninha
+Qual bicho gosta muito de banana?|🐵 Macaco|🐱 Gato|🐧 Pinguim|🦈 Tubarão
+Qual bicho vive na água?|🐟 Peixe|🐔 Galinha|🐴 Cavalo|🦁 Leão
+Qual destes bichos sabe voar?|🐦 Passarinho|🐢 Tartaruga|🐶 Cachorro|🐘 Elefante
+Qual bicho não tem patas?|🐍 Cobra|🐱 Gato|🐸 Sapo|🐔 Galinha
+Qual bicho nasce do ovo?|🐥 Pintinho|🐶 Cachorro|🐱 Gato|🐮 Bezerro
+Qual bicho é conhecido como rei da floresta nas histórias?|🦁 Leão|🐭 Rato|🐸 Sapo|🐑 Ovelha
+Qual bicho vive no gelo e usa "roupa" preta e branca?|🐧 Pinguim|🐵 Macaco|🐔 Galinha|🐫 Camelo
+A lagarta vira qual bicho?|🦋 Borboleta|🐝 Abelha|🐸 Sapo|🐦 Passarinho
+O girino vira qual bicho?|🐸 Sapo|🐟 Peixe|🐍 Cobra|🦆 Pato
+Quem mora na colmeia?|🐝 Abelha|🐜 Formiga|🐦 Passarinho|🕷️ Aranha
+Quem faz teia?|🕷️ Aranha|🐝 Abelha|🐜 Formiga|🐌 Caracol
+Quantas patas tem um cachorro?|4|2|6|8
+Quantas patas tem uma galinha?|2|4|3|6
+Qual é a cor do céu em um dia de sol?|Azul|Verde|Vermelho|Marrom
+Qual é a cor da grama?|💚 Verde|💙 Azul|💜 Roxo|❤️ Vermelho
+Qual é a cor da banana madura?|💛 Amarelo|💙 Azul|💜 Roxo|🖤 Preto
+Qual é a cor do morango?|Vermelho|Azul|Preto|Marrom
+Qual é a cor do leite?|Branco|Verde|Vermelho|Azul
+Qual é a cor do carro dos bombeiros?|Vermelho|Verde|Roxo|Marrom
+Azul com amarelo vira qual cor?|Verde|Vermelho|Preto|Branco
+Vermelho com amarelo vira qual cor?|🧡 Laranja|💙 Azul|💚 Verde|🖤 Preto
+Vermelho com branco vira qual cor?|Rosa|Verde|Azul|Amarelo
+No semáforo, qual cor manda parar?|Vermelho|Verde|Amarelo|Azul
+No semáforo, qual cor deixa o carro passar?|Verde|Vermelho|Roxo|Azul
+Qual destas é uma fruta?|🍎 Maçã|🥕 Cenoura|🍞 Pão|🧀 Queijo
+Qual destes é um doce?|🍫 Chocolate|🥦 Brócolis|🍚 Arroz|🥚 Ovo
+O que a vaca nos dá para beber?|🥛 Leite|🧃 Suco|☕ Café|💧 Água
+O que a galinha bota?|🥚 Ovo|🍞 Pão|🍎 Maçã|🧀 Queijo
+Onde guardamos o sorvete para não derreter?|🧊 No congelador|🔥 No fogão|🛏️ Na cama|🎒 Na mochila
+Qual fruta tem coroa e casca que espeta?|🍍 Abacaxi|🍌 Banana|🍇 Uva|🍓 Morango
+De que fruta é feito o suco de laranja?|🍊 Laranja|🍓 Morango|🍇 Uva|🍌 Banana
+O que usamos para escovar os dentes?|Escova|Colher|Lápis|Meia
+O que usamos para tomar sopa?|Colher|Tesoura|Chave|Escova
+O que usamos quando está chovendo?|☂️ Guarda-chuva|🕶️ Óculos de sol|🩱 Maiô|🎈 Balão
+O que usamos para cortar papel?|✂️ Tesoura|🥄 Colher|🧽 Esponja|🧦 Meia
+O que usamos para desenhar?|🖍️ Giz de cera|🧦 Meia|🔑 Chave|🥄 Colher
+O que usamos nos pés?|👟 Tênis|🧢 Boné|🧤 Luva|👓 Óculos
+O que usamos na cabeça?|🧢 Boné|👟 Tênis|🧦 Meia|👖 Calça
+O que usamos nas mãos quando está frio?|🧤 Luvas|👟 Tênis|🧢 Boné|👖 Calça
+O que abre a porta de casa?|🔑 Chave|🥄 Colher|⚽ Bola|📖 Livro
+O que mostra as horas?|⏰ Relógio|📖 Livro|🛋️ Sofá|🧸 Ursinho
+Com o que vemos as coisas?|👀 Olhos|👂 Orelhas|👃 Nariz|🦶 Pés
+Com o que ouvimos música?|👂 Orelhas|👀 Olhos|👃 Nariz|✋ Mãos
+Com o que sentimos o cheiro das flores?|👃 Nariz|👂 Orelhas|👀 Olhos|🦶 Pés
+Quantos dedos você tem em uma mão?|5|4|10|3
+Quantos olhos você tem?|2|1|3|4
+Quem apaga o fogo?|🚒 Bombeiro|👩‍🍳 Cozinheira|🧑‍🏫 Professor|🧑‍🌾 Fazendeiro
+Quem cuida dos dentes da gente?|🦷 Dentista|🚒 Bombeiro|✈️ Piloto|👩‍🍳 Cozinheira
+Quem cuida dos bichos doentes?|🐾 Veterinário|🦷 Dentista|🚒 Bombeiro|🎨 Pintor
+Quem dirige o avião?|✈️ Piloto|🧑‍🌾 Fazendeiro|🦷 Dentista|🎨 Pintor
+Quem ensina na escola?|🧑‍🏫 Professora|✈️ Piloto|🚒 Bombeiro|🧑‍🚀 Astronauta
+Quem viaja de foguete para o espaço?|🧑‍🚀 Astronauta|👩‍🍳 Cozinheira|🦷 Dentista|🧑‍🌾 Fazendeiro
+Qual destes anda no trilho?|🚂 Trem|🚗 Carro|🚲 Bicicleta|✈️ Avião
+Qual destes voa no céu?|✈️ Avião|🚗 Carro|🚂 Trem|🚲 Bicicleta
+Qual destes navega no mar?|🚢 Navio|🚌 Ônibus|🚲 Bicicleta|🚂 Trem
+Qual destes tem só duas rodas?|🚲 Bicicleta|🚗 Carro|🚌 Ônibus|🚚 Caminhão
+O que aparece no céu à noite?|🌙 Lua|☀️ Sol|🌈 Arco-íris|⛱️ Guarda-sol
+O que ilumina o nosso dia?|☀️ Sol|🌙 Lua|⭐ Estrela|☁️ Nuvem
+O que cai do céu e molha tudo?|🌧️ Chuva|🌙 Lua|🍂 Folha|⭐ Estrela
+O que aparece no céu quando tem chuva e sol?|🌈 Arco-íris|⛄ Neve|🌙 Lua|⭐ Estrela
+Em que lugar as crianças vão para estudar?|🏫 Escola|🏖️ Praia|🏥 Hospital|🎪 Circo
+Onde a gente faz castelo de areia?|🏖️ Praia|🏫 Escola|🛏️ Cama|🚗 Carro
+Quem traz presentes no Natal?|🎅 Papai Noel|🐰 Coelhinho|🧚 Fada|🤡 Palhaço
+Qual bicho traz ovos de chocolate na Páscoa?|🐰 Coelho|🐱 Gato|🦁 Leão|🐟 Peixe
+O que a gente assopra no aniversário?|🕯️ As velinhas|🎁 O presente|🎂 O bolo|🥤 O suco
+Quem perdeu o sapatinho de cristal?|👠 Cinderela|🍎 Branca de Neve|🧜‍♀️ Sereia|🐺 Lobo
+Quem comeu a maçã envenenada?|🍎 Branca de Neve|👠 Cinderela|🐷 Porquinho|🧜‍♀️ Sereia
+De quem o nariz cresce quando mente?|🤥 Pinóquio|🐺 Lobo Mau|🐷 Porquinho|🎅 Papai Noel
+Quem levou doces para a vovó na floresta?|🧺 Chapeuzinho Vermelho|👠 Cinderela|🤥 Pinóquio|🐷 Porquinho
+Quem quis derrubar a casa dos porquinhos?|🐺 Lobo Mau|🐰 Coelho|🦁 Leão|🐸 Sapo
+Quantos porquinhos tem na história?|3|2|5|7
+Qual personagem da Turma da Mônica tem um coelhinho azul?|Mônica|Magali|Cascão|Cebolinha
+Qual destes é redondo?|⚽ Bola|📖 Livro|🚪 Porta|📺 Televisão
+Quantos lados tem o triângulo? 🔺|3|4|5|2
+Quantos lados tem o quadrado? 🔲|4|3|5|6
+Qual destes é o maior?|🐘 Elefante|🐭 Rato|🐱 Gato|🐜 Formiga
+Qual destes é o menor?|🐜 Formiga|🐘 Elefante|🐴 Cavalo|🐶 Cachorro
+Qual destes é quente?|🔥 Fogo|🧊 Gelo|🍦 Sorvete|⛄ Boneco de neve
+Qual destes é gelado?|🍦 Sorvete|🔥 Fogo|☀️ Sol|☕ Café
+Qual é o contrário de grande?|Pequeno|Alto|Bonito|Rápido
+Qual é o contrário de dia?|Noite|Tarde|Sol|Manhã
+Qual é o contrário de aberto?|Fechado|Cheio|Limpo|Novo
+Qual é o contrário de limpo?|Sujo|Molhado|Seco|Novo
+Qual é o contrário de feliz?|Triste|Alegre|Contente|Rápido
+Qual é o contrário de quente?|Frio|Morno|Doce|Seco
+O que devemos dizer quando ganhamos um presente?|Obrigado|Tchau|Boa noite|Desculpa
+O que devemos dizer quando pedimos algo?|Por favor|Tchau|Boa noite|Parabéns
+O que fazemos antes de comer?|🧼 Lavamos as mãos|😴 Dormimos|🏃 Corremos|🎮 Jogamos
+Para que lado olhamos antes de atravessar a rua?|Para os dois lados|Para o céu|Para o chão|Para nenhum lado
+Que letra vem depois do A?|B|C|D|E
+Que letra vem depois do C?|D|B|E|F
+Qual destas é uma vogal?|A|B|T|M
+Qual dia vem depois do sábado?|Domingo|Sexta|Quarta|Terça
+Quantos dias tem uma semana?|7|5|10|6
+Qual instrumento a gente bate com baquetas?|🥁 Tambor|🎸 Violão|🎹 Piano|🎺 Trompete
+Qual instrumento tem cordas?|🎸 Violão|🥁 Tambor|🎺 Trompete|🔔 Sino

@@ -2,7 +2,7 @@
 {
 const $=(s,e=document)=>e.querySelector(s),$$=(s,e=document)=>[...e.querySelectorAll(s)],esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const app=$('#app'),folha=$('#folha'),aviso=$('#aviso'),App=Net.App,{TEMAS,PADRAO,BASE}=Motor,ic=n=>`<svg class="i" aria-hidden="true"><use href="#i-${n}"/></svg>`;
-const AV=[...'🦁🐯🦊🐼🐸🐙🦉🐺🐨🐵🦄🐷🐔🦖🐢🐝🦈🐶🐱🐰🦜🐮🐹🦋','🤖','👾','🛸','🦾'],COR=['#ffd18a','#ffb38a','#ffc27a','#c9d3ea','#b9e8a0','#ffb7c5','#d9c3a3','#b8c6d9','#c3cfe0','#e3c19a','#e6c8ff','#ffc4d0','#ffe08a','#a9e5bd','#bfe3a4','#ffe066','#a9d4f5','#e8cba6','#ffd59c','#e7dff5','#a5ecc9','#dfe3ee','#f3d3a8','#a8cdfb','#cfd8f5','#d7c8ff','#bfeaf2','#ffd2c2'];
+const AV=[...'🦁🐯🦊🐼🐸🐙🦉🐺🐨🐵🦄🐷🐔🦖🐢🐝🦈🐶🐱🐰🦜🐮🐹🦋','🤖','👾','🛸','🚀'],COR=['#ffd18a','#ffb38a','#ffc27a','#c9d3ea','#b9e8a0','#ffb7c5','#d9c3a3','#b8c6d9','#c3cfe0','#e3c19a','#e6c8ff','#ffc4d0','#ffe08a','#a9e5bd','#bfe3a4','#ffe066','#a9d4f5','#e8cba6','#ffd59c','#e7dff5','#a5ecc9','#dfe3ee','#f3d3a8','#a8cdfb','#cfd8f5','#d7c8ff','#bfeaf2','#ffd2c2'];
 const av=n=>`<span class="av" style="--c:${COR[n]||COR[0]}" aria-hidden="true">${AV[n]||AV[0]}</span>`;
 const REAGE=['👏','😂','😱','🔥','🤯','😭','😎','🐌'],LET='ABCD',NIV=['Fácil','Médio','Difícil'];
 const MODO={rapido:['Quem acerta primeiro leva','Só o primeiro toque certo pontua. Errou, perde ponto.'],todos:['Todos pontuam','Cada um responde. Quanto mais rápido, mais pontos.'],vidas:['Sobrevivência','Três vidas. Errou ou não respondeu, perde uma.']};
@@ -17,7 +17,7 @@ const viu=l=>{const s=new Set(l);P.vistos=[...P.vistos.filter(i=>!s.has(i)),...l
 
 // ---------- telas, folha e aviso ----------
 let st=null,avT,wifi=null,redes=null,meuCod='';
-function tela(nome,html){Som.parar();document.body.dataset.tela=nome;app.innerHTML=html;window.scrollTo(0,0);$('meta[name=theme-color]').content=['jogo','duelo'].includes(nome)?'#101a3e':'#ffcb1f';App?.cor?.(['jogo','duelo'].includes(nome))}
+function tela(nome,html){Som.parar();if(!['jogo','duelo'].includes(nome))document.body.classList.remove('azulao');document.body.dataset.tela=nome;app.innerHTML=html;window.scrollTo(0,0);$('meta[name=theme-color]').content=['jogo','duelo'].includes(nome)?'#101a3e':'#ffcb1f';App?.cor?.(['jogo','duelo'].includes(nome))}
 function diz(t,ms){aviso.textContent=t;aviso.hidden=false;clearTimeout(avT);avT=setTimeout(()=>aviso.hidden=true,ms||Math.max(2600,t.length*62))}
 function abre(html){folha.innerHTML=`<div role="dialog" aria-modal="true">${html}</div>`;folha.hidden=false;$('button,input',folha)?.focus({preventScroll:true});return folha}
 const fecha=()=>{folha.hidden=true;folha.innerHTML=''};folha.addEventListener('click',e=>{if(e.target===folha||e.target.closest('[data-fecha]'))fecha()});
@@ -38,10 +38,14 @@ function inicio(){
  <h1 class="marca"><span>Pense</span><span>Rápido!</span></h1>
  <button class="cig" id="criar"><b>Criar sala</b></button>
  <button class="bt" id="entrar">${ic('porta')}Entrar com código</button>
- <div><div class="trio"><button id="robos">${ic('robo')}Contra robôs</button><button id="duelo">${ic('cel')}No mesmo celular</button><button id="diario">${ic('dia')}Desafio do dia${feito?`<small>${P.dia.p} pts hoje</small>`:P.seq>1?`<small>${P.seq} dias seguidos</small>`:''}</button></div>
+ <div><div class="trio"><button id="robos">${ic('robo')}Contra robôs</button><button id="duelo">${ic('cel')}Mesmo celular</button><button id="diario">${ic('dia')}Desafio do dia${feito?`<small>${P.dia.p} pts hoje</small>`:P.seq>1?`<small>${P.seq} dias seguidos</small>`:''}</button><button id="kids" class="azul">${ic('kids')}Modo kids</button></div>
  <div style="text-align:center;margin-top:6px"><button class="lk" id="como">Como jogar</button></div></div></div>`);
  $('#eu').onclick=()=>perfil();$('#cfg').onclick=ajustes;$('#como').onclick=como;$('#criar').onpointerdown=()=>{Som.fx('botao');Som.vibra(25)};
- $('#criar').onclick=()=>setTimeout(()=>comNome(ondeCriar),90);$('#entrar').onclick=()=>comNome(entrar);$('#robos').onclick=()=>comNome(robos);$('#duelo').onclick=configDuelo;$('#diario').onclick=()=>comNome(diario)}
+ $('#criar').onclick=()=>setTimeout(()=>{poeKids(false);comNome(ondeCriar)},90);$('#entrar').onclick=()=>comNome(entrar);$('#robos').onclick=()=>{poeKids(false);comNome(robos)};$('#duelo').onclick=()=>{poeKids(false);configDuelo()};$('#kids').onclick=kids;$('#diario').onclick=()=>comNome(diario)}
+const comKids=(c,on)=>on===!!c.kids?c:on?{...c,kids:true,modo:'todos',tempo:20}:{...c,kids:false,modo:'rapido',nivel:'misto',tempo:12,erro:'leve',poderes:true};
+function poeKids(on){P.cfg=Motor.config(comKids(P.cfg,on));P.duelo={q:2,nivel:'misto',n:10,nomes:['','','',''],...P.duelo,kids:on};salva()}
+function kids(){abre(`<h2>Modo kids</h2><p>Perguntas para crianças, com figuras e leitura em voz alta. Errar não tira pontos.</p><button class="bt ver" id="k1">${ic('robo')}Jogar com robôs</button><button class="bt" id="k2">${ic('cel')}No mesmo celular</button><button class="bt" id="k3">${ic('mais')}Criar sala</button><button class="lk" data-fecha>Voltar</button>`);
+ for(const [id,fn] of [['k1',()=>comNome(robos)],['k2',configDuelo],['k3',()=>comNome(ondeCriar)]])$('#'+id).onclick=()=>{fecha();poeKids(true);fn()}}
 const comNome=fn=>P.nome?fn():perfil(fn);
 function perfil(fn){
  let a=P.av;abre(`<h2>Quem vai jogar?</h2><label class="cp">Apelido<input type="text" id="nm" maxlength="16" autocomplete="nickname" enterkeyhint="done" value="${esc(P.nome)}" placeholder="Ex.: Bia"></label><div class="avs" role="group" aria-label="Personagem">${AV.slice(0,24).map((_,i)=>`<button aria-pressed="${i===a}" data-a="${i}" aria-label="Personagem ${i+1}">${av(i)}</button>`).join('')}</div><button class="bt ver" id="ok">Salvar</button>`);
@@ -51,19 +55,19 @@ const chave=(id,t,v)=>`<button class="sw" role="switch" aria-checked="${!!v}" id
 function ajustes(){
  const r=P.rec;abre(`<h2>Ajustes</h2>${chave('sSom','Sons',P.som)}${chave('sVoz','Ler as perguntas em voz alta',P.voz)}${chave('sVib','Vibrar',P.vib)}<p class="mini">${r.jogos?`Neste aparelho: ${plural(r.jogos,'partida','partidas')}, ${plural(r.vit,'vitória','vitórias')} e ${plural(r.ok,'acerto','acertos')}.`:'Suas partidas e vitórias vão aparecer aqui.'}</p><button class="bt" data-fecha>Pronto</button>`);
  for(const [id,k] of [['sSom','som'],['sVoz','voz'],['sVib','vib']])$('#'+id).onclick=e=>{P[k]=!P[k];e.currentTarget.setAttribute('aria-checked',P[k]);salva();som();if(k==='vib')Som.vibra(40);if(!P.voz)Som.cala()}}
-function como(){abre(`<h2>Como jogar</h2><ul class="txto"><li>A pergunta aparece primeiro. Quando as alternativas abrirem, <b>toque na certa antes de todo mundo</b>.</li><li>Pergunta fácil vale <b>10</b>, média <b>20</b> e difícil <b>30</b>. Quem erra perde pontos, conforme o ajuste da sala.</li><li><b>Pergunta de ouro</b> e a última pergunta valem o dobro.</li><li>Três acertos seguidos dão <b>+5</b> por pergunta, até errar.</li><li>Cada jogador tem três poderes por partida: <b>50:50</b> elimina duas erradas, <b>2×</b> dobra o ganho e a perda, <b>escudo</b> evita o desconto.</li><li>No modo Sobrevivência, são três vidas. Quem sobrar vence.</li></ul><p class="mini">São ${Motor.BANCO.length.toLocaleString('pt-BR')} perguntas em ${TEMAS.length} temas. As que você já viu ficam para o fim da fila.</p><button class="bt" data-fecha>Entendi</button>`)}
+function como(){abre(`<h2>Como jogar</h2><ul class="txto"><li>A pergunta aparece primeiro. Quando as alternativas abrirem, <b>toque na certa antes de todo mundo</b>.</li><li>Pergunta fácil vale <b>10</b>, média <b>20</b> e difícil <b>30</b>. Quem erra perde pontos, conforme o ajuste da sala.</li><li><b>Pergunta de ouro</b> e a última pergunta valem o dobro.</li><li>Três acertos seguidos dão <b>+5</b> por pergunta, até errar.</li><li>Cada jogador tem três poderes por partida: <b>50:50</b> elimina duas erradas, <b>2×</b> dobra o ganho e a perda, <b>escudo</b> evita o desconto.</li><li>No modo Sobrevivência, são três vidas. Quem sobrar vence.</li><li>O <b>modo kids</b> tem perguntas para crianças, com figuras e leitura em voz alta.</li></ul><p class="mini">São ${Motor.BANCO.length.toLocaleString('pt-BR')} perguntas em ${TEMAS.length} temas, mais o modo kids. As que você já viu ficam para o fim da fila.</p><button class="bt" data-fecha>Entendi</button>`)}
 
 // ---------- ajustes da partida ----------
 const seg3=(nome,l,v)=>`<div class="sg" role="group" data-k="${nome}">${l.map(([k,t])=>`<button data-v="${k}" aria-pressed="${k===v}">${t}</button>`).join('')}</div>`;
-function painel(c){const todos=!c.temas.length;return `<div class="md" role="group" data-k="modo">${Object.entries(MODO).map(([k,[t,d]])=>`<button data-v="${k}" aria-pressed="${k===c.modo}"><b>${t}</b><span>${d}</span></button>`).join('')}</div>
- <div class="op"><h3>Dificuldade</h3>${seg3('nivel',Object.entries(NIVEL),c.nivel)}</div><div class="op"><h3>Perguntas</h3>${seg3('n',[5,10,15,20,30,50].map(n=>[n,n]),c.n)}</div>
+function painel(c){const todos=!c.temas.length;return `${chave('sKids','<span>Modo kids<br><span class="mini">Para crianças: figuras, voz e erro sem perda</span></span>',c.kids)}<div class="md" role="group" data-k="modo">${Object.entries(MODO).map(([k,[t,d]])=>`<button data-v="${k}" aria-pressed="${k===c.modo}"><b>${t}</b><span>${c.kids&&k==='rapido'?'Só o primeiro toque certo pontua.':d}</span></button>`).join('')}</div>
+ ${c.kids?'':`<div class="op"><h3>Dificuldade</h3>${seg3('nivel',Object.entries(NIVEL),c.nivel)}</div>`}<div class="op"><h3>Perguntas</h3>${seg3('n',[5,10,15,20,30,50].map(n=>[n,n]),c.n)}</div>${c.kids?`<div class="op"><h3>Tempo para responder</h3>${seg3('tempo',[15,20,30].map(n=>[n,n+' s']),c.tempo)}</div>`:`
  <details class="mais"${maisAberto?' open':''}><summary>Mais ajustes</summary><div><div class="op"><h3>Tempo para responder</h3>${seg3('tempo',[8,12,15,20,30].map(n=>[n,n+' s']),c.tempo)}</div><div class="op"><h3>Quem erra perde</h3>${seg3('erro',Object.entries(ERRO),c.erro)}</div>
- <div class="op"><h3>Temas</h3><div class="sg" data-k="temas"><button data-v="" aria-pressed="${todos}">Todos</button>${TEMAS.map(t=>`<button data-v="${t.id}" aria-pressed="${c.temas.includes(t.id)}">${t.nome}</button>`).join('')}</div></div>${chave('sPod','Poderes (50:50, dobro e escudo)',c.poderes)}${chave('sOuro','Pergunta de ouro',c.ouro)}</div></details>`}
+ <div class="op"><h3>Temas</h3><div class="sg" data-k="temas"><button data-v="" aria-pressed="${todos}">Todos</button>${TEMAS.map(t=>`<button data-v="${t.id}" aria-pressed="${c.temas.includes(t.id)}">${t.nome}</button>`).join('')}</div></div>${chave('sPod','Poderes (50:50, dobro e escudo)',c.poderes)}${chave('sOuro','Pergunta de ouro',c.ouro)}</div></details>`}`}
 let maisAberto=false;
 function ligaPainel(el,get,set){
- $('details.mais',el).ontoggle=e=>maisAberto=e.target.open;
- el.onclick=e=>{const b=e.target.closest('button');if(!b)return;const c={...get()};if(b.id==='sPod')c.poderes=!c.poderes;else if(b.id==='sOuro')c.ouro=!c.ouro;else{const k=b.closest('[data-k]')?.dataset.k,v=b.dataset.v;if(!k)return;if(k==='temas')c.temas=v?c.temas.includes(v)?c.temas.filter(x=>x!==v):[...c.temas,v]:[];else c[k]=['n','tempo'].includes(k)?+v:v}P.cfg=Motor.config(c,c);salva();set(P.cfg)}}
-const resumo=c=>`${MODO[c.modo][0]}. ${plural(c.n,'pergunta','perguntas')}, ${NIVEL[c.nivel].toLowerCase()}, ${c.tempo} segundos cada. ${c.temas.length?'Temas: '+c.temas.map(tema).join(', ')+'.':'Todos os temas.'} ${c.erro==='sem'?'Errar não tira pontos.':c.erro==='leve'?'Errar tira metade do valor.':'Errar tira o valor inteiro.'}`;
+ const dm=$('details.mais',el);if(dm)dm.ontoggle=e=>maisAberto=e.target.open;
+ el.onclick=e=>{const b=e.target.closest('button');if(!b)return;let c={...get()};if(b.id==='sKids')c=comKids(c,!c.kids);else if(b.id==='sPod')c.poderes=!c.poderes;else if(b.id==='sOuro')c.ouro=!c.ouro;else{const k=b.closest('[data-k]')?.dataset.k,v=b.dataset.v;if(!k)return;if(k==='temas')c.temas=v?c.temas.includes(v)?c.temas.filter(x=>x!==v):[...c.temas,v]:[];else c[k]=['n','tempo'].includes(k)?+v:v}P.cfg=Motor.config(c,c);salva();set(P.cfg)}}
+const resumo=c=>c.kids?`Modo kids. ${MODO[c.modo][0]}. ${plural(c.n,'pergunta','perguntas')} para crianças, ${c.tempo} segundos cada. Errar não tira pontos.`:`${MODO[c.modo][0]}. ${plural(c.n,'pergunta','perguntas')}, ${NIVEL[c.nivel].toLowerCase()}, ${c.tempo} segundos cada. ${c.temas.length?'Temas: '+c.temas.map(tema).join(', ')+'.':'Todos os temas.'} ${c.erro==='sem'?'Errar não tira pontos.':c.erro==='leve'?'Errar tira metade do valor.':'Errar tira o valor inteiro.'}`;
 
 // ---------- robôs e desafio do dia ----------
 function robos(){
@@ -131,15 +135,17 @@ function atualizaSala(){
 function ausente(){const a=$('#aus');if(!a)return;const h=st.hostAway?'1':'';if(a.dataset.h===h)return;a.dataset.h=h;a.innerHTML=h?`<div class="cx"><p>Quem organiza a sala está sem contato.</p><button class="bt" id="ass">Organizar no lugar</button></div>`:'';if(h)$('#ass').onclick=()=>faz('claim')}
 
 // ---------- partida ----------
+// Figuras no fim da pergunta aparecem grandes, em linha própria.
+const textoP=(p,K)=>{const m=K&&p.match(/^(.*?[?.])\s*([^\p{L}\d?]+)$/u);return m?`<p class="txt">${esc(m[1])}</p><p class="fig${[...m[2]].length>6?' muitas':''}">${esc(m[2].trim())}</p>`:`<p class="txt${p.length>85?' lg':''}">${esc(p)}</p>`},ELOGIO=['Muito bem!','Arrasou!','Isso aí!','Mandou bem!','Que demais!'];
 let gm=null;const eu=()=>st.players.find(p=>p.id===st.me)||{};
 const fase=()=>{const h=Net.hour();if(st.phase==='ler')return h>=st.openAt?'valendo':h<st.lerAt?'conta':'ler';return st.phase};
 function monta(){
- const q=st.q;gm={k:st.mid+':'+st.qi,f:'',esc:null,ok:null,done:false};
- tela('jogo',`<div class="jg" id="jg"><div class="topo"><button class="rd" data-volta aria-label="Sair">${ic('x')}</button><span class="n">${st.qi+1} de ${st.total}</span><span class="selo" id="sinal" hidden>Reconectando…</span><span class="meus" id="mp" aria-label="Seus pontos">${eu().pts}</span></div><div class="barra" id="br"><i></i></div>
- <div class="perg${q.x?' ouro':''}"><div class="sobre"><span>${esc(tema(q.t))}</span><span>${q.x===1?'Pergunta de ouro: vale '+q.base:q.x===2?'Última: vale '+q.base:NIV[q.n-1]+', vale '+q.base}</span></div><p class="txt${q.p.length>85?' lg':''}">${esc(q.p)}</p></div>
- <div class="alt" id="alt">${q.a.map((a,i)=>`<button data-c="${i}" disabled><i>${LET[i]}</i><span>${esc(a)}</span></button>`).join('')}</div><div class="meio" id="me"></div><ul class="pista" id="ps"></ul></div>`);
+ const q=st.q,K=st.cfg.kids,emo=q.a.every(a=>!/[\p{L}\d]/u.test(a));gm={k:st.mid+':'+st.qi,f:'',esc:null,ok:null,done:false};
+ tela('jogo',`<div class="jg${K?' kids':''}" id="jg"><div class="topo"><button class="rd" data-volta aria-label="Sair">${ic('x')}</button><span class="n">${st.qi+1} de ${st.total}</span><span class="selo" id="sinal" hidden>Reconectando…</span><span class="meus" id="mp" aria-label="Seus pontos">${eu().pts}</span></div><div class="barra" id="br"><i></i></div>
+ <div class="perg${q.x?' ouro':''}"><div class="sobre"><span>${K?'Modo kids':esc(tema(q.t))}</span><span>${q.x===1?'Pergunta de ouro: vale '+q.base:q.x===2?'Última: vale '+q.base:K?'Vale '+q.base:NIV[q.n-1]+', vale '+q.base}</span></div>${textoP(q.p,K)}</div>
+ <div class="alt${emo?' emo':''}" id="alt">${q.a.map((a,i)=>`<button data-c="${i}" disabled><i>${LET[i]}</i><span>${esc(a)}</span></button>`).join('')}</div><div class="meio" id="me"></div><ul class="pista" id="ps"></ul></div>`);
  const alt=$('#alt');alt.onpointerdown=e=>{const b=e.target.closest('button');if(b&&e.button===0){e.preventDefault();responde(+b.dataset.c)}};alt.onclick=e=>{const b=e.target.closest('button');if(b&&e.detail===0)responde(+b.dataset.c)};alt.oncontextmenu=e=>e.preventDefault();
- if(q.x)Som.fx('ouro');if(P.voz&&fase()!=='valendo')setTimeout(()=>Som.fala(q.p),Math.max(0,st.lerAt-Net.hour()))}
+ if(q.x)Som.fx('ouro');document.body.classList.toggle('azulao',!!K);if((P.voz||K)&&fase()!=='valendo')setTimeout(()=>gm&&gm.k===st?.mid+':'+st?.qi&&Som.fala(q.p,K),Math.max(0,st.lerAt-Net.hour()))}
 async function responde(c){
  if(!gm||gm.f!=='valendo'||gm.esc!==null||st.mine.c!==null||st.mine.hide?.includes(c)||joga()===false)return;const ms=Math.round(Net.hour()-st.openAt);if(ms>st.cfg.tempo*1000)return;
  const g=gm;g.esc=c;Som.fx('envia');Som.vibra(18);pinta();
@@ -155,6 +161,7 @@ function resultado(){
  else if(d.r==='certo'){c='bom';t=(st.cfg.modo==='rapido'?'Você tocou primeiro! ':'Acertou! ')+num(d.v)}else if(d.r==='tarde')t='Certo, mas outro tocou antes';
  else if(d.r==='errado'){c='mau';t=st.cfg.modo==='vidas'?(p.vidas>0?'Errou e perdeu uma vida':'Fim das suas vidas'):d.v?'Errou: '+num(d.v):'Errou'}else if(d.r==='escudo'){c='bom';t='Errou, mas o escudo segurou'}else if(d.r==='depois')t='Errou, mas sem desconto';
  else if(st.cfg.modo==='vidas'){c='mau';t=p.vidas>0?'Não respondeu: menos uma vida':'Fim das suas vidas'}else t='Você não respondeu';
+ if(st.cfg.kids&&d){if(d.r==='certo')t=ELOGIO[st.qi%5]+' '+num(d.v);else if(d.r==='errado'&&st.cfg.modo!=='vidas'){c='';t='Quase! Na próxima você acerta'}else if(d.r==='nada'&&st.cfg.modo!=='vidas')t='O tempo acabou'}
  if(f&&f!==st.me)s=`${outro(f)} acertou em ${seg(st.firstMs)}.`;else if(f&&d?.r==='certo')s=`Seu tempo: ${seg(st.firstMs)}.`;else if(!f)s='Ninguém acertou.';if(p.seq>=3&&d?.r==='certo')s=`${p.seq} acertos seguidos! `+s;
  return `<p class="res ${c}">${esc(t)}</p><p class="sub">${esc(s)}${q.x2?' '+esc(q.x2):''}</p>${Net.on?.kind==='solo'?'':`<div class="rea">${REAGE.map((r,i)=>`<button data-e="${i}" aria-label="Reagir com ${r}">${r}</button>`).join('')}</div>`}`}
 function pinta(){
@@ -162,13 +169,13 @@ function pinta(){
  if(novo){const ant=gm.f;gm.f=f;jg.dataset.fase=f;
   if(f==='conta'){if(!$('.tresdois'))jg.insertAdjacentHTML('beforeend','<div class="tresdois"><b></b><h2>Prepare o dedo!</h2></div>')}else $('.tresdois')?.remove();
   if(f==='ler'&&ant==='conta')Som.fx('vai');
-  if(f==='valendo'){$$('#alt button').forEach(b=>{b.classList.add('vem');b.disabled=!joga()});Som.fx('abre');Som.vibra(12);const g=gm;Som.relogio(()=>gm===g&&g.f==='valendo'&&g.esc===null&&st.mine.c===null?(st.endsAt-Net.hour())/1000:0)}else if(f==='resposta')$$('#alt button').forEach(b=>b.disabled=true);
-  if(f==='resposta'){Som.parar();Som.cala();const r=eu().d?.r;if(r==='certo'){Som.fx('certo');Som.vibra([30,40,30])}else if(r==='errado'&&!gm.err||r==='nada'&&st.cfg.modo==='vidas'){Som.fx('errado')}else if(r!=='errado')Som.fx(st.first?'outro':'tempo')}}
+  if(f==='valendo'){$$('#alt button').forEach(b=>{b.classList.add('vem');b.disabled=!joga()});Som.fx('abre');Som.vibra(12);if(st.cfg.kids)Som.fala(q.a.join(', '),true);const g=gm;Som.relogio(()=>gm===g&&g.f==='valendo'&&g.esc===null&&st.mine.c===null?(st.endsAt-Net.hour())/1000:0)}else if(f==='resposta')$$('#alt button').forEach(b=>b.disabled=true);
+  if(f==='resposta'){Som.parar();Som.cala();const r=eu().d?.r;if(r==='certo'){Som.fx('certo');Som.vibra([30,40,30])}else if(!st.cfg.kids&&(r==='errado'&&!gm.err||r==='nada'&&st.cfg.modo==='vidas')){Som.fx('errado')}else if(r!=='errado')Som.fx(st.first?'outro':'tempo')}}
  jg.classList.toggle('espera',c!==null&&f==='valendo');
  $$('#alt button').forEach((b,i)=>{b.classList.toggle('fora',!!m.hide?.includes(i));if(m.hide?.includes(i))b.disabled=true;b.classList.toggle('eu',c===i&&f==='valendo'&&m.ok!==false);b.classList.toggle('certa',f==='resposta'&&i===q.ok);b.classList.toggle('ruim',c===i&&(m.ok===false||f==='resposta'&&i!==q.ok))});
- if(m.ok===false&&f==='valendo'&&!gm.err){gm.err=true;Som.fx('errado');Som.vibra(160);jg.classList.add('treme')}
+ if(m.ok===false&&f==='valendo'&&!gm.err){gm.err=true;if(st.cfg.kids)Som.fx('outro');else{Som.fx('errado');Som.vibra(160);jg.classList.add('treme')}}
  let h='';if(f==='resposta')h=resultado();else if(!joga())h=`<p class="sub">${st.cfg.modo==='vidas'?'Suas vidas acabaram. Torça por alguém!':'Você entra na próxima pergunta.'}</p>`;
- else if(c!==null)h=st.cfg.modo==='rapido'?(m.ok===true?'<p class="res bom">Certo!</p><p class="sub">Vendo quem tocou primeiro…</p>':m.ok===false?'<p class="res mau">Errou!</p><p class="sub">Agora é com os outros.</p>':'<p class="sub">Conferindo…</p>'):'<p class="res">Resposta enviada</p><p class="sub">Esperando os outros.</p>';else h=poderes();
+ else if(c!==null)h=st.cfg.modo==='rapido'?(m.ok===true?'<p class="res bom">Certo!</p><p class="sub">Vendo quem tocou primeiro…</p>':m.ok===false?'<p class="res mau">'+(st.cfg.kids?'Quase!':'Errou!')+'</p><p class="sub">Agora é com os outros.</p>':'<p class="sub">Conferindo…</p>'):'<p class="res">Resposta enviada</p><p class="sub">Esperando os outros.</p>';else h=poderes();
  const me=$('#me');if(me.dataset.h!==h){me.innerHTML=h;me.dataset.h=h;$$('[data-p]',me).forEach(b=>b.onclick=()=>{Som.fx('poder');faz('power',{mid:st.mid,q:st.qi,k:b.dataset.p})});$$('[data-e]',me).forEach(b=>b.onclick=()=>faz('react',{e:+b.dataset.e}))}
  $('#mp').textContent=eu().pts??0;
  const ord=ranking(st.players,st.cfg.modo),p=ord.map(p=>`<li class="${p.id===st.me?'eu ':''}${p.on?'':'off '}${p.vidas===0?'sai ':''}${f==='resposta'&&p.d?p.d.r:p.st||''}">${p.d&&p.d.v?`<span class="d ${p.d.v<0?'neg':''}">${num(p.d.v)}</span>`:''}${p.re?`<span class="re">${REAGE[p.re.e]}</span>`:''}${av(p.av)}<span class="nm">${esc(p.name)}</span>${p.vidas===undefined?`<span class="p">${p.pts}</span>`:`<span class="vd" aria-label="${p.vidas} vidas">${[1,2,3].map(i=>`<i class="${i>p.vidas?'g':''}"></i>`).join('')}</span>`}</li>`).join('');
@@ -187,9 +194,9 @@ function medalhas(l){
 let contado='';
 function final(){
  const l=ranking(st.players,st.cfg.modo),solo=Net.on.kind==='solo',d=Net.on.dia,pos=l.findIndex(p=>p.id===st.me),k=st.code+st.mid,ganhou=pos===0&&l.length>1,p=eu();gm=null;
- if(contado!==k){contado=k;if(!d)viu(st.hist.map(h=>h.i));P.rec.jogos++;P.rec.ok+=p.ok||0;if(ganhou)P.rec.vit++;if(d&&P.dia?.d!==d){P.seq=P.dia?.d===ontem()?(P.seq||0)+1:1;P.dia={d,p:p.pts,g:st.hist.map(h=>h.m===h.a?'🟩':h.m?'🟥':'⬜').join('')}}salva();Som.fx('rufo');setTimeout(()=>Som.fx(ganhou||l.length<2?'vence':'outro'),1150)}
+ if(contado!==k){contado=k;if(!d)viu(st.hist.map(h=>h.i));P.rec.jogos++;P.rec.ok+=p.ok||0;if(ganhou)P.rec.vit++;if(d&&P.dia?.d!==d){P.seq=P.dia?.d===ontem()?(P.seq||0)+1:1;P.dia={d,p:p.pts,g:st.hist.map(h=>h.m===h.a?'✅':h.m?'❌':'⬜').join('')}}salva();Som.fx('rufo');setTimeout(()=>Som.fx(ganhou||l.length<2?'vence':'outro'),1150)}
  if(d){Net.leave();st=null;return diario()}
- const pod=[l[1],l[0],l[2]],vid=st.cfg.modo==='vidas',m=medalhas(st.players);
+ const pod=[l[1],l[0],l[2]],vid=st.cfg.modo==='vidas',m=medalhas(st.players).filter(x=>!st.cfg.kids||x[0]!=='🙈');
  tela('final',`<div class="pg"><div class="fila"><button class="rd" data-volta aria-label="Sair">${ic('voltar')}</button><span class="selo" id="sinal" hidden>Reconectando…</span></div><h1>${ganhou?'Você venceu!':esc(l[0].name)+' venceu!'}</h1>
  <div class="podio">${pod.map((x,i)=>x?`<div>${av(x.av)}<span class="nm">${esc(x.name)}</span><div class="b">${[2,1,3][i]}</div></div>`:'<div></div>').join('')}</div>
  <section class="cx"><table class="tab"><thead><tr><th></th><th>Jogador</th><th>Certas</th><th>Erradas</th><th>Pontos</th></tr></thead><tbody>${l.map((x,i)=>`<tr class="${x.id===st.me?'eu':''}"><td>${i+1}º</td><td>${esc(x.name)}${vid&&x.vidas>0?` <span class="pt">${plural(x.vidas,'vida','vidas')}</span>`:''}</td><td>${x.ok}</td><td>${x.no}</td><td>${x.pts}</td></tr>`).join('')}</tbody></table>${m.length?`<ul class="mdl">${m.map(([e,t])=>`<li><span aria-hidden="true">${e}</span><p>${t}</p></li>`).join('')}</ul>`:''}</section><div id="aus"></div>
@@ -205,7 +212,7 @@ const cb={
  state(s){
   const antes=st;st=s;const t=document.body.dataset.tela;
   if(antes&&antes.hostId!==s.hostId&&s.host&&antes.code===s.code)diz('Agora você organiza a sala.');
-  if(s.phase==='lobby'){if(Net.on?.kind==='solo'||!Net.on&&s.players.length===1&&t==='robos')return;const k=s.code+s.host;if(t!=='sala'||meuCod!==k){meuCod=k;setTimeout(()=>{if(st===s||st?.code===s.code&&st.phase==='lobby'){if(Net.on)sala()}},0)}else if($('#gt'))atualizaSala();return}
+  if(s.phase==='lobby'){if(Net.on?.kind==='solo'||!Net.on&&s.players.length===1&&t==='robos')return;const k=s.code+s.host+!!s.cfg.kids;if(t!=='sala'||meuCod!==k){meuCod=k;setTimeout(()=>{if(st===s||st?.code===s.code&&st.phase==='lobby'){if(Net.on)sala()}},0)}else if($('#gt'))atualizaSala();return}
   if(s.phase==='final'){if(t!=='final'||contado!==s.code+s.mid)setTimeout(()=>{if(Net.on&&st?.phase==='final')final()},0);else{rodape();ausente();if($('#fl'))atualizaPapo()}return}
   if(!folha.hidden&&!$('#sim'))fecha();if(!gm||gm.k!==s.mid+':'+s.qi||t!=='jogo')monta();pinta()},
  link(ok){const e=$('#sinal');if(e)e.hidden=ok},
@@ -215,26 +222,27 @@ const cb={
 let duelo=null;const CORES=[['Vermelho','#e3293a'],['Azul','#1f74dd'],['Verde','#0b8f58'],['Roxo','#8342d6']];
 function configDuelo(){
  const D=P.duelo||{q:2,nivel:'misto',n:10,nomes:['','','','']},go=()=>{P.duelo=D;salva();const y=document.body.dataset.tela==='cduelo'?scrollY:0;
-  tela('cduelo',`<div class="pg">${topo('No mesmo celular')}<p>Deixe o celular no meio da mesa. Quando as alternativas abrirem, bata no seu botão e responda em 5 segundos.</p><div class="cx"><div class="op"><h3>Jogadores</h3>${seg3('q',[2,3,4].map(n=>[n,n]),D.q)}</div>${CORES.slice(0,D.q).map(([n,c],i)=>`<label class="jd" style="--c:${c}"><i></i><input type="text" maxlength="12" data-n="${i}" value="${esc(D.nomes[i])}" placeholder="${n}" aria-label="Nome do jogador ${n.toLowerCase()}"></label>`).join('')}</div><div class="cx"><div class="op"><h3>Dificuldade</h3>${seg3('nivel',Object.entries(NIVEL),D.nivel)}</div><div class="op"><h3>Perguntas</h3>${seg3('n',[5,10,15,20,30].map(n=>[n,n]),D.n)}</div></div><div class="pe"><button class="bt ver" id="ir">Começar</button></div></div>`);scrollTo(0,y);
+  tela('cduelo',`<div class="pg">${topo('No mesmo celular')}<p>Deixe o celular no meio da mesa. Quando as alternativas abrirem, bata no seu botão e responda em ${D.kids?8:5} segundos.</p><div class="cx"><div class="op"><h3>Jogadores</h3>${seg3('q',[2,3,4].map(n=>[n,n]),D.q)}</div>${CORES.slice(0,D.q).map(([n,c],i)=>`<label class="jd" style="--c:${c}"><i></i><input type="text" maxlength="12" data-n="${i}" value="${esc(D.nomes[i])}" placeholder="${n}" aria-label="Nome do jogador ${n.toLowerCase()}"></label>`).join('')}</div><div class="cx">${chave('dKids','<span>Modo kids<br><span class="mini">Perguntas para crianças e erro sem perda</span></span>',D.kids)}${D.kids?'':`<div class="op"><h3>Dificuldade</h3>${seg3('nivel',Object.entries(NIVEL),D.nivel)}</div>`}<div class="op"><h3>Perguntas</h3>${seg3('n',[5,10,15,20,30].map(n=>[n,n]),D.n)}</div></div><div class="pe"><button class="bt ver" id="ir">Começar</button></div></div>`);scrollTo(0,y);
   $$('[data-n]').forEach(i=>i.oninput=()=>{D.nomes[i.dataset.n]=i.value;salva()});$$('[data-k] button').forEach(b=>b.onclick=()=>{const k=b.closest('[data-k]').dataset.k;D[k]=k==='nivel'?b.dataset.v:+b.dataset.v;go()});
+  $('#dKids').onclick=()=>{D.kids=!D.kids;go()};
   $('#ir').onclick=()=>{try{D.nomes.slice(0,D.q).forEach(n=>n.trim()&&Motor.moderate(n))}catch(e){return diz(e.message)}jogaDuelo(D)}};go()}
 function jogaDuelo(D){
- const J=CORES.slice(0,D.q).map(([n,c],i)=>({n:D.nomes[i].trim()||n,c,p:0,ok:0,no:0,fora:false})),qs=Motor.draw(Motor.config({n:D.n,nivel:D.nivel,temas:P.cfg.temas,ouro:true}),P.vistos),B=Motor.BANCO;
+ const J=CORES.slice(0,D.q).map(([n,c],i)=>({n:D.nomes[i].trim()||n,c,p:0,ok:0,no:0,fora:false})),qs=Motor.draw(Motor.config({n:D.n,nivel:D.nivel,temas:P.cfg.temas,ouro:true,kids:!!D.kids}),P.vistos),B=Motor.BANCO;
  let i=-1,f='',vez=-1,fimT=0,resta=0,total=1,T=[],vivo=true;const depois=(ms,fn)=>T.push(setTimeout(()=>vivo&&fn(),ms)),limpa=()=>{T.forEach(clearTimeout);T=[];Som.parar()};
  const bz=k=>`<button class="bz" data-j="${k}" style="--c:${J[k].c}"><span>${esc(J[k].n)}</span><b>${J[k].p}</b></button>`,cima=D.q===2?[1]:D.q===3?[2]:[3,2],baixo=D.q===2?[0]:[0,1];
- tela('duelo',`<div class="du"><div class="lado vira">${cima.map(bz).join('')}</div><div class="centro" id="ce"></div><div class="lado">${baixo.map(bz).join('')}</div></div>`);
+ document.body.classList.toggle('azulao',!!D.kids);tela('duelo',`<div class="du"><div class="lado vira">${cima.map(bz).join('')}</div><div class="centro" id="ce"></div><div class="lado">${baixo.map(bz).join('')}</div></div>`);
  const placar=()=>$$('.bz').forEach(b=>{const j=J[b.dataset.j];$('b',b).textContent=j.p;b.classList.toggle('apaga',j.fora&&f!=='fim');b.classList.toggle('vez',+b.dataset.j===vez);b.disabled=f!=='bate'||j.fora});
  const Q=()=>B[qs[i].i],certa=()=>qs[i].o.indexOf('0'),vale=()=>BASE[Q().n-1]*(qs[i].x?2:1),meio=t=>$('#me').innerHTML=t;
  function prox(){
   limpa();i++;vez=-1;J.forEach(j=>j.fora=false);if(i>=qs.length)return fim();const q=Q();f='ler';
-  $('#ce').innerHTML=`<div class="barra" id="br"><i></i></div><div class="perg${qs[i].x?' ouro':''}"><div class="sobre"><span>${i+1} de ${qs.length}. ${esc(tema(q.t))}</span><span>${qs[i].x===1?'Ouro: vale ':qs[i].x===2?'Última: vale ':'Vale '}${vale()}</span></div><p class="txt lg">${esc(q.p)}</p></div><div id="fz" data-fase="ler"><div class="alt" id="alt">${[...qs[i].o].map((k,n)=>`<button data-c="${n}" disabled><i>${LET[n]}</i><span>${esc(q.a[k])}</span></button>`).join('')}</div></div><div class="meio" id="me"><p class="sub">Leiam a pergunta…</p></div>`;
-  $$('#alt button').forEach(b=>b.onclick=()=>escolhe(+b.dataset.c));if(qs[i].x)Som.fx('ouro');Som.fala(q.p);placar();depois(Math.min(4800,Math.max(2200,1300+q.p.length*32)),()=>{resta=20000;bate();Som.fx('abre')})}
+  $('#ce').innerHTML=`<div class="barra" id="br"><i></i></div><div class="perg${qs[i].x?' ouro':''}"><div class="sobre"><span>${i+1} de ${qs.length}. ${D.kids?'Modo kids':esc(tema(q.t))}</span><span>${qs[i].x===1?'Ouro: vale ':qs[i].x===2?'Última: vale ':'Vale '}${vale()}</span></div>${D.kids?textoP(q.p,true):`<p class="txt lg">${esc(q.p)}</p>`}</div><div id="fz" data-fase="ler"><div class="alt${q.a.every(a=>!/[\p{L}\d]/u.test(a))?' emo':''}" id="alt">${[...qs[i].o].map((k,n)=>`<button data-c="${n}" disabled><i>${LET[n]}</i><span>${esc(q.a[k])}</span></button>`).join('')}</div></div><div class="meio" id="me"><p class="sub">Leiam a pergunta…</p></div>`;
+  $$('#alt button').forEach(b=>b.onclick=()=>escolhe(+b.dataset.c));if(qs[i].x)Som.fx('ouro');Som.fala(q.p,D.kids);placar();depois(D.kids?Math.min(6000,Math.max(2800,1600+q.p.length*60)):Math.min(4800,Math.max(2200,1300+q.p.length*32)),()=>{resta=20000;bate();Som.fx('abre')})}
  function bate(){f='bate';vez=-1;$('#fz').dataset.fase='valendo';$$('#alt button').forEach(b=>b.disabled=true);meio('<p class="res">Bata no seu botão!</p>');total=20000;fimT=Date.now()+resta;Som.relogio(()=>f==='bate'?(fimT-Date.now())/1000:0);placar()}
- function buzina(k){if(f!=='bate'||J[k].fora)return;resta=Math.max(4000,fimT-Date.now());f='escolhe';vez=k;Som.parar();Som.fx('botao');Som.vibra(60);total=5000;fimT=Date.now()+5000;meio(`<p class="res">${esc(J[k].n)}, responda!</p>`);$$('#alt button').forEach(b=>b.disabled=b.classList.contains('ruim'));placar()}
+ function buzina(k){if(f!=='bate'||J[k].fora)return;resta=Math.max(4000,fimT-Date.now());f='escolhe';vez=k;Som.parar();Som.fx('botao');Som.vibra(60);total=D.kids?8000:5000;fimT=Date.now()+total;meio(`<p class="res">${esc(J[k].n)}, responda!</p>`);$$('#alt button').forEach(b=>b.disabled=b.classList.contains('ruim'));placar()}
  function escolhe(c){
   if(f!=='escolhe')return;const j=J[vez],ok=c===certa();if(ok){j.p+=vale();j.ok++;Som.fx('certo');Som.vibra([30,40,30]);mostra(`<p class="res bom">${esc(j.n)} acertou! ${num(vale())}</p>`);return}
-  const d=Math.round(vale()/2);j.p-=d;j.no++;j.fora=true;Som.fx('errado');Som.vibra(160);if(c>=0)$(`#alt [data-c="${c}"]`).classList.add('ruim');
-  if(J.every(x=>x.fora))mostra(`<p class="res mau">Ninguém acertou</p>`);else{f='pausa';vez=-1;$$('#alt button').forEach(b=>b.disabled=true);meio(`<p class="res mau">${esc(j.n)} ${c<0?'demorou':'errou'}: ${num(-d)}</p>`);placar();depois(1300,bate)}}
+  const d=D.kids?0:Math.round(vale()/2);j.p-=d;j.no++;j.fora=true;Som.fx(D.kids?'outro':'errado');if(!D.kids)Som.vibra(160);if(c>=0)$(`#alt [data-c="${c}"]`).classList.add('ruim');
+  if(J.every(x=>x.fora))mostra(`<p class="res mau">Ninguém acertou</p>`);else{f='pausa';vez=-1;$$('#alt button').forEach(b=>b.disabled=true);meio(`<p class="res mau">${esc(j.n)} ${c<0?'demorou':D.kids?'quase acertou':'errou'}${d?': '+num(-d):''}</p>`);placar();depois(1300,bate)}}
  function mostra(t){f='mostra';Som.parar();$('#fz').dataset.fase='resposta';$$('#alt button').forEach((b,n)=>{b.disabled=true;b.classList.toggle('certa',n===certa())});meio(t+(Q().x?`<p class="sub">${esc(Q().x)}</p>`:''));placar();vez=-1;total=4200;fimT=Date.now()+(Q().x?5600:4000);depois(Q().x?5600:4000,prox)}
  const rel=setInterval(()=>{if(!vivo)return clearInterval(rel);const e=$('#br i');if(!e)return;const r=fimT-Date.now();e.style.transform=`scaleX(${f==='ler'?1:Math.max(0,Math.min(1,r/total))})`;if(r<=0){if(f==='bate'){Som.fx('tempo');mostra('<p class="res">Tempo esgotado</p>')}else if(f==='escolhe')escolhe(-1)}},60);
  function fim(){limpa();vivo=false;clearInterval(rel);duelo=null;viu(qs.map(x=>x.i));const l=[...J].sort((a,b)=>b.p-a.p),emp=l[0].p===l[1].p;Som.fx('vence');

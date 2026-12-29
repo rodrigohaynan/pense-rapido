@@ -7,23 +7,29 @@ const fail=(m,status=400,extra)=>{throw Object.assign(new Error(m),{status,...ex
 const hex=n=>randomBytes(n).toString('hex'),clean=(s,n)=>String(s??'').replace(/[\u0000-\u001f\u007f]/g,' ').replace(/\s+/g,' ').trim().slice(0,n);
 const norm=s=>String(s??'').normalize('NFD').replace(/\p{M}/gu,'').toLowerCase().trim();
 export const MODOS=['rapido','todos','vidas'],NIVEIS=['facil','medio','dificil','misto','crescente'],ERROS=['sem','leve','duro'],BOTS=['facil','medio','dificil'];
-export const BASE=[10,20,30],PADRAO={modo:'rapido',nivel:'misto',n:10,tempo:12,temas:[],erro:'leve',poderes:true,ouro:true};
+export const BASE=[10,20,30],PADRAO={modo:'rapido',nivel:'misto',n:10,tempo:12,temas:[],erro:'leve',poderes:true,ouro:true,kids:false};
 const PODERES={m:1,d:1,e:1};
-export function moderate(t){
- const x=norm(t).replace(/[0134@5$]/g,c=>({'0':'o','1':'i','3':'e','4':'a','@':'a','5':'s','$':'s'})[c]);
- if(/(?:^|[^a-z])(?:porra|caralho|merda|puta|puto|putaria|foda|foder|foda-se|fudido|fodido|buceta|boceta|cacete|pqp|fdp|vsf|vtnc|tnc|cu|cuzao|arrombad[oa]|viado|piroca|vai se ferrar)(?:$|[^a-z])/.test(x))fail('Use uma linguagem respeitosa.',422);
+// Filtro de palavrões: ignora acentos, números no lugar de letras, letras repetidas e letras separadas (p.u.t.a).
+const FEIO=/^(?:caralh|karalh|merd|bucet|bocet|fod[aeiou]|fud[ei]|arombad|piroc|cuza|vagabund|xerec|xoxot|punhet|boquet|escrot|putari|putinh|desgracad|corn[oa]s?$|put[ao]s?$|pora$|poha$|krl$|crl$|cu$|cus$|cacete$|viad[oa]s?$|viadinh|pqp$|fdp$|vsf$|vtnc$|tnc$|tmnc$|xota$|rapariga)/,FEIO_KIDS=/^(?:idiot|imbeci|otari|babac|bosta|bostinh|trouxa|retardad|estupid|ridicul|nojent)/;
+const LETRA={'0':'o','1':'i','3':'e','4':'a','@':'a','5':'s','$':'s','7':'t','!':'i','*':''};
+export function moderate(t,kids=false){
+ const x=norm(t).replace(/[013457@$]/g,c=>LETRA[c]),w=x.split(/[^a-z]+/).filter(Boolean),solta=(x.match(/(?:(?<![a-z])[a-z](?![a-z])[^a-z]*){3,}/g)||[]).map(s=>s.replace(/[^a-z]/g,''));
+ const l=[...w,...solta,...solta.flatMap(s=>[...s].map((_,i)=>s.slice(i)))].map(s=>s.replace(/(.)\1+/g,'$1'));
+ if(l.some(s=>FEIO.test(s)||kids&&FEIO_KIDS.test(s))||/vai (?:se|te) f[eo]/.test(x))fail('Use uma linguagem respeitosa.',422);
+ if(kids&&(/(?:\d[\s().-]*){8,}/.test(t)||/https?:|www\.|\.com\b|\S@\S+\./i.test(t)))fail('No modo kids, não mande telefone, e-mail nem link.',422);
 }
 export function config(c,old=PADRAO){
  c=c&&typeof c==='object'?c:{};const pick=(v,l,d)=>l.includes(v)?v:d,int=(v,a,b,d)=>Number.isInteger(v)?Math.min(b,Math.max(a,v)):d;
  const ids=TEMAS.map(t=>t.id),temas=Array.isArray(c.temas)?ids.filter(t=>c.temas.includes(t)):old.temas;
- return {modo:pick(c.modo,MODOS,old.modo),nivel:pick(c.nivel,NIVEIS,old.nivel),n:int(c.n,3,50,old.n),tempo:int(c.tempo,5,30,old.tempo),temas:temas.length===ids.length?[]:temas,erro:pick(c.erro,ERROS,old.erro),poderes:typeof c.poderes==='boolean'?c.poderes:old.poderes,ouro:typeof c.ouro==='boolean'?c.ouro:old.ouro};
+ const kids=typeof c.kids==='boolean'?c.kids:!!old.kids;if(kids)return {modo:pick(c.modo,MODOS,old.modo),nivel:'facil',n:int(c.n,3,50,old.n),tempo:int(c.tempo,15,30,Math.max(20,old.tempo)),temas:[],erro:'sem',poderes:false,ouro:typeof c.ouro==='boolean'?c.ouro:old.ouro,kids:true};
+ return {kids:false,modo:pick(c.modo,MODOS,old.modo),nivel:pick(c.nivel,NIVEIS,old.nivel),n:int(c.n,3,50,old.n),tempo:int(c.tempo,5,30,old.tempo),temas:temas.length===ids.length?[]:temas,erro:pick(c.erro,ERROS,old.erro),poderes:typeof c.poderes==='boolean'?c.poderes:old.poderes,ouro:typeof c.ouro==='boolean'?c.ouro:old.ouro};
 }
 // ---------- sorteio das perguntas ----------
 export function seeded(seed){let a=seed>>>0;return n=>{a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return Math.floor(((t^t>>>14)>>>0)/4294967296*n)}}
 let index=null;
 function byThemeLevel(){if(index)return index;index={};BANCO.forEach((q,i)=>{const t=index[q.t]??=[null,{},{},{}],f=t[q.n][q.g||'']??=[];f.push(i)});return index}
 export function draw(cfg,avoid=[],rnd=randomInt){
- const ix=byThemeLevel(),temas=cfg.temas.length?cfg.temas:TEMAS.map(t=>t.id),used=new Set(),fam={},out=[],cap=Math.max(1,Math.ceil(cfg.n/8));
+ const ix=byThemeLevel(),temas=cfg.kids?['kids']:cfg.temas.length?cfg.temas:TEMAS.map(t=>t.id),used=new Set(),fam={},out=[],cap=Math.max(1,Math.ceil(cfg.n/8));
  const old=new Set(avoid);let bag=[];
  const level=k=>cfg.nivel==='facil'?1:cfg.nivel==='medio'?2:cfg.nivel==='dificil'?3:cfg.nivel==='crescente'?1+Math.min(2,Math.floor(k*3/cfg.n)):[1,1,1,1,2,2,2,2,3,3][rnd(10)];
  const find=(t,n,strict)=>{
@@ -51,12 +57,12 @@ const PLAY=['ler','valendo','resposta'],humans=r=>r.players.filter(p=>!p.bot);
 const present=(p,now)=>p.bot||now-p.seen<OFFLINE,inGame=(r,p)=>p.from<=r.qi&&(r.cfg.modo!=='vidas'||p.vidas>0);
 const q=r=>BANCO[r.qs[r.qi].i],right=r=>r.qs[r.qi].o.indexOf('0');
 function openQuestion(r,at){
- const len=q(r).p.length;r.phase='ler';r.lerAt=at;r.openAt=at+Math.min(5200,Math.max(2300,1500+len*34));r.endsAt=r.openAt+r.cfg.tempo*1000;r.closeAt=null;r.nextAt=null;
+ const len=q(r).p.length;r.phase='ler';r.lerAt=at;r.openAt=at+(r.cfg.kids?Math.min(6500,Math.max(2800,1700+len*62)):Math.min(5200,Math.max(2300,1500+len*34)));r.endsAt=r.openAt+r.cfg.tempo*1000;r.closeAt=null;r.nextAt=null;
  for(const p of r.players){p.ans=p.use=p.hide=p.d=null;if(p.bot&&inGame(r,p))plan(r,p)}
 }
 function plan(r,p){
- const k=BOTS.indexOf(p.bot),n=q(r).n-1,hit=[[52,38,28],[74,60,44],[91,82,70]][k][n],roll=randomInt(100),c=right(r),lim=r.cfg.tempo*1000;
- const [a,b]=[[3600,8200],[2200,6200],[1200,4000]][k],ms=Math.min(lim-300,a+randomInt(b-a)+n*350);
+ const kid=r.cfg.kids,k=BOTS.indexOf(p.bot),n=q(r).n-1,hit=kid?[45,60,75][k]:[[52,38,28],[74,60,44],[91,82,70]][k][n],roll=randomInt(100),c=right(r),lim=r.cfg.tempo*1000;
+ const [a,b]=kid?[[7000,14000],[5000,11000],[3500,8000]][k]:[[3600,8200],[2200,6200],[1200,4000]][k],ms=Math.min(lim-300,a+randomInt(b-a)+n*350);
  if(roll>=hit&&randomInt(100)<35){p.plan=null;return} // às vezes o robô não arrisca
  p.plan={c:roll<hit?c:(c+1+randomInt(3))%4,ms};
 }
@@ -158,7 +164,7 @@ export function handle(b,rooms,{grace=250,lan=false,seed=null,solo=false}={},now
  }
  case 'react':{if(!Number.isInteger(b.e)||b.e<0||b.e>7)fail('Reação inválida.');if(p.re&&now-p.re.at<700)break;p.re={e:b.e,at:now};break}
  case 'chat':{
-  if(['ler','valendo'].includes(r.phase))fail('O chat volta entre as perguntas.',409);const t=clean(b.text,160);if(!t)fail('Digite uma mensagem.');moderate(t);
+  if(['ler','valendo'].includes(r.phase))fail('O chat volta entre as perguntas.',409);const t=clean(b.text,160);if(!t)fail('Digite uma mensagem.');moderate(t,r.cfg.kids);
   if(now-(p.said||0)<600)fail('Espere um instante para mandar outra mensagem.',429);p.said=now;say(r,p,t,now);break;
  }
  case 'config':boss();lobby();if(r.phase==='final')toLobby(r);r.cfg=config(b.cfg,r.cfg);break;
