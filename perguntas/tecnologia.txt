@@ -1,0 +1,56 @@
+1|Qual parte do computador usamos para digitar?|Teclado|Mouse|Monitor|Impressora
+1|Qual aparelho usamos para apontar e clicar na tela?|Mouse|Teclado|Caixa de som|Webcam
+1|Qual destes é um aplicativo de mensagens?|WhatsApp|Excel|Photoshop|Waze
+1|Qual destes é um aplicativo de mapas e trânsito?|Waze|Spotify|Netflix|TikTok
+1|Quem é o inventor brasileiro do 14-Bis?|Santos Dumont|Irmãos Wright|Bartolomeu de Gusmão|Landell de Moura
+1|O que usamos para tirar fotos?|Câmera|Alto-falante|Teclado|Antena
+1|Qual destes é um site de vídeos?|YouTube|Wikipédia|Gmail|Google Maps
+1|O que significa a sigla "PC"?|Computador pessoal|Programa de conta|Ponto central|Página comum
+1|Qual destes é um navegador de internet?|Chrome|Word|Photoshop|Android
+1|Qual sinal aparece em todo endereço de e-mail?|@|#|&|%
+1|Qual empresa criou o iPhone?|Apple|Samsung|Google|Nokia
+1|Qual símbolo é usado para marcar assuntos nas redes sociais?|#|@|*|=
+1|Qual destes guarda arquivos e cabe no bolso?|Pen drive|Monitor|Roteador|Scanner
+1|Qual rede sem fio usamos para conectar o celular à internet em casa?|Wi-Fi|USB|HDMI|GPS
+1|O que a letra "e" de e-mail quer dizer?|Eletrônico|Especial|Enviado|Expresso
+2|Quem inventou o telefone, segundo a patente de 1876?|Alexander Graham Bell|Thomas Edison|Nikola Tesla|Guglielmo Marconi
+2|A quem se atribui a lâmpada elétrica comercialmente viável?|Thomas Edison|Alexander Graham Bell|Guglielmo Marconi|Albert Einstein
+2|Quem fundou a Microsoft com Paul Allen?|Bill Gates|Steve Jobs|Mark Zuckerberg|Elon Musk
+2|Quem fundou a Apple com Steve Wozniak?|Steve Jobs|Bill Gates|Tim Cook|Larry Page
+2|Quem é um dos criadores do Facebook?|Mark Zuckerberg|Jack Dorsey|Bill Gates|Jeff Bezos
+2|Quem fundou a Amazon?|Jeff Bezos|Elon Musk|Larry Page|Steve Jobs
+2|Qual empresa criou o sistema de buscas mais usado do mundo?|Google|Yahoo|Microsoft|Apple
+2|O que significa a sigla GPS?|Sistema de Posicionamento Global|Guia de Pontos Seguros|Gerador de Posição Solar|Gestor de Pesquisa por Satélite
+2|O que faz a memória RAM?|Guarda dados temporários em uso|Guarda arquivos para sempre|Resfria o computador|Conecta à internet
+2|Qual destes é um sistema operacional?|Linux|Chrome|Excel|Instagram
+2|O que é um "backup"?|Cópia de segurança|Vírus|Tela de fundo|Senha forte
+2|O que é "phishing"?|Golpe para roubar dados|Jogo de pescaria|Tipo de tela|Programa de edição
+2|Quantos bits tem um byte?|8|4|16|10
+2|Qual unidade é maior?|Terabyte|Gigabyte|Megabyte|Kilobyte
+2|O que significa "www"?|World Wide Web|World Web Wire|Wide World Wifi|Web World Work
+2|Qual parte do computador é considerada o seu cérebro?|Processador|Monitor|Fonte|Gabinete
+2|Qual tecla de atalho copia no Windows?|Ctrl + C|Ctrl + V|Ctrl + X|Ctrl + Z
+2|Qual atalho desfaz a última ação no Windows?|Ctrl + Z|Ctrl + C|Ctrl + P|Ctrl + A
+2|Qual destes gera energia a partir da luz do Sol?|Painel fotovoltaico|Turbina eólica|Hidrelétrica|Bateria
+2|Qual empresa criou o PlayStation?|Sony|Nintendo|Microsoft|Sega
+2|Qual empresa criou o personagem Mario?|Nintendo|Sega|Sony|Atari
+2|Qual sistema de pagamento instantâneo foi lançado no Brasil em 2020?|Pix|TED|DOC|Boleto
+2|O Pix foi criado por qual instituição?|Banco Central|Caixa Econômica|Receita Federal|Banco do Brasil
+2|Qual máquina usa ondas para aquecer comida rapidamente?|Micro-ondas|Geladeira|Liquidificador|Batedeira
+3|Quem é considerado o pai da computação e quebrou códigos na Segunda Guerra?|Alan Turing|John von Neumann|Charles Babbage|Claude Shannon
+3|Quem é considerada a primeira programadora da história?|Ada Lovelace|Grace Hopper|Marie Curie|Hedy Lamarr
+3|Quem criou a World Wide Web?|Tim Berners-Lee|Vint Cerf|Bill Gates|Linus Torvalds
+3|Quem criou o núcleo do sistema Linux?|Linus Torvalds|Richard Stallman|Dennis Ritchie|Steve Wozniak
+3|Qual foi o primeiro satélite artificial?|Sputnik 1|Explorer 1|Vostok 1|Telstar|Foi lançado pela União Soviética em 1957.
+3|Como 5 é escrito em binário?|101|110|111|100
+3|Qual linguagem é usada para estruturar páginas da web?|HTML|SQL|C++|Pascal
+3|Qual linguagem é usada para consultar bancos de dados?|SQL|HTML|CSS|Swift
+3|Qual linguagem de programação tem nome ligado a um grupo de humor britânico?|Python|Java|Ruby|Perl
+3|Qual foi a rede que deu origem à internet?|ARPANET|Ethernet|Minitel|Intranet
+3|Quem aperfeiçoou a máquina a vapor no século XVIII?|James Watt|Thomas Edison|Robert Fulton|George Stephenson
+3|Quem inventou a pilha elétrica?|Alessandro Volta|Luigi Galvani|Michael Faraday|André Ampère
+3|Qual padre brasileiro foi pioneiro nas transmissões de voz sem fio?|Landell de Moura|Bartolomeu de Gusmão|José de Anchieta|Cícero Romão
+3|O que significa a sigla CPU?|Unidade Central de Processamento|Controle de Programas Único|Central de Potência Universal|Cabo de Processamento Unificado
+1|O que significa a sigla IA na tecnologia?|Inteligência Artificial|Internet Aberta|Interface Automática|Índice de Acesso
+3|Santos Dumont fez o voo do 14-Bis em qual cidade?|Paris|Rio de Janeiro|Londres|Nova York
+3|Em que ano o 14-Bis voou?|1906|1903|1912|1898

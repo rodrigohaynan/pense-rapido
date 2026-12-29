@@ -1,0 +1,65 @@
+1|Quantas letras tem o alfabeto português?|26|23|25|24|K, W e Y voltaram com o Acordo Ortográfico.
+1|Quantas vogais existem no alfabeto?|5|6|4|7
+1|Qual é o plural de "pão"?|Pães|Pãos|Pões|Pãoses
+1|Qual é o plural de "limão"?|Limões|Limãos|Limães|Limons
+1|Qual é o feminino de "ator"?|Atriz|Atora|Atoriza|Atoa
+1|Qual é o feminino de "boi"?|Vaca|Boia|Ovelha|Égua
+1|Qual é o feminino de "cavalo"?|Égua|Cavala|Mula|Potra
+1|Qual sinal usamos no fim de uma pergunta?|Ponto de interrogação|Ponto de exclamação|Vírgula|Reticências
+1|Qual destas palavras está escrita corretamente?|Exceção|Esceção|Excessão|Exeção
+1|Qual destas palavras está escrita corretamente?|Cachorro|Caxorro|Cachoro|Caxoro
+1|Complete o ditado: "Água mole em pedra dura…"|Tanto bate até que fura|Nunca mais seca|Vira areia pura|Não tem quem segura
+1|Complete o ditado: "Quem não tem cão…"|Caça com gato|Fica em casa|Não late|Corre atrás
+1|Complete o ditado: "Mais vale um pássaro na mão…"|Do que dois voando|Do que cem no ninho|Do que um na gaiola|Do que nenhum
+1|Complete o ditado: "De grão em grão…"|A galinha enche o papo|O milho acaba|O pinto cresce|Se faz o pão
+1|Complete o ditado: "Cavalo dado…"|Não se olha os dentes|Não se monta|Corre mais|Não se vende
+1|Complete o ditado: "Quem com ferro fere…"|Com ferro será ferido|Com fogo se queima|Não teme a dor|Não tem perdão
+1|Complete o ditado: "Em boca fechada…"|Não entra mosca|Não sai besteira|Ninguém manda|Tudo é silêncio
+1|Qual destas palavras é um verbo?|Correr|Casa|Bonito|Rapidamente
+1|Qual destas palavras é um adjetivo?|Bonito|Correr|Mesa|Ontem
+1|Quem sempre espera pelo pior é uma pessoa…|Pessimista|Realista|Egoísta|Artista
+2|Qual destas palavras está escrita corretamente?|Privilégio|Previlégio|Privilejo|Previlejo
+2|Qual destas palavras está escrita corretamente?|Beneficente|Beneficiente|Benefiscente|Benificente
+2|Qual destas palavras está escrita corretamente?|Mendigo|Mendingo|Mindigo|Mendigu
+2|Qual destas palavras está escrita corretamente?|Reivindicar|Reinvindicar|Revindicar|Reenvindicar
+2|Qual destas palavras está escrita corretamente?|Ansioso|Ancioso|Anssioso|Ançioso
+2|Qual destas palavras está escrita corretamente?|Paralisar|Paralizar|Parilisar|Paraliçar
+2|Qual destas palavras está escrita corretamente?|Pesquisar|Pesquizar|Pesqüisar|Pisquisar
+2|Qual destas palavras está escrita corretamente?|Empecilho|Impecilho|Empecílio|Impecílio
+2|Qual destas palavras está escrita corretamente?|Obsessão|Obcessão|Obsseção|Obseção
+2|Qual destas palavras está escrita corretamente?|Ascensão|Assenção|Ascenção|Acensão
+2|Qual frase está correta?|Faz dois anos que moro aqui|Fazem dois anos que moro aqui|Fazem dois ano que moro aqui|Faz dois ano que moro aqui
+2|Qual frase está correta?|Houve muitos problemas|Houveram muitos problemas|Ouve muitos problemas|Houverão muitos problema
+2|Qual frase está correta?|Para eu fazer|Para mim fazer|Pra mim fazer|Para me fazer
+2|Qual é o plural de "cidadão"?|Cidadãos|Cidadões|Cidadães|Cidadãoses
+2|Qual é o plural de "guarda-chuva"?|Guarda-chuvas|Guardas-chuva|Guardas-chuvas|Guarda-chuva
+2|Qual é o coletivo de lobos?|Alcateia|Matilha|Manada|Cardume
+2|Qual é o coletivo de peixes?|Cardume|Enxame|Bando|Manada
+2|Qual é o coletivo de abelhas?|Enxame|Cardume|Rebanho|Alcateia
+2|Qual é o coletivo de estrelas?|Constelação|Galera|Arquipélago|Esquadrilha
+2|Qual é o coletivo de ilhas?|Arquipélago|Constelação|Penínsulas|Cordilheira
+2|Qual é o coletivo de aviões?|Esquadrilha|Frota naval|Caravana|Cardume
+2|Qual é o feminino de "réu"?|Ré|Réua|Réa|Riã
+2|Qual é o feminino de "zangão"?|Abelha|Zangoa|Zangã|Vespa
+2|"Estou morrendo de fome" é exemplo de qual figura de linguagem?|Hipérbole|Metáfora|Eufemismo|Ironia
+2|"Miau", "toc-toc" e "tique-taque" são exemplos de…|Onomatopeia|Hipérbole|Antítese|Pleonasmo
+2|"Subir para cima" é exemplo de…|Pleonasmo|Eufemismo|Metáfora|Ironia
+2|Como se chama a palavra que se lê igual de trás para frente, como "arara"?|Palíndromo|Anagrama|Sinônimo|Acrônimo
+2|"Saudade" pertence a qual classe de palavras?|Substantivo|Verbo|Advérbio|Preposição
+3|Qual destas palavras é proparoxítona?|Lâmpada|Café|Mesa|Amor
+3|Qual destas palavras é oxítona?|Café|Lápis|Mesa|Pássaro
+3|Qual destas palavras é paroxítona?|Fácil|Avó|Médico|Sofá
+3|Qual destas palavras tem um hiato?|Saúde|Pauta|Queijo|Água
+3|Qual palavra tem um tritongo?|Paraguai|Saída|Coelho|Ameixa
+3|O que significa "efêmero"?|Que dura pouco|Que é eterno|Que é doente|Que é feminino
+3|O que significa "prolixo"?|Que fala ou escreve demais|Muito limpo|Que é lixo reciclado|Muito calado
+3|O que significa "altruísta"?|Quem pensa no bem dos outros|Quem gosta de altura|Quem só pensa em si|Quem fala alto
+3|O que significa "taciturno"?|Calado|Noturno|Apressado|Barulhento
+3|O que significa "ratificar"?|Confirmar|Corrigir|Rasurar|Negar|"Retificar", com E, é que significa corrigir.
+3|O que significa "iminente"?|Que está prestes a acontecer|Que é ilustre|Que é impossível|Que já passou
+3|O que significa "perspicaz"?|Que percebe as coisas com facilidade|Que sua muito|Que é teimoso|Que é preguiçoso
+3|Qual é o plural de "caráter"?|Caracteres|Caráteres|Carateres|Caráter
+3|Qual é o superlativo erudito de "pobre"?|Paupérrimo|Pobrérrimo|Pobrésimo|Paupíssimo
+3|O sujeito da frase "Choveu ontem" é…|Inexistente|Oculto|Simples|Composto
+3|"Ele partiu desta para melhor" é exemplo de…|Eufemismo|Hipérbole|Pleonasmo|Onomatopeia
+3|Quem estuda a origem das palavras estuda…|Etimologia|Entomologia|Etnologia|Ecologia

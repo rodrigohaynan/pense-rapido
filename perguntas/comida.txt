@@ -1,0 +1,55 @@
+1|De que fruta é feito o vinho?|Uva|Maçã|Ameixa|Cereja
+1|De qual grão é feita a pipoca?|Milho|Arroz|Trigo|Aveia
+1|O queijo é feito principalmente de…|Leite|Ovo|Trigo|Soja
+1|Qual destes alimentos cresce debaixo da terra?|Cenoura|Tomate|Abobrinha|Chuchu
+1|De qual planta vem o chocolate?|Cacau|Café|Cana|Coco
+1|Qual é o principal ingrediente do guacamole?|Abacate|Pepino|Ervilha|Kiwi
+1|Qual é o principal ingrediente do brigadeiro, com chocolate em pó?|Leite condensado|Creme de leite|Leite de coco|Iogurte
+1|A pizza é originária de qual país?|Itália|França|Estados Unidos|Grécia
+1|O sushi é típico de qual país?|Japão|China|Tailândia|Coreia
+1|O taco é típico de qual país?|México|Espanha|Argentina|Cuba
+1|De qual planta vem quase todo o açúcar do Brasil?|Cana|Mandioca|Milho|Uva
+1|O que as galinhas nos dão para fazer omelete?|Ovos|Leite|Mel|Manteiga
+1|Qual fruta é amarela, comprida e descascamos com a mão?|Banana|Abacaxi|Melão|Manga
+1|Com qual fruta se faz a caipirinha tradicional?|Limão|Laranja|Morango|Abacaxi
+1|De que é feita a farinha de tapioca?|Mandioca|Milho|Trigo|Arroz
+1|O pão de queijo é típico de qual estado?|Minas Gerais|Bahia|Paraná|Pará
+1|Qual destas é uma fruta cítrica?|Laranja|Banana|Mamão|Maçã
+1|Que bebida é feita com grãos torrados e tomada quente de manhã?|Café|Suco|Refrigerante|Água de coco
+2|De qual vegetal é feito o chucrute?|Repolho|Alface|Couve-flor|Pepino
+2|De que são feitos o tofu e o missô?|Soja|Arroz|Trigo|Leite
+2|Qual é o principal ingrediente do homus?|Grão-de-bico|Lentilha|Berinjela|Feijão
+2|O acarajé é feito com massa de…|Feijão-fradinho|Mandioca|Milho|Grão-de-bico
+2|Em qual óleo o acarajé é frito?|Azeite de dendê|Óleo de soja|Azeite de oliva|Óleo de coco
+2|A paella é típica de qual país?|Espanha|Portugal|Itália|México
+2|O croissant é símbolo de qual país?|França|Suíça|Alemanha|Bélgica
+2|O ceviche é um prato símbolo de qual país?|Peru|Argentina|Brasil|Venezuela
+2|O kimchi é típico de qual país?|Coreia|Japão|Vietnã|China
+2|O tacacá é típico de qual região do Brasil?|Norte|Sul|Sudeste|Centro-Oeste
+2|Qual fruta dá origem à uva-passa?|Uva|Ameixa|Figo|Tâmara
+2|Qual é a especiaria mais cara do mundo por peso?|Açafrão|Baunilha|Canela|Pimenta-do-reino
+2|Qual planta dá origem à tequila?|Agave|Cana|Milho|Cevada
+2|Qual cereal é a base da maioria das cervejas?|Cevada|Arroz|Aveia|Centeio
+2|O arroz de carreteiro leva tradicionalmente qual carne?|Charque|Frango|Bacalhau|Porco
+2|A sopa paraguaia, popular em MS, é na verdade um tipo de…|Bolo salgado de milho|Sopa de peixe|Caldo de feijão|Doce de leite
+2|A chipa é um pãozinho típico de qual país vizinho?|Paraguai|Uruguai|Chile|Peru
+2|O sobá, prato símbolo de Campo Grande, veio de qual povo?|Japoneses de Okinawa|Italianos|Alemães|Libaneses
+2|O pequi é uma fruta típica de qual bioma?|Cerrado|Pampa|Mata Atlântica|Caatinga
+2|Qual queijo vai na pizza marguerita clássica?|Muçarela|Gorgonzola|Provolone|Cheddar
+2|Qual legume é a base do quibebe?|Abóbora|Batata|Cenoura|Chuchu
+2|Que tipo de alimento é o shimeji?|Cogumelo|Alga|Peixe|Macarrão
+2|A baunilha vem de qual tipo de planta?|Orquídea|Rosa|Palmeira|Cacto
+3|Qual ingrediente dá a cor verde ao molho pesto genovês?|Manjericão|Salsa|Espinafre|Hortelã
+3|O que significa "al dente" no preparo de massas?|Firme ao morder|Bem mole|Com molho|Sem sal
+3|O gorgonzola é um queijo de qual país?|Itália|França|Suíça|Holanda
+3|O roquefort é um queijo de qual país?|França|Itália|Espanha|Suíça
+3|O queijo gouda vem de qual país?|Holanda|Suíça|Alemanha|Dinamarca
+3|Qual parte do cravo-da-índia usamos na cozinha?|Botão da flor|Raiz|Folha|Semente
+3|A canela vem de qual parte da planta?|Casca|Raiz|Flor|Semente
+3|O gengibre é, botanicamente, um(a)…|Rizoma|Fruto|Semente|Flor
+3|Qual destes é, para a botânica, um fruto?|Tomate|Cenoura|Alface|Batata
+3|O sashimi é servido…|Cru, sem arroz|Frito|Enrolado em massa|Cozido com arroz
+3|Qual é a base do molho bechamel?|Leite, manteiga e farinha|Ovo e óleo|Tomate e cebola|Creme e queijo azul
+3|O mel é feito a partir de quê?|Néctar das flores|Folhas|Cera|Seiva da raiz
+3|Qual escala mede a ardência das pimentas?|Scoville|Richter|Mohs|Beaufort
+3|O borscht, sopa do Leste Europeu, tem cor forte por causa da…|Beterraba|Cenoura|Páprica|Uva

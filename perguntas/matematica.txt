@@ -1,0 +1,63 @@
+1|Quantos lados tem um triângulo?|3|4|5|6
+1|Quantos lados tem um quadrado?|4|3|5|6
+1|Quantas horas tem um dia?|24|12|48|20
+1|Quantos minutos tem uma hora?|60|100|30|90
+1|Quantos dias tem um ano bissexto?|366|365|364|367
+1|Quantos anos tem uma década?|10|100|5|20
+1|Quantos anos tem um século?|100|10|1000|50
+1|Quantas unidades tem uma dúzia?|12|10|6|24
+1|Quantos centavos tem um real?|100|10|50|1000
+1|Quantos meses têm 31 dias?|7|6|5|8
+1|Qual é a metade de 50?|25|20|30|15
+1|Qual é o dobro de 35?|70|60|65|75
+1|Qual forma tem uma bola?|Esfera|Cubo|Cone|Cilindro
+1|Qual número vem depois de 999?|1000|9910|1001|990
+1|Quantos gramas tem um quilo?|1000|100|500|10000
+1|Quantos centímetros tem um metro?|100|10|1000|50
+1|Quantas semanas completas tem um ano, aproximadamente?|52|48|50|60
+1|Se hoje é segunda, que dia será daqui a 3 dias?|Quinta|Quarta|Sexta|Terça
+1|Quantos lados tem um dado comum de jogo?|6|4|8|12
+2|Quantos lados tem um hexágono?|6|5|7|8
+2|Quantos lados tem um octógono?|8|6|7|10
+2|Quantos lados tem um pentágono?|5|6|4|7
+2|Quanto é a soma dos ângulos internos de um triângulo?|180°|360°|90°|270°
+2|Quantos graus tem um ângulo reto?|90°|45°|180°|60°
+2|Qual é a raiz quadrada de 144?|12|14|11|13
+2|Qual é a raiz quadrada de 81?|9|8|7|11
+2|Qual destes é um número primo?|17|21|15|27
+2|Qual é o único número primo par?|2|4|1|6
+2|Um triângulo com três lados iguais é chamado de…|Equilátero|Isósceles|Escaleno|Retângulo
+2|Um triângulo com três lados diferentes é chamado de…|Escaleno|Isósceles|Equilátero|Obtuso
+2|Qual é o próximo da sequência 2, 4, 8, 16…?|32|24|20|30
+2|Qual é o próximo da sequência 1, 1, 2, 3, 5, 8…?|13|11|12|10
+2|Qual é o próximo da sequência 1, 4, 9, 16…?|25|20|24|36
+2|Um pai tem 5 filhas, e cada filha tem 1 irmão. Quantos filhos ele tem ao todo?|6|10|5|7
+2|O que pesa mais: 1 kg de ferro ou 1 kg de algodão?|Pesam igual|O ferro|O algodão|Depende do dia
+2|Quantos zeros tem um milhão?|6|5|7|9
+2|Uma camisa de R$ 80 com 25% de desconto custa…|R$ 60|R$ 55|R$ 65|R$ 50
+2|Se 3 gatos pegam 3 ratos em 3 minutos, em quanto tempo 100 gatos pegam 100 ratos?|Nos mesmos 3 minutos|100 minutos|33 minutos|1 minuto
+2|Quantos segundos tem uma hora?|3600|360|6000|1200
+2|Quantos litros tem um metro cúbico?|1000|100|10|10000
+2|O triplo de um número é 27. Qual é o número?|9|7|8|6
+2|Em uma corrida, você ultrapassa quem está em 2º. Em que lugar fica?|Segundo|Primeiro|Terceiro|Quarto
+2|Quantos meses têm 28 dias?|Todos|Só 1|Nenhum|Seis|Todo mês tem pelo menos 28 dias.
+3|Quanto é 7 fatorial dividido por 6 fatorial?|7|42|1|13
+3|Quanto é 5 fatorial?|120|60|25|100
+3|Qual é o valor aproximado de pi?|3,1416|3,1614|2,7183|1,6180
+3|Quem dá nome ao teorema sobre catetos e hipotenusa?|Pitágoras|Tales|Euclides|Arquimedes
+3|Se os catetos medem 3 e 4, quanto mede a hipotenusa?|5|6|7|12
+3|Quantas faces tem um dodecaedro?|12|10|20|8
+3|Quantas arestas tem um cubo?|12|8|6|10
+3|Quantos vértices tem um cubo?|8|6|12|10
+3|Quanto é 2 elevado a 10?|1024|512|1000|2048
+3|Quanto vale x em 2x + 6 = 20?|7|6|8|13
+3|Qual é a soma dos números de 1 a 100?|5050|5000|1000|10100
+3|Qual é o próximo número primo depois de 23?|29|25|27|31
+3|Um taco e uma bola custam R$ 11. O taco custa R$ 10 a mais. Quanto custa a bola?|R$ 0,50|R$ 1,00|R$ 1,50|R$ 0,10|Bola R$ 0,50 e taco R$ 10,50.
+3|Quantas diagonais tem um pentágono?|5|10|6|4
+3|Qual número romano representa 500?|D|C|M|L
+3|Quantas partidas há em um mata-mata simples com 16 times?|15|16|8|14|Cada jogo elimina um time, e 15 precisam sair.
+3|Qual destes números é divisível por 9?|738|524|841|625
+3|Se um relógio marca 3h, qual é o menor ângulo entre os ponteiros?|90°|60°|120°|75°
+3|A média entre 6, 8 e 10 é…|8|7|9|24
+3|Qual polígono regular tem a soma dos ângulos internos igual a 720°?|Hexágono|Pentágono|Octógono|Heptágono

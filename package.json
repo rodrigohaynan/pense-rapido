@@ -1,0 +1,15 @@
+{
+  "name": "pense-rapido",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Pense Rápido! Quiz de conhecimentos gerais em que o primeiro a acertar leva, online e offline",
+  "scripts": {
+    "perguntas": "node perguntas/gerar.mjs",
+    "start": "node build.mjs && node server.mjs",
+    "test": "node --test test/sala.test.mjs",
+    "build": "node perguntas/gerar.mjs && node build.mjs && npm test"
+  },
+  "engines": { "node": ">=20" },
+  "dependencies": { "@netlify/blobs": "11.1.7" }
+}

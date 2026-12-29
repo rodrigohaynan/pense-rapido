@@ -1,0 +1,59 @@
+1|Qual órgão bombeia o sangue pelo corpo?|Coração|Pulmão|Fígado|Rim
+1|Com qual órgão nós pensamos?|Cérebro|Coração|Estômago|Pulmão
+1|Quantos sentidos clássicos o ser humano tem?|5|4|6|7
+1|Quantos dedos temos nas duas mãos juntas?|10|8|12|20
+1|Qual órgão usamos para respirar?|Pulmões|Rins|Fígado|Baço
+1|Qual parte do corpo usamos para sentir cheiros?|Nariz|Língua|Orelha|Pele
+1|Qual é o líquido vermelho que circula nas veias?|Sangue|Suor|Saliva|Linfa
+1|O que protege o cérebro?|Crânio|Costelas|Coluna|Bacia
+1|Os dentes que caem na infância são chamados de dentes de…|Leite|Mel|Açúcar|Marfim
+1|O que devemos fazer antes de comer para evitar doenças?|Lavar as mãos|Dormir|Correr|Tomar banho de sol
+1|Qual vitamina o corpo produz com a ajuda do Sol?|Vitamina D|Vitamina C|Vitamina A|Vitamina K
+1|Qual parte do olho dá a cor dele?|Íris|Pupila|Retina|Cílio
+1|A laranja é conhecida por ter muita vitamina…|C|D|K|B12
+1|Qual profissional cuida dos dentes?|Dentista|Oftalmologista|Ortopedista|Pediatra
+1|Qual profissional cuida dos olhos?|Oftalmologista|Dentista|Cardiologista|Dermatologista
+1|Qual parte do corpo dobra no meio da perna?|Joelho|Cotovelo|Tornozelo|Punho
+1|O que usamos para ouvir?|Orelhas|Olhos|Nariz|Língua
+1|Quantos dentes tem um adulto com a dentição completa?|32|28|20|36
+1|Qual é o número do SAMU no Brasil?|192|190|193|199
+1|Qual é o número do Corpo de Bombeiros no Brasil?|193|190|192|181
+2|Quantos ossos tem o corpo humano adulto?|206|300|150|256|Os bebês nascem com cerca de 270, e vários se unem.
+2|Qual é o maior órgão do corpo humano?|Pele|Fígado|Intestino|Pulmão
+2|Qual é o maior osso do corpo humano?|Fêmur|Tíbia|Úmero|Coluna
+2|Onde fica o menor osso do corpo humano?|Orelha|Nariz|Mão|Pé|É o estribo, com cerca de 3 milímetros.
+2|Qual órgão filtra o sangue e produz a urina?|Rim|Fígado|Baço|Pâncreas
+2|Qual órgão produz a insulina?|Pâncreas|Fígado|Rim|Estômago
+2|Qual órgão produz a bile?|Fígado|Pâncreas|Estômago|Baço
+2|Quais células do sangue transportam oxigênio?|Glóbulos vermelhos|Glóbulos brancos|Plaquetas|Neurônios
+2|Quais células do sangue defendem o corpo?|Glóbulos brancos|Glóbulos vermelhos|Plaquetas|Neurônios
+2|Qual tipo sanguíneo é doador universal de hemácias?|O negativo|AB positivo|A positivo|B negativo
+2|Qual tipo sanguíneo é receptor universal de hemácias?|AB positivo|O negativo|A negativo|B positivo
+2|A falta de ferro no corpo pode causar…|Anemia|Escorbuto|Raquitismo|Miopia
+2|A falta de vitamina C causa qual doença?|Escorbuto|Anemia|Raquitismo|Beribéri
+2|Quem tem miopia vê mal o quê?|O que está longe|O que está perto|Só as cores|Só no claro
+2|Quantas câmaras tem o coração humano?|4|2|3|6
+2|Qual mosquito transmite a dengue?|Aedes aegypti|Anopheles|Culex|Barbeiro
+2|Qual inseto transmite a doença de Chagas?|Barbeiro|Aedes aegypti|Pulga|Mosca-varejeira
+2|O osso patela fica em qual parte do corpo?|Joelho|Cotovelo|Ombro|Pé
+2|Qual é o nome do osso que vai do ombro ao cotovelo?|Úmero|Rádio|Ulna|Fêmur
+2|O que o dermatologista trata?|Pele|Coração|Ossos|Pulmões
+2|O que o cardiologista trata?|Coração|Pele|Ouvidos|Rins
+2|Qual líquido lubrifica os olhos?|Lágrima|Saliva|Suor|Linfa
+2|Qual mineral do leite é importante para os ossos?|Cálcio|Ferro|Zinco|Iodo
+3|Qual é o músculo mais forte da mastigação?|Masseter|Bíceps|Deltoide|Trapézio
+3|Qual é o maior músculo do corpo humano?|Glúteo máximo|Bíceps|Quadríceps|Trapézio
+3|Quantas vértebras formam a coluna cervical?|7|5|12|9
+3|Quantos pares de costelas tem o corpo humano?|12|10|14|8
+3|Qual é a principal artéria do corpo?|Aorta|Carótida|Femoral|Jugular
+3|Qual vaso leva sangue do coração para os pulmões?|Artéria pulmonar|Aorta|Veia cava|Veia pulmonar
+3|Onde são produzidas as células do sangue no adulto?|Medula óssea|Coração|Fígado|Rim
+3|Quantos cromossomos há em uma célula humana comum?|46|23|48|44
+3|Qual glândula, no pescoço, regula o metabolismo?|Tireoide|Hipófise|Adrenal|Timo
+3|Qual parte do cérebro cuida do equilíbrio e da coordenação?|Cerebelo|Hipotálamo|Bulbo|Lobo frontal
+3|A melatonina ajuda a regular o quê?|Sono|Fome|Audição|Digestão
+3|Qual proteína dá a cor vermelha ao sangue?|Hemoglobina|Queratina|Colágeno|Melanina
+3|Qual proteína forma os cabelos e as unhas?|Queratina|Hemoglobina|Elastina|Insulina
+3|Qual cientista criou a primeira vacina, contra a varíola?|Edward Jenner|Louis Pasteur|Alexander Fleming|Oswaldo Cruz
+3|Qual sanitarista combateu a febre amarela no Rio no início do século XX?|Oswaldo Cruz|Carlos Chagas|Vital Brazil|Adolfo Lutz
+3|Quem criou o soro específico contra picada de cobras no Brasil?|Vital Brazil|Oswaldo Cruz|Carlos Chagas|Emílio Ribas

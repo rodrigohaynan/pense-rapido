@@ -1,0 +1,59 @@
+# nível|pergunta|certa|errada|errada|errada|curiosidade (opcional)
+1|Qual é o maior oceano do planeta?|Pacífico|Atlântico|Índico|Ártico|O Pacífico é maior que todos os continentes somados.
+1|Qual é o maior país do mundo em território?|Rússia|Canadá|China|Brasil
+1|Em que continente fica o Egito?|África|Ásia|Europa|Oceania
+1|Qual linha imaginária divide a Terra em Norte e Sul?|Equador|Greenwich|Trópico de Câncer|Círculo Polar|A Linha do Equador passa pelo Brasil, em Macapá.
+1|Em qual país fica a Torre Eiffel?|França|Itália|Alemanha|Bélgica
+1|Qual país tem o formato parecido com uma bota?|Itália|Grécia|Portugal|Chile
+1|O sol nasce em qual direção?|Leste|Oeste|Norte|Sul
+1|Em qual país ficam as pirâmides de Gizé?|Egito|México|Peru|Grécia
+1|Qual é o menor continente do mundo?|Oceania|Europa|Antártida|América do Sul
+1|Qual destes países faz fronteira com o Brasil?|Paraguai|Chile|Equador|México|Na América do Sul, só Chile e Equador não fazem fronteira com o Brasil.
+1|Em qual cidade fica a Estátua da Liberdade?|Nova York|Los Angeles|Chicago|Miami
+1|Qual é a montanha mais alta do mundo acima do nível do mar?|Monte Everest|K2|Aconcágua|Mont Blanc
+1|Em qual país fica a cidade de Tóquio?|Japão|China|Coreia do Sul|Tailândia
+1|Qual continente é quase todo coberto de gelo?|Antártida|Europa|Ásia|América do Norte
+1|Uma porção de terra cercada de água por todos os lados é uma…|Ilha|Península|Baía|Lagoa
+1|Em qual país nasceu o samba?|Brasil|Cuba|Argentina|Portugal
+1|Qual é o maior deserto quente do mundo?|Saara|Atacama|Gobi|Kalahari
+1|Em qual país fica a Grande Muralha, com milhares de quilômetros?|China|Japão|Mongólia|Índia
+1|Qual é o idioma mais falado na Argentina?|Espanhol|Português|Inglês|Italiano
+1|Qual cidade italiana é famosa pelos canais e gôndolas?|Veneza|Roma|Milão|Nápoles
+2|Qual é o menor país do mundo?|Vaticano|Mônaco|San Marino|Malta|O Vaticano fica dentro da cidade de Roma.
+2|Qual é a montanha mais alta da América do Sul?|Aconcágua|Pico da Neblina|Chimborazo|Huascarán
+2|Em qual país fica o deserto do Atacama?|Chile|Peru|Bolívia|Argentina
+2|Qual rio passa por Londres?|Tâmisa|Sena|Danúbio|Reno
+2|Qual rio passa por Paris?|Sena|Tâmisa|Reno|Tibre
+2|Machu Picchu fica em qual país?|Peru|Bolívia|Equador|Colômbia
+2|Qual canal liga os oceanos Atlântico e Pacífico?|Canal do Panamá|Canal de Suez|Canal da Mancha|Canal de Corinto
+2|O Canal de Suez liga o Mar Mediterrâneo a qual outro mar?|Mar Vermelho|Mar Negro|Mar Cáspio|Mar Báltico
+2|Qual destes países fica em dois continentes?|Turquia|Grécia|Irã|Itália|Istambul tem uma parte na Europa e outra na Ásia.
+2|Qual é a maior ilha do mundo?|Groenlândia|Madagascar|Nova Guiné|Bornéu
+2|A Groenlândia pertence a qual reino?|Dinamarca|Noruega|Suécia|Reino Unido
+2|Qual cordilheira atravessa a América do Sul de norte a sul?|Andes|Alpes|Himalaia|Rochosas
+2|Em qual país fica o Taj Mahal?|Índia|Paquistão|Bangladesh|Nepal
+2|Qual destes países NÃO tem saída para o mar?|Paraguai|Uruguai|Peru|Venezuela
+2|Qual é o ponto mais fundo conhecido dos oceanos?|Fossa das Marianas|Fossa de Porto Rico|Mar Morto|Golfo do México
+2|O Monte Fuji fica em qual país?|Japão|China|Nepal|Filipinas
+2|Em qual país fica a cidade de Marrakech?|Marrocos|Egito|Tunísia|Argélia
+2|Quantos fusos horários oficiais o Brasil tem?|4|3|2|5
+2|Qual é o idioma oficial do Egito?|Árabe|Francês|Persa|Hebraico
+2|Qual destes países fala português como língua oficial?|Moçambique|Senegal|Quênia|Marrocos
+2|As Cataratas do Niágara ficam entre Estados Unidos e…|Canadá|México|Cuba|Groenlândia
+2|Qual lago fica entre Peru e Bolívia, a mais de 3.800 m de altitude?|Titicaca|Maracaibo|Poopó|Nicarágua
+2|Qual país é conhecido como Terra do Sol Nascente?|Japão|China|Vietnã|Coreia do Sul
+2|Em qual oceano fica a ilha de Madagascar?|Índico|Atlântico|Pacífico|Ártico
+3|Qual destes países é cortado pela Linha do Equador?|Quênia|Egito|Índia|Paraguai
+3|Qual é o lago mais profundo do mundo?|Baikal|Tanganica|Superior|Vitória|O Baikal, na Rússia, passa de 1.600 metros de profundidade.
+3|Qual país africano é totalmente cercado pela África do Sul?|Lesoto|Essuatíni|Botsuana|Zimbábue
+3|Qual estreito separa a Europa da África?|Gibraltar|Bósforo|Bering|Ormuz
+3|Qual estreito separa a Ásia da América do Norte?|Bering|Magalhães|Malaca|Gibraltar
+3|O Monte Kilimanjaro fica em qual país?|Tanzânia|Quênia|Uganda|Etiópia
+3|Qual rio atravessa mais países na Europa?|Danúbio|Reno|Volga|Ródano|O Danúbio passa por dez países.
+3|Qual é o país com mais ilhas do mundo?|Suécia|Indonésia|Filipinas|Japão|A Suécia tem mais de 200 mil ilhas, a maioria desabitada.
+3|A região da Patagônia fica em quais países?|Argentina e Chile|Peru e Chile|Bolívia e Peru|Uruguai e Argentina
+3|Qual é o ponto mais baixo da superfície terrestre em terra firme?|Margens do Mar Morto|Vale da Morte|Depressão de Turfan|Lago Assal
+3|Como se chamava Istambul no Império Bizantino?|Constantinopla|Alexandria|Antioquia|Cartago
+3|A Ilha de Páscoa pertence a qual país?|Chile|Peru|França|Equador
+3|As ilhas Galápagos pertencem a qual país?|Equador|Chile|Peru|Colômbia
+3|Qual destes países tem duas capitais, La Paz e Sucre?|Bolívia|Peru|Equador|Colômbia

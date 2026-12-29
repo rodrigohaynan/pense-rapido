@@ -1,0 +1,61 @@
+1|Quem pintou a "Mona Lisa"?|Leonardo da Vinci|Michelangelo|Van Gogh|Picasso
+1|Em qual museu está a "Mona Lisa"?|Louvre|Prado|MASP|Museu Britânico
+1|Misturando azul e amarelo, qual cor aparece?|Verde|Roxo|Laranja|Marrom
+1|Misturando vermelho e amarelo, qual cor aparece?|Laranja|Verde|Roxo|Rosa
+1|Misturando azul e vermelho, qual cor aparece?|Roxo|Verde|Laranja|Marrom
+1|Quem escreveu "O Pequeno Príncipe"?|Antoine de Saint-Exupéry|Júlio Verne|Victor Hugo|Lewis Carroll
+1|Quem escreveu "O Menino Maluquinho"?|Ziraldo|Monteiro Lobato|Ruth Rocha|Ana Maria Machado
+1|Na história, quem perdeu o sapatinho de cristal?|Cinderela|Branca de Neve|Rapunzel|Bela
+1|Quantos anões ajudaram a Branca de Neve?|7|6|8|5
+1|Quem soprou as casas dos Três Porquinhos?|Lobo Mau|Raposa|Bruxa|Caçador
+1|Qual personagem dos contos tem cabelos muito longos em uma torre?|Rapunzel|Aurora|Cinderela|Ariel
+1|Qual boneca de pano falante vive no Sítio do Picapau Amarelo?|Emília|Narizinho|Cuca|Anastácia
+1|A arte japonesa de dobrar papel chama-se…|Origami|Ikebana|Mangá|Haicai
+1|Que artista esculpe estátuas?|Escultor|Pintor|Ator|Músico
+1|O que o poeta escreve?|Poemas|Receitas|Partituras|Mapas
+1|Quem levava doces para a vovó na floresta?|Chapeuzinho Vermelho|Cachinhos Dourados|Bela|Maria
+2|Quem pintou "A Noite Estrelada"?|Van Gogh|Monet|Picasso|Dalí
+2|Quem pintou "Guernica"?|Pablo Picasso|Salvador Dalí|Joan Miró|Goya
+2|Quem pintou o "Abaporu"?|Tarsila do Amaral|Anita Malfatti|Di Cavalcanti|Portinari
+2|Quem esculpiu o "Davi", de mármore, em Florença?|Michelangelo|Donatello|Rodin|Bernini
+2|Quem pintou o teto da Capela Sistina?|Michelangelo|Rafael|Leonardo da Vinci|Botticelli
+2|Quem escreveu "Dom Casmurro"?|Machado de Assis|José de Alencar|Aluísio Azevedo|Eça de Queirós
+2|Quem é a personagem de "olhos de ressaca" em "Dom Casmurro"?|Capitu|Iracema|Helena|Aurélia
+2|Quem escreveu "Romeu e Julieta"?|William Shakespeare|Miguel de Cervantes|Dante Alighieri|Charles Dickens
+2|Quem escreveu "Dom Quixote"?|Miguel de Cervantes|William Shakespeare|Camões|García Lorca
+2|Quem escreveu "Os Lusíadas"?|Luís de Camões|Fernando Pessoa|Eça de Queirós|José Saramago
+2|Quem escreveu "Capitães da Areia"?|Jorge Amado|Graciliano Ramos|Rachel de Queiroz|José Lins do Rego
+2|Quem escreveu "Vidas Secas"?|Graciliano Ramos|Jorge Amado|Guimarães Rosa|Euclides da Cunha
+2|Qual é o nome da cachorra de "Vidas Secas"?|Baleia|Pipoca|Piaba|Estrela
+2|Quem escreveu "A Hora da Estrela"?|Clarice Lispector|Cecília Meireles|Lygia Fagundes Telles|Rachel de Queiroz
+2|Quem escreveu "Iracema"?|José de Alencar|Machado de Assis|Gonçalves Dias|Castro Alves
+2|Quem escreveu "O Cortiço"?|Aluísio Azevedo|Machado de Assis|Raul Pompeia|Lima Barreto
+2|Quem criou o detetive Sherlock Holmes?|Arthur Conan Doyle|Agatha Christie|Edgar Allan Poe|Georges Simenon
+2|Quem criou o detetive Hercule Poirot?|Agatha Christie|Arthur Conan Doyle|Dan Brown|Stephen King
+2|Quem escreveu "Alice no País das Maravilhas"?|Lewis Carroll|J. M. Barrie|C. S. Lewis|Roald Dahl
+2|Quem escreveu a série "Harry Potter"?|J. K. Rowling|J. R. R. Tolkien|C. S. Lewis|Rick Riordan
+2|Quem escreveu "O Senhor dos Anéis"?|J. R. R. Tolkien|C. S. Lewis|George R. R. Martin|J. K. Rowling
+2|O pintor dos relógios derretidos é…|Salvador Dalí|René Magritte|Picasso|Miró
+2|Aleijadinho ficou famoso por suas…|Esculturas|Óperas|Fotografias|Peças de teatro
+2|Em qual ano aconteceu a Semana de Arte Moderna em São Paulo?|1922|1930|1912|1945
+2|Frida Kahlo nasceu em qual país?|México|Espanha|Cuba|Argentina
+2|Qual poeta nascido em Cuiabá ficou famoso pelos versos sobre o Pantanal?|Manoel de Barros|Manuel Bandeira|Mario Quintana|João Cabral
+3|Quem escreveu "Grande Sertão: Veredas"?|Guimarães Rosa|Euclides da Cunha|Graciliano Ramos|Ariano Suassuna
+3|Quem escreveu "Os Sertões"?|Euclides da Cunha|Guimarães Rosa|Rachel de Queiroz|José de Alencar
+3|Quem escreveu "Morte e Vida Severina"?|João Cabral de Melo Neto|Ferreira Gullar|Manuel Bandeira|Ariano Suassuna
+3|Quem escreveu "Memórias Póstumas de Brás Cubas"?|Machado de Assis|José de Alencar|Lima Barreto|Aluísio Azevedo
+3|Quem escreveu "Triste Fim de Policarpo Quaresma"?|Lima Barreto|Machado de Assis|Monteiro Lobato|Raul Pompeia
+3|Quem escreveu "Cem Anos de Solidão"?|Gabriel García Márquez|Mario Vargas Llosa|Jorge Luis Borges|Pablo Neruda
+3|Quem escreveu "A Metamorfose"?|Franz Kafka|Albert Camus|Thomas Mann|Hermann Hesse
+3|Quem escreveu "Crime e Castigo"?|Dostoiévski|Tolstói|Tchekhov|Gorki
+3|Quem escreveu "Guerra e Paz"?|Tolstói|Dostoiévski|Pushkin|Tchekhov
+3|Quem escreveu "A Divina Comédia"?|Dante Alighieri|Petrarca|Boccaccio|Virgílio
+3|A quem são atribuídas a "Ilíada" e a "Odisseia"?|Homero|Sófocles|Platão|Virgílio
+3|Quem escreveu "1984" e "A Revolução dos Bichos"?|George Orwell|Aldous Huxley|Ray Bradbury|H. G. Wells
+3|Quem pintou "O Grito"?|Edvard Munch|Gustav Klimt|Paul Klee|Kandinsky
+3|Quem pintou "O Beijo", cheio de dourado?|Gustav Klimt|Edvard Munch|Monet|Renoir
+3|Quem pintou "Moça com Brinco de Pérola"?|Vermeer|Rembrandt|Rubens|Van Eyck
+3|Monet é ligado a qual movimento artístico?|Impressionismo|Cubismo|Surrealismo|Barroco
+3|Quem pintou "Os Retirantes" e "Café"?|Candido Portinari|Di Cavalcanti|Tarsila do Amaral|Lasar Segall
+3|Qual escritor português ganhou o Nobel de Literatura?|José Saramago|Fernando Pessoa|Eça de Queirós|Mia Couto
+3|Alberto Caeiro, Ricardo Reis e Álvaro de Campos são heterônimos de…|Fernando Pessoa|Camões|Saramago|Bocage

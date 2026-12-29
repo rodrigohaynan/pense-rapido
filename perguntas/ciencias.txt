@@ -1,0 +1,62 @@
+1|Qual é o planeta mais próximo do Sol?|Mercúrio|Vênus|Terra|Marte
+1|Qual é o maior planeta do Sistema Solar?|Júpiter|Saturno|Netuno|Terra
+1|Qual planeta é famoso pelos anéis?|Saturno|Marte|Vênus|Mercúrio
+1|Qual planeta é conhecido como Planeta Vermelho?|Marte|Vênus|Júpiter|Mercúrio
+1|Quantos planetas há no Sistema Solar?|8|9|7|10|Plutão é planeta-anão desde 2006.
+1|O Sol é um(a)…|Estrela|Planeta|Satélite|Cometa
+1|Qual é o satélite natural da Terra?|Lua|Sol|Titã|Fobos
+1|Em que temperatura a água ferve ao nível do mar?|100 °C|90 °C|120 °C|80 °C
+1|Em que temperatura a água congela ao nível do mar?|0 °C|10 °C|-10 °C|4 °C
+1|A água em forma de vapor está em qual estado?|Gasoso|Sólido|Líquido|Plasma
+1|Que gás as plantas absorvem para fazer fotossíntese?|Gás carbônico|Oxigênio|Hélio|Hidrogênio
+1|Que força nos mantém presos ao chão?|Gravidade|Magnetismo|Atrito|Inércia
+1|Qual instrumento serve para observar os astros?|Telescópio|Microscópio|Estetoscópio|Periscópio
+1|Qual instrumento mede a temperatura?|Termômetro|Barômetro|Cronômetro|Velocímetro
+1|Quanto tempo a Terra leva para dar uma volta em torno do Sol?|Cerca de 365 dias|Cerca de 30 dias|24 horas|Cerca de 500 dias
+1|O arco-íris aparece quando a luz do Sol passa por…|Gotas de água|Poeira|Fumaça|Folhas
+1|De que é formada a água?|Hidrogênio e oxigênio|Carbono e oxigênio|Hidrogênio e hélio|Nitrogênio e oxigênio
+1|Qual gás presente nos balões os faz flutuar?|Hélio|Oxigênio|Gás carbônico|Nitrogênio
+1|O ímã atrai qual destes materiais?|Ferro|Madeira|Plástico|Vidro
+1|Qual astro ilumina e aquece a Terra?|Sol|Lua|Marte|Sirius
+2|Qual é o gás mais abundante na atmosfera da Terra?|Nitrogênio|Oxigênio|Gás carbônico|Argônio|O nitrogênio forma cerca de 78% do ar.
+2|Qual é o planeta mais quente do Sistema Solar?|Vênus|Mercúrio|Marte|Júpiter|A atmosfera densa de Vênus prende o calor.
+2|Quem formulou a Teoria da Relatividade?|Albert Einstein|Isaac Newton|Galileu Galilei|Stephen Hawking
+2|Quem formulou a lei da gravitação universal?|Isaac Newton|Albert Einstein|Nikola Tesla|Copérnico
+2|Quem propôs a teoria da evolução por seleção natural?|Charles Darwin|Gregor Mendel|Louis Pasteur|Lamarck
+2|Quem descobriu a penicilina?|Alexander Fleming|Louis Pasteur|Marie Curie|Robert Koch
+2|Que cientista ganhou o Nobel em duas áreas, Física e Química?|Marie Curie|Albert Einstein|Niels Bohr|Rosalind Franklin
+2|Qual é a unidade de medida da força?|Newton|Joule|Watt|Pascal
+2|Qual é a unidade de medida da corrente elétrica?|Ampere|Volt|Ohm|Watt
+2|Qual é a unidade de medida da potência?|Watt|Volt|Newton|Hertz
+2|A passagem do estado sólido para o líquido chama-se…|Fusão|Evaporação|Condensação|Solidificação
+2|A passagem direta do sólido para o gasoso chama-se…|Sublimação|Fusão|Vaporização|Condensação
+2|Qual é o metal líquido em temperatura ambiente?|Mercúrio|Chumbo|Alumínio|Prata
+2|Qual é a substância natural mais dura conhecida?|Diamante|Ferro|Quartzo|Granito
+2|O que mede a escala Richter?|Terremotos|Furacões|Vulcões|Tsunamis
+2|Em que galáxia está o Sistema Solar?|Via Láctea|Andrômeda|Triângulo|Sombrero
+2|Qual cientista defendeu, no século XVI, que a Terra gira em torno do Sol?|Copérnico|Ptolomeu|Aristóteles|Arquimedes
+2|O que estuda a paleontologia?|Fósseis|Insetos|Estrelas|Vulcões
+2|O que estuda a entomologia?|Insetos|Aves|Peixes|Plantas
+2|O que estuda a meteorologia?|O tempo e a atmosfera|Os meteoros|As medidas|Os metais
+2|O raio é visto antes de ouvirmos o trovão porque…|A luz é mais rápida que o som|O som sobe|O trovão vem depois|A chuva atrasa o som
+2|Qual parte da planta normalmente absorve água do solo?|Raiz|Folha|Flor|Fruto
+2|Quanto tempo a luz do Sol leva para chegar à Terra?|Cerca de 8 minutos|Cerca de 8 segundos|Cerca de 1 hora|Cerca de 1 dia
+2|Qual destes é um planeta-anão?|Plutão|Titã|Europa|Netuno
+3|Qual é o pH de uma substância neutra a 25 °C?|7|0|14|5
+3|Qual partícula do átomo tem carga negativa?|Elétron|Próton|Nêutron|Fóton
+3|Qual partícula do átomo não tem carga elétrica?|Nêutron|Próton|Elétron|Íon
+3|Qual é, aproximadamente, a velocidade da luz no vácuo?|300 mil km/s|150 mil km/s|30 mil km/s|1 milhão km/s
+3|Titã é a maior lua de qual planeta?|Saturno|Júpiter|Netuno|Urano
+3|Qual é a maior lua do Sistema Solar?|Ganimedes|Titã|Lua|Europa|Ganimedes, de Júpiter, é maior que Mercúrio.
+3|Qual planeta gira praticamente deitado?|Urano|Netuno|Saturno|Marte
+3|Que cientista criou a primeira versão amplamente aceita da tabela periódica?|Mendeleev|Lavoisier|Dalton|Rutherford
+3|"Na natureza nada se cria, nada se perde, tudo se transforma" é atribuída a…|Lavoisier|Newton|Darwin|Pasteur
+3|Quem é considerado o pai da genética?|Gregor Mendel|Charles Darwin|James Watson|Louis Pasteur
+3|Qual organela é responsável pela respiração celular?|Mitocôndria|Ribossomo|Lisossomo|Cloroplasto
+3|Em qual organela ocorre a fotossíntese?|Cloroplasto|Mitocôndria|Núcleo|Vacúolo
+3|O zero absoluto equivale a aproximadamente…|-273 °C|-100 °C|0 °C|-459 °C
+3|Qual é a fórmula química do sal de cozinha?|NaCl|KCl|H2O|NaOH
+3|Qual é a camada da atmosfera onde vivemos?|Troposfera|Estratosfera|Mesosfera|Termosfera
+3|Em qual camada da atmosfera se concentra o ozônio que nos protege?|Estratosfera|Troposfera|Exosfera|Mesosfera
+3|Qual cientista deu nome à unidade de frequência?|Hertz|Volta|Joule|Faraday
+3|Qual tipo de rocha se forma pelo resfriamento do magma?|Ígnea|Sedimentar|Metamórfica|Calcária

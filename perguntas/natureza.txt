@@ -1,0 +1,61 @@
+1|Qual é o animal terrestre mais rápido do mundo?|Guepardo|Leão|Cavalo|Avestruz
+1|Qual é o maior animal do mundo?|Baleia-azul|Elefante-africano|Tubarão-baleia|Girafa
+1|Qual é o animal mais alto do mundo?|Girafa|Elefante|Avestruz|Camelo
+1|Quantas patas tem uma aranha?|8|6|10|12
+1|Quantas patas tem um inseto?|6|8|4|10
+1|O que a abelha produz?|Mel|Seda|Leite|Cera de carnaúba
+1|Como se chama o filhote da vaca?|Bezerro|Potro|Cordeiro|Cabrito
+1|Como se chama o filhote do cavalo?|Potro|Bezerro|Cabrito|Leitão
+1|Em que a lagarta se transforma?|Borboleta|Abelha|Besouro|Joaninha
+1|Qual destes animais é um mamífero?|Golfinho|Tubarão|Pinguim|Jacaré
+1|Qual ave é famosa por imitar a fala das pessoas?|Papagaio|Coruja|Pombo|Galinha
+1|Qual animal é conhecido como rei da selva?|Leão|Tigre|Gorila|Onça
+1|Qual destes animais bota ovos?|Galinha|Gato|Vaca|Cavalo
+1|O que o panda mais come?|Bambu|Peixe|Mel|Capim
+1|Qual animal guarda água e gordura para longas viagens no deserto?|Camelo|Cavalo|Zebra|Lhama|As corcovas guardam gordura, não água.
+1|Qual animal muda de cor para se comunicar e se camuflar?|Camaleão|Lagartixa|Iguana|Jabuti
+1|Qual destes animais voa?|Morcego|Pinguim|Avestruz|Ema
+1|Qual animal carrega o filhote em uma bolsa?|Canguru|Esquilo|Tatu|Preguiça
+1|Qual inseto acende uma luz no corpo?|Vaga-lume|Joaninha|Cigarra|Grilo
+1|Qual é o animal famoso por ser muito lento e viver nas árvores?|Bicho-preguiça|Tatu|Tamanduá|Quati
+2|Quantos corações tem um polvo?|3|1|2|8
+2|Qual é a maior ave do mundo?|Avestruz|Ema|Condor|Albatroz
+2|Qual é a maior ave brasileira?|Ema|Tuiuiú|Harpia|Seriema
+2|Qual ave é símbolo do Pantanal?|Tuiuiú|Tucano|Arara-azul|Garça
+2|Qual é o maior felino das Américas?|Onça-pintada|Onça-parda|Jaguatirica|Lince
+2|Qual é o maior felino do mundo?|Tigre|Leão|Onça-pintada|Leopardo
+2|Qual é o maior roedor do mundo?|Capivara|Castor|Paca|Ratazana
+2|Qual é o único mamífero que voa de verdade?|Morcego|Esquilo-voador|Lêmure|Gambá
+2|Como se chama um animal que come plantas e carne?|Onívoro|Herbívoro|Carnívoro|Insetívoro
+2|Qual destes é um réptil?|Jabuti|Sapo|Salamandra|Enguia
+2|Qual destes é um anfíbio?|Sapo|Jacaré|Cobra|Tartaruga
+2|Quem choca os ovos por cerca de dois meses no pinguim-imperador?|O macho|A fêmea|Os irmãos|Ninguém
+2|No cavalo-marinho, quem fica grávido?|O macho|A fêmea|Os dois|Nenhum
+2|Qual árvore dá origem ao nome do Brasil?|Pau-brasil|Ipê|Jequitibá|Jacarandá
+2|Qual destas plantas vive com pouca água no sertão?|Mandacaru|Vitória-régia|Samambaia|Aguapé
+2|A vitória-régia é típica de qual região?|Amazônia|Pampa|Caatinga|Mata Atlântica
+2|Qual animal tem listras diferentes em cada indivíduo, como impressão digital?|Zebra|Girafa|Panda|Guaxinim
+2|Os coalas se alimentam principalmente de folhas de…|Eucalipto|Bambu|Amoreira|Bananeira
+2|Os ornitorrincos vivem em qual país?|Austrália|Brasil|África do Sul|Canadá
+2|Qual animal é o lobo típico do Cerrado, de pernas longas?|Lobo-guará|Lobo-cinzento|Coiote|Chacal|Ele aparece na nota de 200 reais.
+2|O bicho-da-seda come folhas de qual planta?|Amoreira|Eucalipto|Laranjeira|Mandioca
+2|Qual destes dinossauros era carnívoro?|Tiranossauro|Tricerátops|Braquiossauro|Estegossauro
+2|Em que hemisfério vivem os ursos-polares?|Norte|Sul|Nos dois|Só no Equador
+2|O tamanduá-bandeira come principalmente…|Formigas e cupins|Frutas|Peixes|Capim
+2|Como as cobras percebem cheiros?|Com a língua|Com a cauda|Com os olhos|Com as escamas
+3|Qual é o animal com a mordida mais forte já medida entre os répteis?|Crocodilo-de-água-salgada|Píton|Dragão-de-komodo|Jabuti-gigante
+3|Qual é o animal vertebrado de vida mais longa conhecida?|Tubarão-da-groenlândia|Tartaruga-gigante|Elefante|Baleia-azul|Estudos estimam que ele pode passar de 250 anos.
+3|Qual ave é a mais rápida do mundo em mergulho?|Falcão-peregrino|Águia-real|Andorinhão|Harpia|Ele passa de 300 km/h.
+3|Em quantas partes se divide o estômago da vaca?|4|2|3|1
+3|Além da equidna, qual mamífero bota ovos?|Ornitorrinco|Morcego|Tatu|Coala
+3|Qual destes animais tem sangue azul?|Polvo|Tubarão|Sapo|Cobra|A hemocianina, com cobre, dá a cor azul.
+3|Como se chama o estudo das aves?|Ornitologia|Ictiologia|Herpetologia|Entomologia
+3|Como se chama o estudo dos peixes?|Ictiologia|Ornitologia|Malacologia|Micologia
+3|Qual é a árvore viva mais alta do mundo?|Sequoia-vermelha|Baobá|Eucalipto|Jequitibá
+3|Qual destes é um marsupial brasileiro?|Gambá|Quati|Tatu|Cutia
+3|Os golfinhos se orientam usando…|Ecolocalização|Olfato|Campo elétrico|Tato
+3|O axolote é um tipo de…|Salamandra|Peixe|Lagarto|Cobra
+3|Qual processo as plantas usam para perder água pelas folhas?|Transpiração|Fotossíntese|Germinação|Polinização
+3|O fungo e a alga vivem juntos formando o quê?|Líquen|Musgo|Cogumelo|Bromélia
+3|Qual é o nome científico do ser humano?|Homo sapiens|Homo erectus|Homo habilis|Pan troglodytes
+3|Qual destes animais dorme com metade do cérebro por vez?|Golfinho|Cachorro|Cavalo|Coelho

@@ -1,0 +1,65 @@
+1|Quantos jogadores de cada time começam uma partida de futebol?|11|10|12|9
+1|Quantos jogadores de cada time ficam em quadra no vôlei?|6|5|7|11
+1|Quantos jogadores de cada time ficam em quadra no basquete?|5|6|7|4
+1|Quem é conhecido como o Rei do Futebol?|Pelé|Maradona|Zico|Romário
+1|De quantos em quantos anos acontece a Copa do Mundo de futebol?|4|2|3|5
+1|Em qual esporte se usa raquete e uma bolinha amarela?|Tênis|Golfe|Beisebol|Hóquei
+1|Qual cartão expulsa o jogador no futebol?|Vermelho|Amarelo|Azul|Verde
+1|Quantos títulos de Copa do Mundo masculina o Brasil conquistou até 2022?|5|4|6|3
+1|Quantos anéis tem o símbolo olímpico?|5|4|6|7
+1|Em qual esporte o objetivo é derrubar pinos com uma bola?|Boliche|Bocha|Sinuca|Golfe
+1|Ayrton Senna foi campeão em qual esporte?|Fórmula 1|Motovelocidade|Tênis|Natação
+1|Qual esporte Gabriel Medina pratica?|Surfe|Skate|Judô|Natação
+1|Qual destes esportes é praticado na água?|Polo aquático|Handebol|Badminton|Esgrima
+1|Rayssa Leal, a Fadinha, brilha em qual esporte?|Skate|Surfe|Ginástica|Atletismo
+1|No futebol, quem pode pegar a bola com as mãos dentro da área?|Goleiro|Zagueiro|Atacante|Lateral
+1|Qual medalha recebe o primeiro lugar?|Ouro|Prata|Bronze|Cristal
+1|Quanto dura cada tempo de uma partida de futebol, sem acréscimos?|45 minutos|40 minutos|50 minutos|30 minutos
+1|A capoeira nasceu em qual país?|Brasil|Angola|Cuba|Portugal
+1|Em qual esporte se faz uma cesta?|Basquete|Vôlei|Tênis|Futebol
+1|Qual peça do xadrez se move em forma de L?|Cavalo|Torre|Bispo|Peão
+2|Em que ano o Brasil ganhou sua primeira Copa do Mundo?|1958|1950|1962|1970
+2|Qual país sediou a primeira Copa do Mundo, em 1930?|Uruguai|Itália|Brasil|França
+2|Quem venceu a Copa do Mundo de 2022?|Argentina|França|Croácia|Brasil
+2|Quem venceu a Copa do Mundo de 2014, no Brasil?|Alemanha|Argentina|Holanda|Espanha
+2|Quem venceu a Copa do Mundo de 2018?|França|Croácia|Bélgica|Inglaterra
+2|Em qual cidade foram as Olimpíadas de 2016?|Rio de Janeiro|Londres|Tóquio|Pequim
+2|Em qual cidade foram as Olimpíadas de 2024?|Paris|Los Angeles|Tóquio|Londres
+2|Em qual cidade foram as Olimpíadas de 2012?|Londres|Pequim|Atenas|Sydney
+2|Quantos pontos vale um arremesso de longe no basquete, atrás da linha?|3|2|1|4
+2|Quantos pontos tem um set normal de vôlei?|25|21|15|30
+2|Qual é a distância oficial de uma maratona, aproximadamente?|42 km|40 km|21 km|50 km
+2|Quem é o velocista jamaicano recordista dos 100 metros?|Usain Bolt|Yohan Blake|Carl Lewis|Asafa Powell
+2|Qual nadador é o maior medalhista olímpico da história?|Michael Phelps|Cesar Cielo|Ian Thorpe|Mark Spitz
+2|Qual tenista brasileiro venceu Roland Garros três vezes?|Gustavo Kuerten|Fernando Meligeni|Thomaz Bellucci|Bruno Soares
+2|Marta ganhou quantas vezes o prêmio de melhor jogadora do mundo da FIFA?|6|4|5|3
+2|O judô nasceu em qual país?|Japão|China|Coreia do Sul|Brasil
+2|O taekwondo nasceu em qual país?|Coreia|Japão|China|Tailândia
+2|Quantos títulos mundiais de Fórmula 1 Ayrton Senna conquistou?|3|2|4|5
+2|Quem foi o primeiro brasileiro campeão mundial de Fórmula 1?|Emerson Fittipaldi|Nelson Piquet|Ayrton Senna|José Carlos Pace
+2|Rebeca Andrade é destaque de qual esporte?|Ginástica artística|Natação|Judô|Vôlei de praia
+2|Qual clube brasileiro foi o time de Pelé?|Santos|Palmeiras|Corinthians|Flamengo
+2|Qual clube brasileiro é conhecido como Timão?|Corinthians|Palmeiras|Flamengo|Vasco
+2|Qual clube tem o urubu como mascote?|Flamengo|Botafogo|Atlético Mineiro|Santos
+2|Qual clube tem a raposa como mascote?|Cruzeiro|América Mineiro|Grêmio|Bahia
+2|Em qual esporte existe o ippon?|Judô|Boxe|Esgrima|Capoeira
+2|No tênis, como se chama a pontuação 40 a 40?|Iguais (deuce)|Match point|Ace|Set point
+2|Em qual estádio foi a decisão da Copa de 1950?|Maracanã|Morumbi|Pacaembu|Mineirão
+3|Quem venceu o Brasil na decisão da Copa de 1950?|Uruguai|Argentina|Itália|Suécia
+3|Quem é o maior artilheiro da história das Copas entre os brasileiros?|Ronaldo|Pelé|Romário|Neymar
+3|Quem marcou mais gols em uma única Copa do Mundo?|Just Fontaine|Pelé|Gerd Müller|Ronaldo|Foram 13 gols pela França, em 1958.
+3|Em que país nasceu o vôlei?|Estados Unidos|Brasil|Itália|Japão
+3|O handebol moderno surgiu principalmente em quais países?|Alemanha e Dinamarca|Brasil e Argentina|Espanha e França|Rússia e Polônia
+3|Em qual ano foram as primeiras Olimpíadas da Era Moderna?|1896|1900|1880|1912
+3|Onde foram as primeiras Olimpíadas da Era Moderna?|Atenas|Paris|Londres|Roma
+3|Quem idealizou as Olimpíadas modernas?|Barão de Coubertin|Jules Rimet|João Havelange|Juan Samaranch
+3|Qual foi a primeira mulher brasileira campeã olímpica em prova individual?|Maurren Maggi|Rafaela Silva|Sarah Menezes|Hortência|Ouro no salto em distância, em Pequim 2008.
+3|Quantos jogadores tem um time de rugby union em campo?|15|13|11|7
+3|Quantos buracos tem um campo de golfe completo?|18|9|12|21
+3|No beisebol, quantos strikes eliminam o rebatedor?|3|2|4|5
+3|Qual troféu era dado ao campeão da Copa até 1970?|Jules Rimet|Henri Delaunay|Santiago Bernabéu|Libertadores
+3|Adhemar Ferreira da Silva foi bicampeão olímpico em qual prova?|Salto triplo|100 metros|Salto com vara|Maratona
+3|Qual altura tem o aro oficial de basquete, aproximadamente?|3,05 m|2,80 m|3,30 m|2,43 m
+3|Quem era o capitão do Brasil no título da Copa de 2002?|Cafu|Dunga|Ronaldo|Roberto Carlos
+3|Quem era o técnico do Brasil no título de 2002?|Luiz Felipe Scolari|Carlos Alberto Parreira|Zagallo|Tite
+3|Quem era o técnico do Brasil no título de 1994?|Carlos Alberto Parreira|Zagallo|Telê Santana|Scolari

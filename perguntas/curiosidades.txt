@@ -1,0 +1,68 @@
+1|Quantas cores se diz tradicionalmente que o arco-íris tem?|7|6|8|5
+1|Qual cor de semáforo significa pare?|Vermelho|Verde|Amarelo|Azul
+1|Em que mês é comemorado o Natal?|Dezembro|Janeiro|Novembro|Junho
+1|Em que mês é comemorado o Dia das Crianças no Brasil?|Outubro|Agosto|Maio|Setembro
+1|Em que mês é comemorado o Dia dos Pais no Brasil?|Agosto|Maio|Outubro|Junho
+1|Em que mês é comemorado o Dia das Mães no Brasil?|Maio|Agosto|Março|Junho
+1|Qual estação vem depois do inverno?|Primavera|Verão|Outono|Nenhuma
+1|Qual estação é conhecida pela queda das folhas?|Outono|Primavera|Verão|Inverno
+1|Quantos jogadores participam de uma partida comum de damas?|2|3|4|1
+1|Quantas cartas tem um baralho comum, sem coringas?|52|48|54|40
+1|Qual é o número da Polícia Militar no Brasil?|190|192|193|197
+1|Qual profissional apaga incêndios?|Bombeiro|Carteiro|Padeiro|Eletricista
+1|Qual profissional conserta canos?|Encanador|Marceneiro|Pedreiro|Alfaiate
+1|Quem trabalha fazendo móveis de madeira?|Marceneiro|Ferreiro|Padeiro|Vidraceiro
+1|O que mede um relógio?|Tempo|Peso|Distância|Temperatura
+1|Para que serve a bússola?|Indicar a direção|Medir a chuva|Ver as horas|Medir a altura
+1|Qual pedra preciosa é verde?|Esmeralda|Rubi|Safira|Ametista
+1|Qual pedra preciosa é vermelha?|Rubi|Esmeralda|Turquesa|Diamante
+1|Qual é o dia do Ano Novo?|1º de janeiro|31 de dezembro|25 de dezembro|2 de janeiro
+1|Qual mês pode ter 29 dias?|Fevereiro|Janeiro|Abril|Junho
+2|Qual animal aparece na nota de 100 reais?|Garoupa|Onça-pintada|Lobo-guará|Arara
+2|Qual animal aparece na nota de 50 reais?|Onça-pintada|Garoupa|Mico-leão-dourado|Tartaruga
+2|Qual animal aparece na nota de 200 reais?|Lobo-guará|Onça-pintada|Garoupa|Capivara
+2|Qual animal aparece na nota de 20 reais?|Mico-leão-dourado|Arara|Garça|Onça-pintada
+2|Qual animal aparece na nota de 10 reais?|Arara|Garça|Tartaruga|Tucano
+2|Qual animal aparece na nota de 2 reais?|Tartaruga|Beija-flor|Garça|Arara
+2|Qual animal aparece na nota de 5 reais?|Garça|Arara|Beija-flor|Tartaruga
+2|Quem era o rei dos deuses na mitologia grega?|Zeus|Poseidon|Hades|Apolo
+2|Quem era o deus dos mares na mitologia grega?|Poseidon|Zeus|Ares|Hermes
+2|Quem é o deus do trovão na mitologia nórdica?|Thor|Odin|Loki|Balder
+2|Qual herói grego só podia ser ferido no calcanhar?|Aquiles|Hércules|Ulisses|Perseu
+2|Que criatura da mitologia tinha serpentes no lugar dos cabelos?|Medusa|Sereia|Esfinge|Harpia
+2|Qual ser mitológico renasce das próprias cinzas?|Fênix|Dragão|Pégaso|Grifo
+2|Qual ser mitológico é metade homem e metade touro?|Minotauro|Centauro|Sátiro|Ciclope
+2|Qual ser mitológico é metade homem e metade cavalo?|Centauro|Minotauro|Grifo|Fauno
+2|Como é a bandeira que sinaliza o fim da corrida na Fórmula 1?|Quadriculada em preto e branco|Vermelha|Amarela|Azul
+2|Quantas casas tem um tabuleiro de xadrez?|64|100|81|49
+2|Quantas peças cada jogador tem no início do xadrez?|16|12|18|20
+2|Quantas peças tem o jogo de dominó tradicional?|28|24|32|36
+2|Qual é a soma dos lados opostos de um dado comum?|7|6|8|9
+2|Bodas de 50 anos de casamento são bodas de…|Ouro|Prata|Diamante|Bronze
+2|Bodas de 25 anos de casamento são bodas de…|Prata|Ouro|Pérola|Cristal
+2|Em que horóscopo os signos são animais como rato, boi e tigre?|Chinês|Maia|Egípcio|Celta
+2|Qual é o idioma artificial criado para ser internacional?|Esperanto|Latim|Sânscrito|Élfico
+2|Que material vem da ostra e vira joia?|Pérola|Coral|Marfim|Âmbar
+2|Em que país surgiu o origami como o conhecemos?|Japão|China|Coreia|Índia
+2|Quantos minutos dura, no total, meia hora mais um quarto de hora?|45|40|50|35
+2|O que coleciona um filatelista?|Selos|Moedas|Borboletas|Chaveiros
+2|O que coleciona um numismata?|Moedas e cédulas|Selos|Canetas|Relógios
+3|O que é a triscaidecafobia?|Medo do número 13|Medo de altura|Medo de aranha|Medo de palhaço
+2|O que é a claustrofobia?|Medo de lugares fechados|Medo de altura|Medo de água|Medo do escuro
+2|O que é a aracnofobia?|Medo de aranhas|Medo de cobras|Medo de barulho|Medo de aves
+3|O que é a acrofobia?|Medo de altura|Medo de lugares fechados|Medo de insetos|Medo de fogo
+3|Qual das sete maravilhas do mundo antigo ainda está de pé?|Pirâmide de Gizé|Colosso de Rodes|Farol de Alexandria|Jardins Suspensos
+3|Qual destas é uma das Sete Maravilhas do Mundo Moderno?|Petra|Torre Eiffel|Big Ben|Acrópole
+3|Qual deus romano corresponde ao grego Zeus?|Júpiter|Marte|Netuno|Mercúrio
+3|Qual deus romano corresponde ao grego Ares, da guerra?|Marte|Júpiter|Baco|Vulcano
+3|Quem abriu a caixa que libertou os males do mundo na mitologia grega?|Pandora|Helena|Medeia|Perséfone
+3|Quantos trabalhos Hércules teve de cumprir?|12|10|7|13
+3|Qual é o nome do cão de três cabeças da mitologia grega?|Cérbero|Quimera|Argos|Hidra
+3|O Prêmio Nobel da Paz é entregue em qual cidade?|Oslo|Estocolmo|Genebra|Copenhague|Os outros prêmios são entregues em Estocolmo.
+3|Quem inventou a dinamite e criou um prêmio famoso?|Alfred Nobel|Joseph Pulitzer|Thomas Edison|Louis Braille
+3|Quem criou o sistema de leitura para pessoas cegas?|Louis Braille|Samuel Morse|Helen Keller|Alfred Nobel
+3|Quantos pontos tem uma cela do sistema Braille?|6|8|4|9
+3|No código Morse, qual é o sinal de SOS?|Três pontos, três traços, três pontos|Três traços, três pontos, três traços|Seis pontos|Nove traços
+3|Qual gás deixa os letreiros luminosos clássicos com cor laranja-avermelhada?|Neônio|Hélio|Oxigênio|Nitrogênio
+3|A sede da ONU fica em qual cidade?|Nova York|Washington|Paris|Bruxelas
+3|O que a cor branca de uma bandeira sinaliza em uma guerra?|Rendição ou trégua|Ataque|Vitória|Perigo

@@ -1,0 +1,64 @@
+1|Qual é o nome do leãozinho que vira rei em "O Rei Leão"?|Simba|Mufasa|Scar|Timão
+1|Qual peixinho se perde do pai em um filme da Pixar?|Nemo|Dory|Marlin|Bruce
+1|Qual super-herói é conhecido como Homem-Morcego?|Batman|Superman|Flash|Aquaman
+1|Qual é a identidade secreta do Homem-Aranha?|Peter Parker|Bruce Wayne|Clark Kent|Tony Stark
+1|Qual é a cor do Shrek?|Verde|Azul|Amarelo|Roxo
+1|Em "Toy Story", qual é o nome do caubói?|Woody|Buzz|Rex|Jessie
+1|Qual rainha tem poderes de gelo em "Frozen"?|Elsa|Anna|Moana|Mérida
+1|Qual é o nome do bruxo com cicatriz de raio na testa?|Harry Potter|Rony Weasley|Merlin|Gandalf
+1|Onde mora o Bob Esponja?|Em um abacaxi|Em uma concha|Em uma pedra|Em um navio
+1|Quem é o melhor amigo do Bob Esponja?|Patrick|Lula Molusco|Sirigueijo|Plankton
+1|O Chaves, do seriado mexicano, se esconde em qual objeto?|Barril|Caixa|Baú|Armário
+1|Qual boneco de madeira tem o nariz que cresce ao mentir?|Pinóquio|Gepeto|Peter Pan|Chucky
+1|Qual instrumento tem teclas brancas e pretas?|Piano|Violino|Flauta|Bateria
+1|Quantas cordas tem um violão comum?|6|4|5|8
+1|Qual personagem da Turma da Mônica não gosta de tomar banho?|Cascão|Cebolinha|Chico Bento|Franjinha
+1|Qual personagem da Turma da Mônica troca o R pelo L?|Cebolinha|Cascão|Magali|Anjinho
+1|Qual personagem da Turma da Mônica é muito comilona?|Magali|Mônica|Marina|Rosinha
+1|Que tipo de animal é o Scooby-Doo?|Cachorro|Gato|Urso|Cavalo
+1|"Garota de Ipanema" é um clássico de qual estilo musical?|Bossa nova|Forró|Sertanejo|Axé
+1|Luiz Gonzaga é conhecido como o Rei do…|Baião|Samba|Rock|Funk
+1|Roberto Carlos é chamado de…|Rei|Príncipe|Maestro|Imperador
+1|Qual é o carro vermelho protagonista de "Carros"?|Relâmpago McQueen|Mate|Doc Hudson|Chick Hicks
+2|Qual filme de James Cameron tem Jack e Rose em um navio?|Titanic|Avatar|O Abismo|Poseidon
+2|Quem dirigiu "E.T. – O Extraterrestre"?|Steven Spielberg|George Lucas|James Cameron|Tim Burton
+2|Quem criou "Star Wars"?|George Lucas|Steven Spielberg|Ridley Scott|J. J. Abrams
+2|Qual filme brasileiro venceu o Oscar de melhor filme internacional em 2025?|Ainda Estou Aqui|Central do Brasil|Cidade de Deus|O Auto da Compadecida
+2|Quem dirigiu "Ainda Estou Aqui"?|Walter Salles|Fernando Meirelles|José Padilha|Kleber Mendonça Filho
+2|Qual atriz foi indicada ao Oscar por "Central do Brasil"?|Fernanda Montenegro|Fernanda Torres|Sônia Braga|Marília Pêra
+2|Quem escreveu a peça que deu origem ao filme "O Auto da Compadecida"?|Ariano Suassuna|Dias Gomes|Nelson Rodrigues|Jorge Amado
+2|Em "O Auto da Compadecida", quem é o amigo de João Grilo?|Chicó|Zé do Burro|Severino|Euricão
+2|Quem é conhecido como o Rei do Pop?|Michael Jackson|Elvis Presley|Prince|Freddie Mercury
+2|Quem é conhecido como o Rei do Rock?|Elvis Presley|Michael Jackson|Chuck Berry|John Lennon
+2|De qual cidade inglesa eram os Beatles?|Liverpool|Londres|Manchester|Birmingham
+2|Freddie Mercury era vocalista de qual banda?|Queen|U2|Pink Floyd|Led Zeppelin
+2|Renato Russo era vocalista de qual banda?|Legião Urbana|Capital Inicial|Titãs|Barão Vermelho
+2|Cazuza ficou famoso primeiro em qual banda?|Barão Vermelho|Legião Urbana|Titãs|Ira!
+2|Quem compôs "Garota de Ipanema" com Vinicius de Moraes?|Tom Jobim|João Gilberto|Chico Buarque|Toquinho
+2|Chacrinha era conhecido como…|Velho Guerreiro|Homem do Baú|Velho Lobo|Rei da Voz
+2|Qual apresentador era conhecido como Homem do Baú?|Silvio Santos|Chacrinha|Raul Gil|Fausto Silva
+2|Qual série tem os personagens Eleven, Mike e Dustin?|Stranger Things|Dark|Wandinha|The Walking Dead
+2|Em qual cidade se passa a série "Friends"?|Nova York|Los Angeles|Chicago|Boston
+2|Quem interpreta o Homem de Ferro nos filmes da Marvel desde 2008?|Robert Downey Jr.|Chris Evans|Chris Hemsworth|Mark Ruffalo
+2|Qual é o nome da escola de Harry Potter?|Hogwarts|Durmstrang|Beauxbatons|Nárnia
+2|Qual atriz viveu a Mulher-Maravilha no filme de 2017?|Gal Gadot|Scarlett Johansson|Margot Robbie|Brie Larson
+2|Qual instrumento Pixinguinha tocava, além do saxofone?|Flauta|Violino|Bateria|Harpa
+2|Quem é o rato cozinheiro do filme "Ratatouille"?|Remy|Linguini|Emile|Gusteau
+2|Qual instrumento é típico do forró, com triângulo e zabumba?|Sanfona|Cavaquinho|Violino|Trompete
+3|Qual compositor continuou criando mesmo depois de ficar surdo?|Beethoven|Mozart|Bach|Chopin
+3|Quem compôs "As Quatro Estações"?|Vivaldi|Bach|Mozart|Verdi
+3|Quem compôs "O Lago dos Cisnes"?|Tchaikovsky|Stravinsky|Chopin|Strauss
+3|Quem compôs a ópera "O Guarani"?|Carlos Gomes|Villa-Lobos|Chiquinha Gonzaga|Ernesto Nazareth
+3|Quem compôs as "Bachianas Brasileiras"?|Villa-Lobos|Carlos Gomes|Tom Jobim|Radamés Gnattali
+3|Quem compôs a marchinha "Ó Abre Alas"?|Chiquinha Gonzaga|Noel Rosa|Braguinha|Lamartine Babo
+3|Qual foi o primeiro longa de animação da Disney?|Branca de Neve|Pinóquio|Cinderela|Bambi|Estreou em 1937.
+3|Quem dirigiu "Psicose" e "Os Pássaros"?|Alfred Hitchcock|Stanley Kubrick|Orson Welles|Billy Wilder
+3|Quem dirigiu "2001: Uma Odisseia no Espaço"?|Stanley Kubrick|Ridley Scott|George Lucas|Steven Spielberg
+3|Quem dirigiu "Deus e o Diabo na Terra do Sol"?|Glauber Rocha|Nelson Pereira dos Santos|Cacá Diegues|Walter Salles
+3|Quem dirigiu "Cidade de Deus", com Kátia Lund?|Fernando Meirelles|José Padilha|Walter Salles|Hector Babenco
+3|Que atores interpretaram o Coringa e ganharam o Oscar por isso?|Heath Ledger e Joaquin Phoenix|Jack Nicholson e Jared Leto|Heath Ledger e Jared Leto|Só Joaquin Phoenix
+3|Quais irmãos fizeram a primeira exibição pública paga de cinema, em 1895?|Lumière|Wright|Warner|Grimm
+3|Quantas linhas tem uma pauta musical?|5|4|6|7
+3|Qual destes instrumentos é de sopro?|Oboé|Viola|Harpa|Tímpano
+3|Qual filme ganhou 11 Oscars, assim como "Ben-Hur" e "Titanic"?|O Senhor dos Anéis: O Retorno do Rei|Gladiador|Avatar|O Poderoso Chefão
+3|Quem compôs "Aquarela do Brasil"?|Ary Barroso|Dorival Caymmi|Noel Rosa|Cartola

@@ -1,0 +1,61 @@
+1|Quem chegou ao Brasil em 22 de abril de 1500?|Pedro Álvares Cabral|Cristóvão Colombo|Vasco da Gama|Fernão de Magalhães
+1|Quem proclamou a Independência do Brasil?|Dom Pedro I|Dom Pedro II|Dom João VI|Tiradentes
+1|Em que ano o Brasil se tornou independente?|1822|1500|1889|1808
+1|Quem assinou a Lei Áurea?|Princesa Isabel|Dom Pedro I|Dom João VI|Getúlio Vargas
+1|Os faraós governavam qual povo antigo?|Egípcios|Gregos|Romanos|Maias
+1|Qual navio famoso bateu em um iceberg e afundou em 1912?|Titanic|Santa Maria|Lusitânia|Britannic
+1|Quem foi o primeiro homem a pisar na Lua?|Neil Armstrong|Yuri Gagarin|Buzz Aldrin|Michael Collins
+1|Qual feriado lembra a morte de Tiradentes?|21 de abril|1º de maio|7 de setembro|2 de novembro
+1|Que povo construiu o Coliseu?|Romanos|Gregos|Egípcios|Persas
+1|Que guerreiros usavam barcos chamados drakkars e vinham da Escandinávia?|Vikings|Samurais|Espartanos|Mongóis
+1|Quem eram os guerreiros do Japão antigo?|Samurais|Gladiadores|Cavaleiros|Cossacos
+1|Quem chegou à América em 1492?|Cristóvão Colombo|Pedro Álvares Cabral|Américo Vespúcio|Vasco da Gama
+1|O que os egípcios faziam com os corpos dos faraós para conservá-los?|Mumificação|Cremação|Congelamento|Salga em barris
+1|Qual muro dividiu uma cidade alemã e caiu em 1989?|Muro de Berlim|Muralha de Adriano|Muro das Lamentações|Muro de Munique
+1|A primeira grande exploração dos portugueses no Brasil foi de qual produto?|Pau-brasil|Café|Ouro|Soja
+2|Em que ano foi proclamada a República no Brasil?|1889|1822|1888|1891
+2|Quem proclamou a República no Brasil?|Marechal Deodoro da Fonseca|Dom Pedro II|Floriano Peixoto|Rui Barbosa
+2|Em que ano a Lei Áurea foi assinada?|1888|1889|1822|1850
+2|Quem foi o último imperador do Brasil?|Dom Pedro II|Dom Pedro I|Dom João VI|Princesa Isabel
+2|Em que ano terminou a Segunda Guerra Mundial?|1945|1918|1939|1950
+2|Em que ano começou a Primeira Guerra Mundial?|1914|1918|1939|1905
+2|A Revolução Francesa começou em que ano?|1789|1822|1815|1649
+2|Quem foi líder do Quilombo dos Palmares?|Zumbi|Tiradentes|Lampião|Antônio Conselheiro
+2|Tiradentes participou de qual movimento?|Inconfidência Mineira|Guerra de Canudos|Revolta da Vacina|Guerra dos Farrapos
+2|Quem foi o primeiro ser humano a viajar ao espaço?|Yuri Gagarin|Neil Armstrong|Alan Shepard|John Glenn
+2|Em que ano o homem pisou na Lua pela primeira vez?|1969|1959|1972|1981
+2|Qual família real veio para o Brasil em 1808?|Portuguesa|Espanhola|Francesa|Inglesa
+2|Quem liderou a independência da Índia com protestos não violentos?|Mahatma Gandhi|Nelson Mandela|Dalai Lama|Buda
+2|Nelson Mandela foi presidente de qual país?|África do Sul|Nigéria|Angola|Quênia
+2|Qual cidade romana foi soterrada pelo Vesúvio no ano 79?|Pompeia|Roma|Cartago|Atenas
+2|Quem foi a rainha do Egito ligada a Júlio César e Marco Antônio?|Cleópatra|Nefertiti|Hatshepsut|Helena
+2|A Guerra dos Farrapos aconteceu principalmente em qual atual estado?|Rio Grande do Sul|Bahia|Minas Gerais|Pará
+2|Quem foi o líder religioso do arraial de Canudos?|Antônio Conselheiro|Padre Cícero|Zumbi|José Maria
+2|Lampião foi o mais famoso representante de qual movimento?|Cangaço|Bandeirantes|Quilombos|Tropeiros
+2|Qual civilização construiu Machu Picchu?|Inca|Asteca|Maia|Olmeca
+2|Qual civilização tinha como capital Tenochtitlán?|Asteca|Inca|Maia|Tolteca|A Cidade do México foi erguida sobre ela.
+2|A democracia nasceu em qual cidade antiga?|Atenas|Esparta|Roma|Troia
+2|Qual presidente construiu Brasília?|Juscelino Kubitschek|Getúlio Vargas|Jânio Quadros|João Goulart
+2|Joana d'Arc foi heroína de qual país?|França|Inglaterra|Espanha|Itália
+2|Quem comandou a primeira viagem marítima da Europa à Índia contornando a África?|Vasco da Gama|Cristóvão Colombo|Bartolomeu Dias|Pedro Álvares Cabral
+2|Qual invenção de Gutenberg revolucionou os livros no século XV?|Prensa de tipos móveis|Papel|Máquina de escrever|Caneta-tinteiro
+3|Quem foi o primeiro presidente do Brasil?|Deodoro da Fonseca|Floriano Peixoto|Prudente de Morais|Campos Sales
+3|Quem foi o primeiro presidente civil do Brasil?|Prudente de Morais|Campos Sales|Rodrigues Alves|Afonso Pena
+3|Em que ano foi promulgada a atual Constituição brasileira?|1988|1985|1967|1946
+3|O Tratado de Tordesilhas foi assinado por Portugal e qual reino?|Castela|França|Inglaterra|Holanda
+3|Em que ano foi assinado o Tratado de Tordesilhas?|1494|1500|1492|1534
+3|Quem foi o primeiro imperador romano?|Augusto|Júlio César|Nero|Constantino
+3|A Guerra dos Cem Anos foi entre França e…|Inglaterra|Espanha|Alemanha|Áustria|Ela durou, na verdade, 116 anos.
+3|A Guerra do Paraguai terminou em que ano?|1870|1865|1889|1850
+3|Quais países formaram a Tríplice Aliança contra o Paraguai?|Brasil, Argentina e Uruguai|Brasil, Chile e Peru|Brasil, Bolívia e Argentina|Argentina, Chile e Uruguai
+3|A Queda da Bastilha aconteceu em que dia?|14 de julho|4 de julho|9 de novembro|1º de maio
+3|Em qual batalha Napoleão foi derrotado definitivamente?|Waterloo|Austerlitz|Trafalgar|Leipzig
+3|Quem comandou a primeira circum-navegação, mas morreu no caminho?|Fernão de Magalhães|Francis Drake|James Cook|Vasco da Gama|Juan Sebastián Elcano completou a viagem.
+3|Qual império teve Gengis Khan como fundador?|Mongol|Otomano|Persa|Chinês
+3|A Revolta da Vacina, de 1904, aconteceu em qual cidade?|Rio de Janeiro|São Paulo|Salvador|Recife
+3|Quem governou o Nordeste holandês no século XVII?|Maurício de Nassau|Duarte Coelho|Villegagnon|Mem de Sá
+3|Qual era o nome da nave que levou os astronautas à Lua em 1969?|Apollo 11|Sputnik 1|Vostok 1|Gemini 8
+3|Que código antigo ficou conhecido por "olho por olho, dente por dente"?|Código de Hamurábi|Lei das Doze Tábuas|Código de Manu|Magna Carta
+3|As pinturas da caverna de Altamira são de qual período?|Pré-História|Idade Média|Antiguidade romana|Renascimento
+3|Em que ano caiu o Império Romano do Ocidente?|476|1453|313|800
+3|A queda de Constantinopla, em 1453, foi obra de qual povo?|Turcos otomanos|Mongóis|Persas|Cruzados

@@ -1,0 +1,59 @@
+1|Qual é a capital do Brasil?|Brasília|Rio de Janeiro|São Paulo|Salvador
+1|Quantos estados o Brasil tem, sem contar o Distrito Federal?|26|27|25|24
+1|Em qual cidade fica o Cristo Redentor?|Rio de Janeiro|Salvador|São Paulo|Vitória
+1|Quais são as cores da bandeira do Brasil?|Verde, amarelo, azul e branco|Verde, amarelo e vermelho|Azul, branco e vermelho|Verde, branco e preto
+1|O que está escrito na bandeira do Brasil?|Ordem e Progresso|Independência ou Morte|Pátria Amada|Paz e União
+1|Em que dia se comemora a Independência do Brasil?|7 de setembro|15 de novembro|21 de abril|12 de outubro
+1|Qual é a maior floresta do Brasil?|Amazônica|Mata Atlântica|Caatinga|Mata de Araucárias
+1|Qual é a festa brasileira famosa pelos desfiles de escolas de samba?|Carnaval|Festa Junina|Réveillon|Folia de Reis
+1|Qual é a moeda do Brasil?|Real|Peso|Cruzeiro|Dólar
+1|Em qual região fica a Bahia?|Nordeste|Norte|Sudeste|Sul
+1|Em qual região fica o Rio Grande do Sul?|Sul|Sudeste|Centro-Oeste|Nordeste
+1|Qual personagem do folclore tem uma perna só e usa gorro vermelho?|Saci-Pererê|Curupira|Boitatá|Lobisomem
+1|Qual personagem do folclore tem os pés virados para trás?|Curupira|Saci-Pererê|Iara|Boto
+1|Qual é o prato brasileiro feito com feijão preto e carne de porco?|Feijoada|Moqueca|Acarajé|Vatapá
+1|Qual é a maior planície alagável do mundo, em MS e MT?|Pantanal|Pampa|Cerrado|Caatinga
+1|Quem criou o Sítio do Picapau Amarelo?|Monteiro Lobato|Ziraldo|Mauricio de Sousa|Machado de Assis
+1|Quem criou a Turma da Mônica?|Mauricio de Sousa|Ziraldo|Monteiro Lobato|Angeli
+1|Em qual mês acontecem as principais festas juninas?|Junho|Agosto|Maio|Outubro
+1|Qual é a dança típica das festas juninas?|Quadrilha|Frevo|Valsa|Tango
+1|O frevo é uma dança típica de qual estado?|Pernambuco|Bahia|Ceará|Maranhão
+2|Qual foi a primeira capital do Brasil?|Salvador|Rio de Janeiro|Olinda|São Vicente
+2|Qual é o ponto mais alto do Brasil?|Pico da Neblina|Pico da Bandeira|Dedo de Deus|Monte Roraima
+2|Em qual estado ficam os Lençóis Maranhenses?|Maranhão|Piauí|Ceará|Pará
+2|Bonito, famosa pelas águas cristalinas, fica em qual estado?|Mato Grosso do Sul|Mato Grosso|Goiás|Paraná
+2|Em qual ano o Mato Grosso do Sul foi criado por lei?|1977|1988|1960|1945|O estado foi instalado em 1º de janeiro de 1979.
+2|Qual foi a capital do Brasil antes de Brasília?|Rio de Janeiro|Salvador|São Paulo|Ouro Preto
+2|Quem projetou os principais prédios de Brasília?|Oscar Niemeyer|Lúcio Costa|Burle Marx|Lina Bo Bardi|Lúcio Costa fez o plano urbanístico; Niemeyer, os prédios.
+2|Em qual ano Brasília foi inaugurada?|1960|1950|1955|1964
+2|Qual destes biomas só existe no Brasil?|Caatinga|Pampa|Pantanal|Amazônia
+2|Qual rio é chamado carinhosamente de Velho Chico?|São Francisco|Tocantins|Paraná|Araguaia
+2|O Círio de Nazaré acontece em qual cidade?|Belém|Manaus|Recife|São Luís
+2|O Festival de Parintins, dos bois Garantido e Caprichoso, fica em qual estado?|Amazonas|Pará|Maranhão|Acre
+2|Qual destes estados NÃO tem litoral?|Minas Gerais|Piauí|Sergipe|Paraná
+2|Qual é o menor estado do Brasil em território?|Sergipe|Alagoas|Rio de Janeiro|Espírito Santo
+2|Qual é o maior estado do Brasil em território?|Amazonas|Pará|Mato Grosso|Minas Gerais
+2|A Usina de Itaipu é compartilhada entre Brasil e…|Paraguai|Argentina|Uruguai|Bolívia
+2|Quem compôs a música do Hino Nacional Brasileiro?|Francisco Manuel da Silva|Carlos Gomes|Joaquim Osório Duque-Estrada|Villa-Lobos|Duque-Estrada escreveu a letra.
+2|Fernando de Noronha pertence a qual estado?|Pernambuco|Rio Grande do Norte|Bahia|Ceará
+2|Em qual cidade fica o Teatro Amazonas?|Manaus|Belém|Porto Velho|Macapá
+2|Qual destas cidades fica no Rio Grande do Sul?|Gramado|Blumenau|Curitiba|Joinville
+2|O Rio Grande do Norte tem a maior árvore do mundo de qual fruta?|Caju|Manga|Jaca|Cajá
+2|O barreado é um prato típico de qual estado?|Paraná|Pará|Bahia|Goiás
+2|O tereré é uma bebida tradicional em qual estado?|Mato Grosso do Sul|Sergipe|Amapá|Espírito Santo
+3|Qual é a cidade mais populosa do Nordeste, segundo o Censo de 2022?|Fortaleza|Salvador|Recife|São Luís
+3|Qual foi a primeira vila fundada pelos portugueses no Brasil, em 1532?|São Vicente|Porto Seguro|Olinda|Santos
+3|Qual estado brasileiro já foi território boliviano?|Acre|Rondônia|Roraima|Amapá
+3|Quantas estrelas há na bandeira do Brasil?|27|26|24|22|São 26 estados e o Distrito Federal.
+3|O rio Amazonas recebe qual nome ao entrar no Brasil?|Solimões|Negro|Madeira|Juruá
+3|O encontro das águas em Manaus junta o Solimões com qual rio?|Negro|Tapajós|Xingu|Madeira
+3|Em qual estado fica o Parque Nacional da Serra da Capivara?|Piauí|Bahia|Ceará|Tocantins
+3|Quem foi a primeira mulher presidente do Brasil?|Dilma Rousseff|Princesa Isabel|Marina Silva|Ellen Gracie
+3|Qual era o nome da moeda brasileira imediatamente antes do Real?|Cruzeiro Real|Cruzado Novo|Cruzado|Cruzeiro
+3|Qual estado tem a capital cortada pela Linha do Equador?|Amapá|Roraima|Pará|Amazonas
+3|Qual cidade é conhecida como Cidade Morena?|Campo Grande|Cuiabá|Goiânia|Teresina
+3|Qual cidade é conhecida como Cidade Verde?|Cuiabá|Palmas|Curitiba|Belém
+3|O Pico da Bandeira fica na divisa de Minas Gerais com qual estado?|Espírito Santo|Rio de Janeiro|São Paulo|Bahia
+3|Qual é a única capital do Nordeste que não fica no litoral?|Teresina|Aracaju|Natal|João Pessoa
+3|Quem é o autor da letra do Hino Nacional Brasileiro?|Joaquim Osório Duque-Estrada|Francisco Manuel da Silva|Olavo Bilac|Gonçalves Dias
+3|Quem escreveu a letra do Hino à Bandeira?|Olavo Bilac|Castro Alves|Evaristo da Veiga|Medeiros e Albuquerque
