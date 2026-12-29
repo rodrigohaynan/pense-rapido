@@ -108,7 +108,7 @@ function drop(r,p,rooms){
  if(r.host===p.id)r.host=h.slice().sort((a,b)=>b.seen-a.seen)[0].id;
 }
 function toLobby(r){Object.assign(r,{phase:'lobby',qi:0,qs:[],hist:[],openAt:null,endsAt:null,nextAt:null,closeAt:null,first:null});for(const p of r.players)Object.assign(p,zero())}
-const say=(r,p,text,now,k)=>{r.chatSeq++;r.chat.push({n:r.chatSeq,id:p.id,name:p.name,av:p.av,t:text,at:now,...(k?{k}:{})});r.chat=r.chat.slice(-CHAT)};
+const say=(r,p,text,now,k)=>{r.chatSeq++;r.chat.push({n:r.chatSeq,id:p.id,name:p.name,av:p.av,t:text,at:now,...(r.host===p.id?{h:1}:{}),...(k?{k}:{})});r.chat=r.chat.slice(-CHAT)};
 function view(r,p,now){
  const play=PLAY.includes(r.phase),s={code:r.code,mid:r.mid,phase:r.phase,cfg:r.cfg,now,me:p.id,host:r.host===p.id,hostId:r.host,hostAway:r.host!==p.id&&!r.players.some(x=>x.id===r.host&&now-x.seen<AWAY),qi:r.qi,total:r.qs.length};
  const showOk=['resposta','final'].includes(r.phase);
@@ -164,7 +164,7 @@ export function handle(b,rooms,{grace=250,lan=false,seed=null,solo=false}={},now
  }
  case 'react':{if(!Number.isInteger(b.e)||b.e<0||b.e>7)fail('Reação inválida.');if(p.re&&now-p.re.at<700)break;p.re={e:b.e,at:now};break}
  case 'chat':{
-  if(['ler','valendo'].includes(r.phase))fail('O chat volta entre as perguntas.',409);const t=clean(b.text,160);if(!t)fail('Digite uma mensagem.');moderate(t,r.cfg.kids);
+  if(['ler','valendo'].includes(r.phase))fail('O chat volta entre as perguntas.',409);const t=clean(b.text,280);if(!t)fail('Digite uma mensagem.');moderate(t,r.cfg.kids);
   if(now-(p.said||0)<600)fail('Espere um instante para mandar outra mensagem.',429);p.said=now;say(r,p,t,now);break;
  }
  case 'config':boss();lobby();if(r.phase==='final')toLobby(r);r.cfg=config(b.cfg,r.cfg);break;

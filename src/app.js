@@ -17,7 +17,7 @@ const viu=l=>{const s=new Set(l);P.vistos=[...P.vistos.filter(i=>!s.has(i)),...l
 
 // ---------- telas, folha e aviso ----------
 let st=null,avT,wifi=null,redes=null,meuCod='';
-function tela(nome,html){Som.parar();if(!['jogo','duelo'].includes(nome))document.body.classList.remove('azulao');document.body.dataset.tela=nome;app.innerHTML=html;window.scrollTo(0,0);$('meta[name=theme-color]').content=['jogo','duelo'].includes(nome)?'#101a3e':'#ffcb1f';App?.cor?.(['jogo','duelo'].includes(nome))}
+function tela(nome,html){Som.parar();if(!['jogo','duelo'].includes(nome))document.body.classList.remove('azulao');document.body.dataset.tela=nome;app.innerHTML=html;window.scrollTo(0,0);}
 function diz(t,ms){aviso.textContent=t;aviso.hidden=false;clearTimeout(avT);avT=setTimeout(()=>aviso.hidden=true,ms||Math.max(2600,t.length*62))}
 function abre(html){folha.innerHTML=`<div role="dialog" aria-modal="true">${html}</div>`;folha.hidden=false;$('button,input',folha)?.focus({preventScroll:true});return folha}
 const fecha=()=>{folha.hidden=true;folha.innerHTML=''};folha.addEventListener('click',e=>{if(e.target===folha||e.target.closest('[data-fecha]'))fecha()});
@@ -29,7 +29,7 @@ function voltar(){
  if(Net.on){const jogando=st&&['ler','valendo','resposta'].includes(st.phase),solo=Net.on.kind==='solo';if(solo&&!jogando){sai();return true}pergunta('Sair da partida?',solo?'Os pontos desta partida serão perdidos.':jogando?'Seus pontos somem do placar da sala.':'Você sai da sala. Dá para voltar com o mesmo código.','Sair',sai);return true}
  if(t==='duelo'){pergunta('Encerrar a partida?','O placar desta partida será perdido.','Encerrar',()=>{duelo?.fim();inicio()});return true}
  if(t!=='inicio'){inicio();return true}return false}
-function sai(){Net.leave();st=null;gm=null;wifi=null;App?.hospedar?.(false);Som.cala();inicio()}
+function sai(){Net.leave();rascunho='';indo=[];lidas=0;papoAberto=true;st=null;gm=null;wifi=null;App?.hospedar?.(false);Som.cala();inicio()}
 
 // ---------- início ----------
 function inicio(){
@@ -38,7 +38,7 @@ function inicio(){
  <h1 class="marca"><span>Pense</span><span>Rápido!</span></h1>
  <button class="cig" id="criar"><b>Criar sala</b></button>
  <button class="bt" id="entrar">${ic('porta')}Entrar com código</button>
- <div><div class="trio"><button id="robos">${ic('robo')}Contra robôs</button><button id="duelo">${ic('cel')}Mesmo celular</button><button id="diario">${ic('dia')}Desafio do dia${feito?`<small>${P.dia.p} pts hoje</small>`:P.seq>1?`<small>${P.seq} dias seguidos</small>`:''}</button><button id="kids" class="azul">${ic('kids')}Modo kids</button></div>
+ <div><div class="trio"><button id="robos">${ic('robo')}Contra robôs</button><button id="duelo" class="t2">${ic('cel')}Mesmo celular</button><button id="diario" class="t3">${ic('dia')}Desafio do dia${feito?`<small>${P.dia.p} pts hoje</small>`:P.seq>1?`<small>${P.seq} dias seguidos</small>`:''}</button><button id="kids" class="azul">${ic('kids')}Modo kids</button></div>
  <div style="text-align:center;margin-top:6px"><button class="lk" id="como">Como jogar</button></div></div></div>`);
  $('#eu').onclick=()=>perfil();$('#cfg').onclick=ajustes;$('#como').onclick=como;$('#criar').onpointerdown=()=>{Som.fx('botao');Som.vibra(25)};
  $('#criar').onclick=()=>setTimeout(()=>{poeKids(false);comNome(ondeCriar)},90);$('#entrar').onclick=()=>comNome(entrar);$('#robos').onclick=()=>{poeKids(false);comNome(robos)};$('#duelo').onclick=()=>{poeKids(false);configDuelo()};$('#kids').onclick=kids;$('#diario').onclick=()=>comNome(diario)}
@@ -114,24 +114,38 @@ async function convite(){
 // ---------- sala de espera ----------
 const faz=async(a,x)=>{try{return await Net.act(a,x)}catch(e){diz(e.message)}};
 let falasN=0,cfgT=null,cfgLocal=null;
-const gente=()=>st.players.map(p=>`<li class="${p.on?'':'off'}">${av(p.av)}<span class="cresce">${esc(p.name)}${p.id===st.me?' <span class="pt">(você)</span>':''}${p.on?'':' <span class="pt">sem contato</span>'}</span>${p.id===st.hostId?`<span title="Organiza a sala" style="color:#d08d00">${ic('coroa')}</span>`:''}${st.host&&p.id!==st.me?`<button class="rd" data-tira="${p.id}" data-bot="${p.bot?1:''}" aria-label="Tirar ${esc(p.name)}">${ic('x')}</button>`:''}</li>`).join('');
-const falas=()=>(st.chat||[]).map(m=>m.k?`<p class="ev">${esc(m.name)} ${esc(m.t)}</p>`:`<p><b>${esc(m.name)}</b>${esc(m.t)}</p>`).join('')||'<p class="ev">Ninguém falou nada ainda. Comece a provocação!</p>';
-const papo=()=>`<section class="cx papo"><h3>Conversa da sala</h3><div class="falas" id="fl" aria-live="polite">${falas()}</div><div class="rap">${['Bora!','Tô pronto','Hoje eu ganho','Peraí!','Valeu!','👏','😂','🔥'].map(t=>`<button data-r="${t}">${t}</button>`).join('')}</div><form id="fp"><input type="text" id="tx" maxlength="160" autocomplete="off" enterkeyhint="send" placeholder="Escreva para a turma" aria-label="Mensagem"><button class="bt" aria-label="Enviar">${ic('mandar')}</button></form></section>`;
-function ligaPapo(){falasN=st.chatSeq||0;const f=$('#fl');f.scrollTop=f.scrollHeight;$$('[data-r]').forEach(b=>b.onclick=()=>faz('chat',{text:b.dataset.r}));$('#fp').onsubmit=async e=>{e.preventDefault();const t=$('#tx').value.trim();if(!t)return;$('#tx').value='';if(!await faz('chat',{text:t})&&$('#tx'))$('#tx').value=t}}
-function atualizaPapo(){if((st.chatSeq||0)===falasN)return;const f=$('#fl');if(!f)return;const novo=(st.chat||[]).some(m=>m.n>falasN&&m.id!==st.me);falasN=st.chatSeq;f.innerHTML=falas();f.scrollTop=f.scrollHeight;if(novo)Som.fx('msg')}
+const gente=()=>st.players.map(p=>`<li class="${p.on?'':'off '}${p.id===st.hostId?'dono':''}">${p.id===st.hostId?`<span class="coroa">${ic('coroa')}</span>`:''}${av(p.av)}<span>${esc(p.name)}</span><span class="pt">${[p.id===st.me?'você':'',p.id===st.hostId?'organiza':'',p.bot?'robô '+FORCA[p.bot].toLowerCase():'',p.on?'':'sem contato'].filter(Boolean).join(', ')||'na sala'}</span>${st.host&&p.id!==st.me?`<button class="tira" data-tira="${p.id}" data-bot="${p.bot?1:''}" aria-label="Tirar ${esc(p.name)}">${ic('x')}</button>`:''}</li>`).join('')+(st.players.length<2?'<li class="vaga">Esperando mais gente…</li>':'');
+// Conversa em balões, como no STOP: autor, hora, mensagens não lidas e envio imediato.
+let papoAberto=true,rascunho='',lidas=0,indo=[];
+const hora=t=>new Date(t).toLocaleTimeString('pt-BR',{hour:'2-digit',minute:'2-digit'}),soFigura=t=>t.length<13&&!/[\p{L}\p{N}]/u.test(t)&&/\p{Extended_Pictographic}/u.test(t);
+function falas(){
+ const l=[...(st.chat||[]),...indo.map(x=>({id:st.me,name:eu().name,av:eu().av,h:st.host,t:x.t,at:x.at,indo:1}))];let ant=null;
+ return l.map(m=>{if(m.k){ant=null;return `<p class="ev">${esc(m.name)} ${esc(m.t)}</p>`}const jt=ant&&ant.id===m.id&&m.at-ant.at<120000;ant=m;return `<div class="fala${m.id===st.me?' eu':''}${jt?' jt':''}${m.indo?' indo':''}${soFigura(m.t)?' so':''}">${av(m.av)}<div class="b"><span class="q">${esc(m.name)}<em>${m.id===st.me?' (você)':''}${m.h?', organiza':''}</em></span><p>${esc(m.t)}</p><time>${m.indo?'enviando':hora(m.at)}</time></div></div>`}).join('')||`<div class="vz"><span aria-hidden="true">👋</span><p>Ninguém falou ainda.<br>Comece a provocação!</p></div>`}
+const papo=()=>`<details class="cx chat" id="ch"${papoAberto?' open':''}><summary>${ic('papo')}<span class="cresce">Chat da sala</span><span class="nao" id="nl" hidden></span><span class="seta">${ic('baixo')}</span></summary><div><div class="falas" id="fl" role="log" aria-label="Mensagens da sala" aria-live="polite"></div><div class="emo6">${['😂','👏','🔥','🏆','🧠','😱','❤️'].map(e=>`<button type="button" data-m="${e}" aria-label="Colocar ${e} na mensagem">${e}</button>`).join('')}</div><div class="rap">${['Bora!','Tô pronto','Hoje eu ganho','Cadê todo mundo?','Peraí!','Mais uma!','Valeu!'].map(t=>`<button type="button" data-r="${t}">${t}</button>`).join('')}</div><form id="fp"><input type="text" id="tx" maxlength="280" autocomplete="off" enterkeyhint="send" placeholder="Digite sua mensagem" aria-label="Mensagem" value="${esc(rascunho)}"><button class="bt ama">Enviar${ic('mandar')}</button></form><p class="erro" id="er" role="status"></p></div></details>`;
+function pintaPapo(){const f=$('#fl');if(!f)return;const h=falas();if(f.dataset.h!==h){const fim=f.scrollHeight-f.scrollTop-f.clientHeight<70||!f.dataset.h||indo.length;f.innerHTML=h;f.dataset.h=h;if(fim)f.scrollTop=f.scrollHeight}
+ if($('#ch').open)lidas=st.chatSeq||0;const n=(st.chat||[]).filter(m=>m.n>lidas&&!m.k&&m.id!==st.me).length,e=$('#nl');e.hidden=!n;e.textContent=n}
+async function envia(t,campo){t=t.trim();if(!t)return;const x={t,at:Date.now()};indo.push(x);$('#er').textContent='';if(campo){$('#tx').value='';rascunho=''}pintaPapo();
+ try{for(let i=0;;i++)try{await Net.act('chat',{text:t});break}catch(e){if(e.status!==429||i>2)throw e;await new Promise(r=>setTimeout(r,650))}}
+ catch(e){if($('#er'))$('#er').textContent=e.message;if(campo&&$('#tx')&&!$('#tx').value){$('#tx').value=t;rascunho=t}}finally{indo=indo.filter(y=>y!==x);if(st)pintaPapo()}}
+function ligaPapo(){falasN=st.chatSeq||0;pintaPapo();const f=$('#fl'),tx=$('#tx');f.scrollTop=f.scrollHeight;$('#ch').ontoggle=e=>{papoAberto=e.target.open;if(st){pintaPapo();f.scrollTop=f.scrollHeight}};tx.oninput=()=>rascunho=tx.value;
+ $$('[data-m]').forEach(b=>b.onclick=()=>{if(tx.value.length<276){tx.value+=b.dataset.m;rascunho=tx.value}});$$('[data-r]').forEach(b=>b.onclick=()=>envia(b.dataset.r));$('#fp').onsubmit=e=>{e.preventDefault();envia(tx.value,true)}}
+function atualizaPapo(){const novo=(st.chat||[]).some(m=>m.n>falasN&&!m.k&&m.id!==st.me);falasN=Math.max(falasN,st.chatSeq||0);pintaPapo();if(novo){Som.fx('msg');Som.vibra(15)}}
+const cab=()=>`<div class="cab"><span class="lg">Pense Rápido!</span><span class="pil ok" id="sinal" data-on="${Net.on.kind==='web'?'Online':'Rede local'}"><i></i><span>${Net.on.kind==='web'?'Online':'Rede local'}</span></span></div>`;
 const conf=()=>cfgLocal||st.cfg;
 function sala(){
- tela('sala',`<div class="pg"><div class="fila"><button class="rd" data-volta aria-label="Sair da sala">${ic('voltar')}</button><span class="cresce" style="font-weight:800">${Net.on.kind==='web'?'Sala pela internet':'Sala no Wi-Fi'}</span><span class="selo" id="sinal" hidden>Reconectando…</span></div>
- <div class="fila entre quebra"><p class="cod" aria-label="Código da sala">${esc(st.code)}</p><button class="bt baixo" id="conv">${ic('parte')}Convidar</button></div><div id="aus"></div>
- <section class="cx"><h3 id="qt"></h3><ul class="gente" id="gt"></ul>${st.host?`<div class="fila quebra"><button class="bt claro baixo" style="box-shadow:none;border:2px solid var(--tinta)" id="rb">${ic('mais')}Robô</button><div class="sg" id="fr">${Object.entries(FORCA).map(([k,t])=>`<button data-v="${k}" aria-pressed="${k===P.forca}">${t}</button>`).join('')}</div></div>`:''}</section>
- ${papo()}<section class="cx" id="aj">${st.host?painel(conf()):`<h3>Como vai ser</h3><p id="rs"></p>`}</section><div class="pe">${st.host?'<button class="bt ver" id="ini">Começar a partida</button>':'<p id="esp" style="text-align:center;font-weight:800"></p>'}</div></div>`);
+ tela('sala',`<div class="pg">${cab()}<div class="fila entre"><h2>Sala de espera</h2><button class="bt claro baixo" data-volta>Sair</button></div><div id="aus"></div>
+ ${papo()}
+ <section class="cx"><div class="fila entre"><div><h3>Código da sala</h3><p class="cod">${esc(st.code)}</p></div><button class="bt claro baixo" id="conv">${ic('qr')}QR Code</button></div><input type="text" class="lnk" id="lk" readonly aria-label="Link do convite" value="Preparando o link…"><div class="dois"><button class="bt" id="cpl" disabled>${ic('copia')}Copiar</button><button class="bt ama" id="evl" disabled>${ic('parte')}Convidar</button></div></section>
+ <section class="cx"><div class="fila entre"><h3>Jogadores</h3><span class="tag" id="qt"></span></div><ul class="gente" id="gt"></ul>${st.host?`<div class="fila quebra"><button class="bt claro baixo" id="rb">${ic('robo')}Adicionar robô</button><div class="sg" id="fr" role="group" aria-label="Força do robô">${Object.entries(FORCA).map(([k,t])=>`<button data-v="${k}" aria-pressed="${k===P.forca}">${t}</button>`).join('')}</div></div>`:''}</section>
+ <section class="cx" id="aj">${st.host?painel(conf()):`<h3>Como vai ser</h3><p id="rs"></p>`}</section><div class="pe">${st.host?'<button class="bt ver" id="ini">Começar a partida</button>':'<p id="esp" style="text-align:center;font-weight:800"></p>'}</div></div>`);
+ link().then(l=>{const c=$('#lk');if(!c||!st)return;c.value=l?l:'Conecte este aparelho a um Wi-Fi';if(!l)return;$('#cpl').disabled=$('#evl').disabled=false;const t=`Pense Rápido! Entre na minha sala ${st.code}: ${l}`;$('#cpl').onclick=()=>copia(t);$('#evl').onclick=()=>manda(t);c.onclick=()=>c.select()});
  $('#conv').onclick=convite;ligaPapo();
  if(st.host){$('#rb').onclick=()=>faz('bot',{level:P.forca});$$('#fr button').forEach(b=>b.onclick=()=>{P.forca=b.dataset.v;salva();$$('#fr button').forEach(x=>x.setAttribute('aria-pressed',x===b))});$('#ini').onclick=async()=>{$('#ini').disabled=true;if(cfgT){clearTimeout(cfgT);cfgT=null;await faz('config',{cfg:cfgLocal})}cfgLocal=null;await faz('start',{avoid:P.vistos});if($('#ini'))$('#ini').disabled=false};ligaAjuste()}
  atualizaSala()}
 function ligaAjuste(){ligaPainel($('#aj'),conf,c=>{cfgLocal=c;$('#aj').innerHTML=painel(c);ligaAjuste();clearTimeout(cfgT);cfgT=setTimeout(async()=>{cfgT=null;await faz('config',{cfg:c});if(!cfgT)cfgLocal=null},450)})}
 function atualizaSala(){
  const g=gente();if($('#gt').dataset.h!==g){$('#gt').innerHTML=g;$('#gt').dataset.h=g;$$('[data-tira]').forEach(b=>b.onclick=()=>b.dataset.bot?faz('bot',{remove:b.dataset.tira}):pergunta('Tirar da sala?','A pessoa precisa do código para voltar.','Tirar',()=>faz('kick',{id:b.dataset.tira})))}
- $('#qt').textContent=st.players.length<2?'Só você por enquanto':plural(st.players.length,'jogador','jogadores');if($('#rs'))$('#rs').textContent=resumo(st.cfg);const h=st.players.find(p=>p.id===st.hostId);if($('#esp'))$('#esp').textContent=`${h?h.name:'Quem criou a sala'} vai começar a partida`;if($('#ini')&&!$('#ini').dataset.b)$('#ini').disabled=st.players.length<2;ausente();atualizaPapo()}
+ $('#qt').textContent=plural(st.players.length,'jogador','jogadores');if($('#rs'))$('#rs').textContent=resumo(st.cfg);const h=st.players.find(p=>p.id===st.hostId);if($('#esp'))$('#esp').textContent=`${h?h.name:'Quem criou a sala'} vai começar a partida`;if($('#ini')&&!$('#ini').dataset.b)$('#ini').disabled=st.players.length<2;ausente();atualizaPapo()}
 function ausente(){const a=$('#aus');if(!a)return;const h=st.hostAway?'1':'';if(a.dataset.h===h)return;a.dataset.h=h;a.innerHTML=h?`<div class="cx"><p>Quem organiza a sala está sem contato.</p><button class="bt" id="ass">Organizar no lugar</button></div>`:'';if(h)$('#ass').onclick=()=>faz('claim')}
 
 // ---------- partida ----------
@@ -141,7 +155,7 @@ let gm=null;const eu=()=>st.players.find(p=>p.id===st.me)||{};
 const fase=()=>{const h=Net.hour();if(st.phase==='ler')return h>=st.openAt?'valendo':h<st.lerAt?'conta':'ler';return st.phase};
 function monta(){
  const q=st.q,K=st.cfg.kids,emo=q.a.every(a=>!/[\p{L}\d]/u.test(a));gm={k:st.mid+':'+st.qi,f:'',esc:null,ok:null,done:false};
- tela('jogo',`<div class="jg${K?' kids':''}" id="jg"><div class="topo"><button class="rd" data-volta aria-label="Sair">${ic('x')}</button><span class="n">${st.qi+1} de ${st.total}</span><span class="selo" id="sinal" hidden>Reconectando…</span><span class="meus" id="mp" aria-label="Seus pontos">${eu().pts}</span></div><div class="barra" id="br"><i></i></div>
+ tela('jogo',`<div class="jg${K?' kids':''}" id="jg"><div class="topo"><button class="rd" data-volta aria-label="Sair">${ic('x')}</button><span class="n">${st.qi+1} de ${st.total}</span><span class="selo" id="sinal" hidden>Reconectando…</span><span class="meus" id="mp" aria-label="Seus pontos">${eu().pts}</span></div><div class="tempo"><div class="barra" id="br"><i></i></div><b id="sg"></b></div>
  <div class="perg${q.x?' ouro':''}"><div class="sobre"><span>${K?'Modo kids':esc(tema(q.t))}</span><span>${q.x===1?'Pergunta de ouro: vale '+q.base:q.x===2?'Última: vale '+q.base:K?'Vale '+q.base:NIV[q.n-1]+', vale '+q.base}</span></div>${textoP(q.p,K)}</div>
  <div class="alt${emo?' emo':''}" id="alt">${q.a.map((a,i)=>`<button data-c="${i}" disabled><i>${LET[i]}</i><span>${esc(a)}</span></button>`).join('')}</div><div class="meio" id="me"></div><ul class="pista" id="ps"></ul></div>`);
  const alt=$('#alt');alt.onpointerdown=e=>{const b=e.target.closest('button');if(b&&e.button===0){e.preventDefault();responde(+b.dataset.c)}};alt.onclick=e=>{const b=e.target.closest('button');if(b&&e.detail===0)responde(+b.dataset.c)};alt.oncontextmenu=e=>e.preventDefault();
@@ -182,7 +196,7 @@ function pinta(){
  const ps=$('#ps');if(ps.dataset.h!==p){const x=ps.scrollLeft;ps.innerHTML=p;ps.dataset.h=p;ps.scrollLeft=x}}
 setInterval(()=>{
  if(!st||!gm||!['ler','valendo','resposta'].includes(st.phase)||!$('#jg'))return;const h=Net.hour(),f=fase();if(f!==gm.f)pinta();
- const i=$('#br i');let k=1;if(f==='ler')k=Math.min(1,(h-st.lerAt)/(st.openAt-st.lerAt));else if(f==='valendo'){k=Math.max(0,(st.endsAt-h)/(st.cfg.tempo*1000));$('#br').classList.toggle('fim',k<.3);if(k===0&&!gm.done){gm.done=true;$$('#alt button').forEach(b=>b.disabled=true)}}else if(f==='resposta')k=Math.max(0,Math.min(1,(st.nextAt-h)/5000));if(f!=='valendo')$('#br').classList.remove('fim');i.style.transform=`scaleX(${k})`;
+ const i=$('#br i');let k=1;if(f==='ler')k=Math.min(1,(h-st.lerAt)/(st.openAt-st.lerAt));else if(f==='valendo'){k=Math.max(0,(st.endsAt-h)/(st.cfg.tempo*1000));$('#br').classList.toggle('fim',k<.3);if(k===0&&!gm.done){gm.done=true;$$('#alt button').forEach(b=>b.disabled=true)}}else if(f==='resposta')k=Math.max(0,Math.min(1,(st.nextAt-h)/5000));if(f!=='valendo')$('#br').classList.remove('fim');i.style.transform=`scaleX(${k})`;const sg=f==='valendo'?String(Math.max(0,Math.ceil((st.endsAt-h)/1000))):'';if($('#sg').textContent!==sg)$('#sg').textContent=sg;
  if(f==='conta'){const n=Math.min(3,Math.max(1,Math.ceil((st.lerAt-h)/1000))),b=$('.tresdois b');if(b&&b.textContent!==String(n)){b.textContent=n;b.replaceWith(b.cloneNode(true));Som.fx('conta')}}},50);
 document.addEventListener('keydown',e=>{if(!folha.hidden){if(e.key==='Escape')fecha();return}if(e.repeat||e.target.matches?.('input'))return;const k='1234'.indexOf(e.key)>=0?'1234'.indexOf(e.key):'abcd'.indexOf(e.key.toLowerCase());if(k>=0&&e.key.length===1&&gm&&document.body.dataset.tela==='jogo')responde(k)});
 
@@ -197,7 +211,7 @@ function final(){
  if(contado!==k){contado=k;if(!d)viu(st.hist.map(h=>h.i));P.rec.jogos++;P.rec.ok+=p.ok||0;if(ganhou)P.rec.vit++;if(d&&P.dia?.d!==d){P.seq=P.dia?.d===ontem()?(P.seq||0)+1:1;P.dia={d,p:p.pts,g:st.hist.map(h=>h.m===h.a?'✅':h.m?'❌':'⬜').join('')}}salva();Som.fx('rufo');setTimeout(()=>Som.fx(ganhou||l.length<2?'vence':'outro'),1150)}
  if(d){Net.leave();st=null;return diario()}
  const pod=[l[1],l[0],l[2]],vid=st.cfg.modo==='vidas',m=medalhas(st.players).filter(x=>!st.cfg.kids||x[0]!=='🙈');
- tela('final',`<div class="pg"><div class="fila"><button class="rd" data-volta aria-label="Sair">${ic('voltar')}</button><span class="selo" id="sinal" hidden>Reconectando…</span></div><h1>${ganhou?'Você venceu!':esc(l[0].name)+' venceu!'}</h1>
+ tela('final',`<div class="pg">${solo?'':cab()}<div class="fila"><button class="rd" data-volta aria-label="Sair">${ic('voltar')}</button><h2>Fim de jogo</h2></div><h1>${ganhou?'Você venceu!':esc(l[0].name)+' venceu!'}</h1>
  <div class="podio">${pod.map((x,i)=>x?`<div>${av(x.av)}<span class="nm">${esc(x.name)}</span><div class="b">${[2,1,3][i]}</div></div>`:'<div></div>').join('')}</div>
  <section class="cx"><table class="tab"><thead><tr><th></th><th>Jogador</th><th>Certas</th><th>Erradas</th><th>Pontos</th></tr></thead><tbody>${l.map((x,i)=>`<tr class="${x.id===st.me?'eu':''}"><td>${i+1}º</td><td>${esc(x.name)}${vid&&x.vidas>0?` <span class="pt">${plural(x.vidas,'vida','vidas')}</span>`:''}</td><td>${x.ok}</td><td>${x.no}</td><td>${x.pts}</td></tr>`).join('')}</tbody></table>${m.length?`<ul class="mdl">${m.map(([e,t])=>`<li><span aria-hidden="true">${e}</span><p>${t}</p></li>`).join('')}</ul>`:''}</section><div id="aus"></div>
  <button class="bt claro" id="env">${ic('parte')}Mandar o resultado</button>${solo?'':papo()}
@@ -215,7 +229,7 @@ const cb={
   if(s.phase==='lobby'){if(Net.on?.kind==='solo'||!Net.on&&s.players.length===1&&t==='robos')return;const k=s.code+s.host+!!s.cfg.kids;if(t!=='sala'||meuCod!==k){meuCod=k;setTimeout(()=>{if(st===s||st?.code===s.code&&st.phase==='lobby'){if(Net.on)sala()}},0)}else if($('#gt'))atualizaSala();return}
   if(s.phase==='final'){if(t!=='final'||contado!==s.code+s.mid)setTimeout(()=>{if(Net.on&&st?.phase==='final')final()},0);else{rodape();ausente();if($('#fl'))atualizaPapo()}return}
   if(!folha.hidden&&!$('#sim'))fecha();if(!gm||gm.k!==s.mid+':'+s.qi||t!=='jogo')monta();pinta()},
- link(ok){const e=$('#sinal');if(e)e.hidden=ok},
+ link(ok){const e=$('#sinal');if(!e)return;if(e.classList.contains('pil')){e.classList.toggle('ok',ok);$('span',e).textContent=ok?e.dataset.on:'Reconectando'}else e.hidden=ok},
  gone(m){Net.forget();st=null;gm=null;fecha();inicio();diz(m,5000)}};
 
 // ---------- no mesmo celular ----------

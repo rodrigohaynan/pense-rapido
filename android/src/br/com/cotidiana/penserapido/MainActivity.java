@@ -39,7 +39,7 @@ public final class MainActivity extends Activity {
         connectivity=(ConnectivityManager)getSystemService(CONNECTIVITY_SERVICE);
         getWindow().addFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON);
         if(Build.VERSION.SDK_INT>=28)getWindow().getAttributes().layoutInDisplayCutoutMode=WindowManager.LayoutParams.LAYOUT_IN_DISPLAY_CUTOUT_MODE_SHORT_EDGES;
-        root=new FrameLayout(this);root.setBackgroundColor(0xffffcb1f);setContentView(root);bars(false);
+        root=new FrameLayout(this);root.setBackgroundColor(0xff1c3090);setContentView(root);bars();
         root.setOnApplyWindowInsetsListener((v,i)->{
             if(Build.VERSION.SDK_INT>=30){android.graphics.Insets b=i.getInsets(WindowInsets.Type.systemBars()|WindowInsets.Type.displayCutout()|WindowInsets.Type.ime());v.setPadding(b.left,b.top,b.right,b.bottom);}
             else v.setPadding(i.getSystemWindowInsetLeft(),i.getSystemWindowInsetTop(),i.getSystemWindowInsetRight(),i.getSystemWindowInsetBottom());
@@ -51,7 +51,7 @@ public final class MainActivity extends Activity {
     private WebView web(){
         WebView w=new WebView(this);WebSettings s=w.getSettings();
         s.setJavaScriptEnabled(true);s.setDomStorageEnabled(true);s.setAllowFileAccess(false);s.setAllowContentAccess(false);s.setMediaPlaybackRequiresUserGesture(false);s.setTextZoom(100);
-        w.setBackgroundColor(0xffffcb1f);w.setOverScrollMode(View.OVER_SCROLL_NEVER);w.setVerticalScrollBarEnabled(false);return w;
+        w.setBackgroundColor(0xff16266e);w.setOverScrollMode(View.OVER_SCROLL_NEVER);w.setVerticalScrollBarEnabled(false);return w;
     }
     private void startEngine(){
         try{
@@ -89,11 +89,12 @@ public final class MainActivity extends Activity {
     }
 
     // ---------- tela ----------
-    /** As barras do sistema acompanham a tela: amarelas nos menus, escuras na partida. */
-    @SuppressWarnings("deprecation") private void bars(boolean dark){
-        int c=dark?0xff101a3e:0xffffcb1f;root.setBackgroundColor(c);getWindow().setStatusBarColor(c);getWindow().setNavigationBarColor(c);
-        if(Build.VERSION.SDK_INT>=30){WindowInsetsController w=getWindow().getInsetsController();int m=WindowInsetsController.APPEARANCE_LIGHT_STATUS_BARS|WindowInsetsController.APPEARANCE_LIGHT_NAVIGATION_BARS;if(w!=null)w.setSystemBarsAppearance(dark?0:m,m);}
-        else root.setSystemUiVisibility(dark?0:View.SYSTEM_UI_FLAG_LIGHT_STATUS_BAR|View.SYSTEM_UI_FLAG_LIGHT_NAVIGATION_BAR);
+    /** Barras do sistema nas cores do palco, com ícones claros. */
+    @SuppressWarnings("deprecation") private void bars(){
+        root.setBackground(new android.graphics.drawable.GradientDrawable(android.graphics.drawable.GradientDrawable.Orientation.TOP_BOTTOM,new int[]{0xff1c3090,0xff1c3090,0xff0b1238,0xff0b1238}));
+        getWindow().setStatusBarColor(0xff1c3090);getWindow().setNavigationBarColor(0xff0b1238);
+        if(Build.VERSION.SDK_INT>=30){WindowInsetsController w=getWindow().getInsetsController();if(w!=null)w.setSystemBarsAppearance(0,WindowInsetsController.APPEARANCE_LIGHT_STATUS_BARS|WindowInsetsController.APPEARANCE_LIGHT_NAVIGATION_BARS);}
+        else root.setSystemUiVisibility(0);
     }
     @SuppressWarnings("deprecation") @Override public void onBackPressed(){
         if(game==null){finish();return;}
@@ -150,7 +151,6 @@ public final class MainActivity extends Activity {
         @JavascriptInterface public void internet(){connectivity.bindProcessToNetwork(null);}
         @JavascriptInterface public void rede(){ui.post(MainActivity.this::openHotspot);}
         @JavascriptInterface public void procurar(){new Thread(MainActivity.this::search).start();}
-        @JavascriptInterface public void cor(boolean escuro){ui.post(()->{if(!destroyed)bars(escuro);});}
         @JavascriptInterface public void calar(){if(voiceReady)voice.stop();}
         @JavascriptInterface public void falar(String t){if(voiceReady&&t!=null&&t.length()<400)voice.speak(t,TextToSpeech.QUEUE_FLUSH,null,"pergunta");}
         @JavascriptInterface public void compartilhar(String t){ui.post(()->{Intent i=new Intent(Intent.ACTION_SEND);i.setType("text/plain");i.putExtra(Intent.EXTRA_TEXT,t);startActivity(Intent.createChooser(i,"Enviar para"));});}

@@ -23,7 +23,7 @@ function wait(s,st){
  if(st.phase==='ler')return Math.max(near?200:500,st.openAt-h+(near?150:450));
  const n=st.players?.length||2;if(st.phase==='valendo')return near?300+n*15:850;
  if(st.phase==='resposta')return Math.max(near?120:180,Math.min(near?700:1900,st.nextAt-h+40));
- return near?900:document.hasFocus()?1700:3000}
+ return near?900:document.hasFocus()?1250:2600}
 async function loop(s){let bad=0;while(S===s){await new Promise(r=>{s.wake=r;s.timer=setTimeout(r,wait(s,s.last||{phase:'lobby'}))});clearTimeout(s.timer);if(S!==s)return;
  try{const r=await call({action:'state',code:s.code,token:s.token},s);if(S!==s)return;if(bad){bad=0;s.cb.link(true)}take(s,r.state)}
  catch(e){if(S!==s)return;if([403,404,410].includes(e.status)){stop();s.cb.gone(e.message);return}if(++bad===2)s.cb.link(false);await new Promise(r=>setTimeout(r,Math.min(2500,300*bad)))}}}
