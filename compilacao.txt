@@ -1,0 +1,139 @@
+┌──────────────┬─────┬─────┬─────┐
+│ (index)      │ 0   │ 1   │ 2   │
+├──────────────┼─────┼─────┼─────┤
+│ geografia    │ 66  │ 172 │ 138 │
+│ brasil       │ 107 │ 62  │ 16  │
+│ historia     │ 19  │ 36  │ 38  │
+│ ciencias     │ 25  │ 49  │ 68  │
+│ natureza     │ 53  │ 38  │ 30  │
+│ corpo        │ 23  │ 31  │ 19  │
+│ esportes     │ 37  │ 41  │ 42  │
+│ cinema       │ 43  │ 48  │ 28  │
+│ artes        │ 21  │ 45  │ 30  │
+│ portugues    │ 46  │ 38  │ 30  │
+│ matematica   │ 115 │ 100 │ 67  │
+│ tecnologia   │ 16  │ 24  │ 16  │
+│ comida       │ 28  │ 31  │ 21  │
+│ curiosidades │ 24  │ 42  │ 22  │
+│ ingles       │ 104 │ 46  │ 74  │
+│ kids         │ 285 │ 0   │ 0   │
+└──────────────┴─────┴─────┴─────┘
+Total: 2454
+index.html 416 KB versão 2c20c7b771
+
+> pense-rapido@1.2.5 test
+> node --test test/sala.test.mjs
+
+TAP version 13
+# Subtest: banco: quatro alternativas distintas, todos os temas e níveis
+ok 1 - banco: quatro alternativas distintas, todos os temas e níveis
+  ---
+  duration_ms: 3.233876
+  type: 'test'
+  ...
+# Subtest: sorteio: sem repetição, respeita nível e temas, posições equilibradas
+ok 2 - sorteio: sem repetição, respeita nível e temas, posições equilibradas
+  ---
+  duration_ms: 13.305773
+  type: 'test'
+  ...
+# Subtest: rápido: só o primeiro certo pontua; quem errou antes perde; quem errou depois não perde
+ok 3 - rápido: só o primeiro certo pontua; quem errou antes perde; quem errou depois não perde
+  ---
+  duration_ms: 2.831746
+  type: 'test'
+  ...
+# Subtest: rápido: atraso de rede não rouba a vez de quem tocou antes
+ok 4 - rápido: atraso de rede não rouba a vez de quem tocou antes
+  ---
+  duration_ms: 0.593223
+  type: 'test'
+  ...
+# Subtest: tempo informado impossível é ignorado
+ok 5 - tempo informado impossível é ignorado
+  ---
+  duration_ms: 0.329675
+  type: 'test'
+  ...
+# Subtest: todos pontuam: mais rápido ganha mais; dobro e escudo
+ok 6 - todos pontuam: mais rápido ganha mais; dobro e escudo
+  ---
+  duration_ms: 0.441033
+  type: 'test'
+  ...
+# Subtest: sobrevivência: quem perde as três vidas sai e o último vence
+ok 7 - sobrevivência: quem perde as três vidas sai e o último vence
+  ---
+  duration_ms: 0.716268
+  type: 'test'
+  ...
+# Subtest: partida inteira só com o relógio, revanche sem repetir pergunta
+ok 8 - partida inteira só com o relógio, revanche sem repetir pergunta
+  ---
+  duration_ms: 1.602157
+  type: 'test'
+  ...
+# Subtest: robôs jogam sozinhos e ficam mais fortes no difícil
+ok 9 - robôs jogam sozinhos e ficam mais fortes no difícil
+  ---
+  duration_ms: 43.798828
+  type: 'test'
+  ...
+# Subtest: sala: apelido repetido, vaga de volta, expulsão, saída de quem organiza, chat
+ok 10 - sala: apelido repetido, vaga de volta, expulsão, saída de quem organiza, chat
+  ---
+  duration_ms: 1.623018
+  type: 'test'
+  ...
+# Subtest: quem chega no meio entra na próxima pergunta com zero
+ok 11 - quem chega no meio entra na próxima pergunta com zero
+  ---
+  duration_ms: 0.460468
+  type: 'test'
+  ...
+# Subtest: modo kids: só perguntas infantis, erro sem perda, chat livre com filtro
+ok 12 - modo kids: só perguntas infantis, erro sem perda, chat livre com filtro
+  ---
+  duration_ms: 6.318257
+  type: 'test'
+  ...
+# Subtest: quem criou a sala retoma a organização ao voltar
+ok 13 - quem criou a sala retoma a organização ao voltar
+  ---
+  duration_ms: 0.690636
+  type: 'test'
+  ...
+# Subtest: partida pausa quando ninguém está conectado
+ok 14 - partida pausa quando ninguém está conectado
+  ---
+  duration_ms: 0.321492
+  type: 'test'
+  ...
+# 12 respostas em 1011 ms, conflitos 36
+# Subtest: online: 12 pessoas tocando juntas, nenhuma resposta se perde
+ok 15 - online: 12 pessoas tocando juntas, nenhuma resposta se perde
+  ---
+  duration_ms: 2149.253741
+  type: 'test'
+  ...
+1..15
+# tests 15
+# suites 0
+# pass 15
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 2352.10098
+Note: android/src/br/com/cotidiana/penserapido/MainActivity.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+Generating 2,048 bit RSA key pair and self-signed certificate (SHA256withRSA) with a validity of 10,000 days
+	for: CN=PenseRapido Teste
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v3.1 scheme (APK Signature Scheme v3.1): false
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
