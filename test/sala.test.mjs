@@ -69,6 +69,17 @@ test('modo kids: só perguntas infantis, erro sem perda, chat livre com filtro',
  L.go('Ana','start');assert.equal(L.room().qs.length,10);assert.ok(L.room().qs.every(x=>BANCO[x.i].t==='kids'));L.open();L.ans('Bia',900,false);assert.ok(L.pts().Bia===0);
  for(let i=0;i<40;i++)assert.ok(draw(config({n:20})).every(x=>BANCO[x.i].t!=='kids'));
 });
+test('quem criou a sala retoma a organização ao voltar',()=>{
+ const L=lab({n:5}),dono=()=>L.room().players.find(p=>p.id===L.room().host).name;
+ assert.throws(()=>L.go('Bia','claim'),/já voltou/);
+ for(let i=0;i<8;i++){L.wait(10000);L.st('Bia');L.st('Caio');L.go('Ana','state',{v:0})} // app em segundo plano não conta como presente
+ assert.equal(L.st('Bia').hostAway,true);L.go('Bia','claim');assert.equal(dono(),'Bia');L.go('Ana','state',{v:0});assert.equal(dono(),'Bia');
+ assert.equal(L.go('Ana','state',{v:1}).host,true);assert.equal(L.st('Bia').host,false);assert.throws(()=>L.go('Bia','start'),/organiza/);
+ L.call({...L.P.Ana,action:'leave'});const h=dono();assert.notEqual(h,'Ana'); // saiu de vez: outro assume, e ela retoma pelo mesmo aparelho
+ const v=L.call({action:'join',code:L.P.Bia.code,name:'Ana Paula',old:L.P.Ana.token});assert.equal(v.state.host,true);assert.equal(dono(),'Ana Paula');
+ const z=L.call({action:'join',code:L.P.Bia.code,name:'Zeca',old:'falso'});assert.equal(z.state.host,false);
+ L.wait(70000);L.st('Bia');L.go('Bia','claim');const w=L.call({action:'join',code:L.P.Bia.code,name:'Ana Paula'});assert.equal(w.state.host,true);
+});
 test('partida pausa quando ninguém está conectado',()=>{
  const L=lab({n:5},['Ana','Bia']);L.go('Ana','start');L.open();L.wait(300000);const s=L.st('Ana');assert.equal(s.qi,0);assert.equal(s.phase,'valendo');
 });

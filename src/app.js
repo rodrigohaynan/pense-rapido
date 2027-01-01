@@ -230,6 +230,7 @@ const cb={
  state(s){
   const antes=st;st=s;const t=document.body.dataset.tela;
   if(antes&&antes.hostId!==s.hostId&&s.host&&antes.code===s.code)diz('Agora você organiza a sala.');
+  if(antes&&antes.host&&!s.host&&antes.code===s.code)diz(`${s.players.find(p=>p.id===s.hostId)?.name||'Quem criou a sala'} voltou e organiza a sala.`);
   if(noSaguao(s)){if(Net.on?.kind==='solo'||!Net.on&&s.players.length===1&&t==='robos')return;const k=s.code+s.host+!!s.cfg.kids;if(t!=='sala'||meuCod!==k){meuCod=k;setTimeout(()=>{if(st===s||st?.code===s.code&&noSaguao(st)){if(Net.on)sala()}},0)}else if($('#gt'))atualizaSala();return}
   if(s.phase==='final'){if(t!=='final'||contado!==s.code+s.mid)setTimeout(()=>{if(Net.on&&st?.phase==='final'&&!noSaguao(st))final()},0);else{rodape();ausente();if($('#fl'))atualizaPapo()}return}
   if(!folha.hidden&&!$('#sim'))fecha();if(!gm||gm.k!==s.mid+':'+s.qi||t!=='jogo')monta();pinta()},

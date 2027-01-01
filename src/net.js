@@ -27,7 +27,7 @@ function wait(s,st){
  if(st.phase==='resposta')return Math.max(near?120:180,Math.min(near?700:1900,st.nextAt-h+40));
  return near?900:document.hasFocus()?1250:2600}
 async function loop(s){let bad=0;while(S===s){await new Promise(r=>{s.wake=r;s.timer=setTimeout(r,wait(s,s.last||{phase:'lobby'}))});clearTimeout(s.timer);if(S!==s)return;
- try{const r=await call({action:'state',code:s.code,token:s.token},s);if(S!==s)return;if(bad){bad=0;s.cb.link(true)}take(s,r.state)}
+ try{const r=await call({action:'state',code:s.code,token:s.token,v:document.hidden?0:1},s);if(S!==s)return;if(bad){bad=0;s.cb.link(true)}take(s,r.state)}
  catch(e){if(S!==s)return;if([403,404,410].includes(e.status)){stop();s.cb.gone(e.message);return}if(++bad===2)s.cb.link(false);await new Promise(r=>setTimeout(r,Math.min(2500,300*bad)))}}}
 const ORD={ler:0,valendo:1,resposta:2};
 function take(s,st){const o=s.last;if(o&&st.now<o.now-1500&&st.mid===o.mid)return;if(o&&st.mid===o.mid&&st.phase in ORD&&o.phase in ORD&&(st.qi<o.qi||st.qi===o.qi&&ORD[st.phase]<ORD[o.phase]))return;s.last=st;s.cb.state(st)}

@@ -108,6 +108,8 @@ function drop(r,p,rooms){
  if(!h.length){r.players=[];r.host=null;toLobby(r);return} // sala vazia continua valendo: quem voltar com o código assume
  if(r.host===p.id)r.host=h.slice().sort((a,b)=>b.seen-a.seen)[0].id;
 }
+// Quem criou a sala é o dono: outro pode organizar na ausência dele, mas ele retoma ao voltar.
+function retoma(r,p){if(r.dono===p.id&&r.host!==p.id)r.host=p.id}
 function toLobby(r){Object.assign(r,{phase:'lobby',qi:0,qs:[],hist:[],openAt:null,endsAt:null,nextAt:null,closeAt:null,first:null});for(const p of r.players)Object.assign(p,zero())}
 const say=(r,p,text,now,k)=>{r.chatSeq++;r.chat.push({n:r.chatSeq,id:p.id,name:p.name,av:p.av,t:text,at:now,...(r.host===p.id?{h:1}:{}),...(k?{k}:{})});r.chat=r.chat.slice(-CHAT)};
 function view(r,p,now){
@@ -130,24 +132,27 @@ export function handle(b,rooms,{grace=250,lan=false,seed=null,solo=false}={},now
  if(b.action==='rooms'&&lan)return {rooms:[...rooms.values()].filter(r=>r.players.length&&now-r.touched<120000).slice(-6).map(r=>({code:r.code,name:r.players.find(p=>p.id===r.host)?.name||'',n:r.players.length,jogando:PLAY.includes(r.phase)}))};
  if(b.action==='create'){
   if(rooms.size>=1000)fail('Servidor cheio. Tente mais tarde.',503);let code;do code=Array.from({length:5},()=>ABC[randomInt(ABC.length)]).join('');while(rooms.has(code));
-  const p=seat(b,now),r={code,mid:1,host:p.id,players:[p],cfg:config(b.cfg),phase:'lobby',qi:0,qs:[],hist:[],chat:[],chatSeq:0,asked:ints(b.avoid),kicked:[],touched:now};rooms.set(code,r);return {code,token:p.token,state:view(r,p,now)};
+  const p=seat(b,now),r={code,mid:1,host:p.id,dono:p.id,donoToken:p.token,players:[p],cfg:config(b.cfg),phase:'lobby',qi:0,qs:[],hist:[],chat:[],chatSeq:0,asked:ints(b.avoid),kicked:[],touched:now};rooms.set(code,r);return {code,token:p.token,state:view(r,p,now)};
  }
  const code=String(b.code||'').trim().toUpperCase(),r=rooms.get(code);if(!r||now-r.touched>ROOM_LIFE)fail('Sala não encontrada. Confira o código.',404);
  if(b.action==='join'){
   advance(r,now,grace);const name=clean(b.name,16);if(!name)fail('Digite seu apelido.');const same=r.players.find(x=>norm(x.name)===norm(name));
   if(same){ // Mesmo apelido e sem contato há mais de 1 minuto, ou o mesmo aparelho: devolve a vaga com os pontos.
-   if(!same.bot&&(now-same.seen>AWAY||b.old&&same.token===b.old)){same.token=hex(16);same.seen=r.touched=now;return {code,token:same.token,state:view(r,same,now)}}
+   if(!same.bot&&(now-same.seen>AWAY||b.old&&same.token===b.old)){same.token=hex(16);same.seen=r.touched=now;if(r.dono===same.id)r.donoToken=same.token;retoma(r,same);return {code,token:same.token,state:view(r,same,now)}}
    let n=2,s;do s=name.slice(0,16-String(n).length-1).trim()+' '+n++;while(r.players.some(x=>norm(x.name)===norm(s)));fail('Já existe '+name+' nesta sala. Que tal "'+s+'"?',409,{suggest:s});
   }
   if(r.players.length>=MAX){const bot=r.players.findLast(x=>x.bot);if(bot&&!PLAY.includes(r.phase))r.players=r.players.filter(x=>x!==bot);else fail('Sala cheia: o limite é de 20 jogadores.',409)}
-  const p=seat(b,now);if(!humans(r).length){r.host=p.id;if(r.phase!=='lobby')toLobby(r)}
+  const p=seat(b,now);if(r.donoToken&&b.old===r.donoToken){r.dono=p.id;r.donoToken=p.token;r.host=p.id}
+  if(!humans(r).length){r.host=p.id;if(r.phase!=='lobby')toLobby(r)}
   if(PLAY.includes(r.phase)){p.from=r.qi+1;if(r.cfg.modo==='vidas'){p.vidas=0;p.from=999}}
   r.players.push(p);r.touched=now;say(r,p,'entrou na sala',now,'e');return {code,token:p.token,state:view(r,p,now)};
  }
  const p=r.players.find(x=>x.token&&x.token===b.token);if(!p)fail(r.kicked.includes(b.token)?'Você foi retirado da sala por quem organiza.':'Sua vaga nesta sala terminou. Entre de novo.',r.kicked.includes(b.token)?410:403);
  advance(r,now,grace);
  const act=b.action,boss=()=>{if(r.host!==p.id)fail('Só quem organiza pode fazer isso.',403)},lobby=()=>{if(PLAY.includes(r.phase))fail('A partida já começou.',409)};
- if(act!=='state'||now-p.seen>(PLAY.includes(r.phase)?12000:6000)){p.seen=now;r.touched=now}
+ const aqui=act!=='state'||b.v!==0; // v:0 = aba ou app em segundo plano: não conta como presente
+ if(aqui&&act!=='leave')retoma(r,p);
+ if(aqui&&(act!=='state'||now-p.seen>(PLAY.includes(r.phase)?12000:6000))){p.seen=now;r.touched=now}
  switch(act){
  case 'state':break;
  case 'answer':{
